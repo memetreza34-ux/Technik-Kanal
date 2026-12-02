@@ -1,0 +1,1129 @@
+[
+ {
+  "text": "Ein",
+  "startMs": 220,
+  "endMs": 250,
+  "timestampMs": 235,
+  "confidence": 1
+ },
+ {
+  "text": " ICE",
+  "startMs": 250,
+  "endMs": 500,
+  "timestampMs": 375,
+  "confidence": 1
+ },
+ {
+  "text": " rast",
+  "startMs": 500,
+  "endMs": 830,
+  "timestampMs": 665,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 830,
+  "endMs": 1080,
+  "timestampMs": 955,
+  "confidence": 1
+ },
+ {
+  "text": " dreihundert",
+  "startMs": 1080,
+  "endMs": 1625,
+  "timestampMs": 1353,
+  "confidence": 0
+ },
+ {
+  "text": " Stundenkilometern",
+  "startMs": 1625,
+  "endMs": 2170,
+  "timestampMs": 1898,
+  "confidence": 0
+ },
+ {
+  "text": " über",
+  "startMs": 2170,
+  "endMs": 2590,
+  "timestampMs": 2380,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 2590,
+  "endMs": 2840,
+  "timestampMs": 2715,
+  "confidence": 1
+ },
+ {
+  "text": " Schiene",
+  "startMs": 2840,
+  "endMs": 3370,
+  "timestampMs": 3105,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 3630,
+  "endMs": 3631,
+  "timestampMs": 3630,
+  "confidence": 1
+ },
+ {
+  "text": " bremst",
+  "startMs": 3660,
+  "endMs": 3930,
+  "timestampMs": 3795,
+  "confidence": 1
+ },
+ {
+  "text": " plötzlich",
+  "startMs": 3930,
+  "endMs": 4480,
+  "timestampMs": 4205,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 4480,
+  "endMs": 4630,
+  "timestampMs": 4555,
+  "confidence": 1
+ },
+ {
+  "text": " voller",
+  "startMs": 4630,
+  "endMs": 4930,
+  "timestampMs": 4780,
+  "confidence": 1
+ },
+ {
+  "text": " Kraft,",
+  "startMs": 4930,
+  "endMs": 5290,
+  "timestampMs": 5110,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 5460,
+  "endMs": 5520,
+  "timestampMs": 5490,
+  "confidence": 1
+ },
+ {
+  "text": " dass",
+  "startMs": 5520,
+  "endMs": 5670,
+  "timestampMs": 5595,
+  "confidence": 1
+ },
+ {
+  "text": " auch",
+  "startMs": 5710,
+  "endMs": 5920,
+  "timestampMs": 5815,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 5920,
+  "endMs": 6070,
+  "timestampMs": 5995,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 6070,
+  "endMs": 6220,
+  "timestampMs": 6145,
+  "confidence": 1
+ },
+ {
+  "text": " einziges",
+  "startMs": 6220,
+  "endMs": 6620,
+  "timestampMs": 6420,
+  "confidence": 1
+ },
+ {
+  "text": " Teil",
+  "startMs": 6620,
+  "endMs": 6730,
+  "timestampMs": 6675,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 6860,
+  "endMs": 6970,
+  "timestampMs": 6915,
+  "confidence": 1
+ },
+ {
+  "text": " Schiene",
+  "startMs": 6970,
+  "endMs": 7320,
+  "timestampMs": 7145,
+  "confidence": 1
+ },
+ {
+  "text": " berührt.",
+  "startMs": 7320,
+  "endMs": 7740,
+  "timestampMs": 7530,
+  "confidence": 1
+ },
+ {
+  "text": " Wie",
+  "startMs": 8190,
+  "endMs": 8191,
+  "timestampMs": 8190,
+  "confidence": 1
+ },
+ {
+  "text": " geht",
+  "startMs": 8190,
+  "endMs": 8490,
+  "timestampMs": 8340,
+  "confidence": 1
+ },
+ {
+  "text": " das?",
+  "startMs": 8490,
+  "endMs": 8960,
+  "timestampMs": 8725,
+  "confidence": 1
+ },
+ {
+  "text": " Bei",
+  "startMs": 8970,
+  "endMs": 9090,
+  "timestampMs": 9030,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 9190,
+  "endMs": 9191,
+  "timestampMs": 9190,
+  "confidence": 1
+ },
+ {
+  "text": " hohen",
+  "startMs": 9200,
+  "endMs": 9420,
+  "timestampMs": 9310,
+  "confidence": 1
+ },
+ {
+  "text": " Geschwindigkeiten",
+  "startMs": 9420,
+  "endMs": 10240,
+  "timestampMs": 9830,
+  "confidence": 1
+ },
+ {
+  "text": " würden",
+  "startMs": 10240,
+  "endMs": 10580,
+  "timestampMs": 10410,
+  "confidence": 1
+ },
+ {
+  "text": " normale",
+  "startMs": 10580,
+  "endMs": 10920,
+  "timestampMs": 10750,
+  "confidence": 1
+ },
+ {
+  "text": " Bremsbeläge",
+  "startMs": 10920,
+  "endMs": 11600,
+  "timestampMs": 11260,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 11600,
+  "endMs": 11900,
+  "timestampMs": 11750,
+  "confidence": 1
+ },
+ {
+  "text": " verglühen",
+  "startMs": 12010,
+  "endMs": 12390,
+  "timestampMs": 12200,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 12540,
+  "endMs": 12541,
+  "timestampMs": 12540,
+  "confidence": 1
+ },
+ {
+  "text": " extrem",
+  "startMs": 12710,
+  "endMs": 12990,
+  "timestampMs": 12850,
+  "confidence": 1
+ },
+ {
+  "text": " schnell",
+  "startMs": 13100,
+  "endMs": 13380,
+  "timestampMs": 13240,
+  "confidence": 1
+ },
+ {
+  "text": " verschleißen.",
+  "startMs": 13420,
+  "endMs": 14320,
+  "timestampMs": 13870,
+  "confidence": 1
+ },
+ {
+  "text": " Darum",
+  "startMs": 14350,
+  "endMs": 14600,
+  "timestampMs": 14475,
+  "confidence": 1
+ },
+ {
+  "text": " senkt",
+  "startMs": 14610,
+  "endMs": 14870,
+  "timestampMs": 14740,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 14880,
+  "endMs": 15020,
+  "timestampMs": 14950,
+  "confidence": 1
+ },
+ {
+  "text": " Zug",
+  "startMs": 15080,
+  "endMs": 15150,
+  "timestampMs": 15115,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 15310,
+  "endMs": 15500,
+  "timestampMs": 15405,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 15500,
+  "endMs": 15670,
+  "timestampMs": 15585,
+  "confidence": 1
+ },
+ {
+  "text": " Fahrwerk",
+  "startMs": 15670,
+  "endMs": 16100,
+  "timestampMs": 15885,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 16160,
+  "endMs": 16330,
+  "timestampMs": 16245,
+  "confidence": 1
+ },
+ {
+  "text": " lineare",
+  "startMs": 16330,
+  "endMs": 16720,
+  "timestampMs": 16525,
+  "confidence": 1
+ },
+ {
+  "text": " Wirbelstrombremse",
+  "startMs": 16720,
+  "endMs": 17670,
+  "timestampMs": 17195,
+  "confidence": 1
+ },
+ {
+  "text": " ab.",
+  "startMs": 17670,
+  "endMs": 17830,
+  "timestampMs": 17750,
+  "confidence": 1
+ },
+ {
+  "text": " Sie",
+  "startMs": 18090,
+  "endMs": 18240,
+  "timestampMs": 18165,
+  "confidence": 1
+ },
+ {
+  "text": " schwebt",
+  "startMs": 18330,
+  "endMs": 18730,
+  "timestampMs": 18530,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 18830,
+  "endMs": 18900,
+  "timestampMs": 18865,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 18980,
+  "endMs": 19160,
+  "timestampMs": 19070,
+  "confidence": 1
+ },
+ {
+  "text": " sieben",
+  "startMs": 19160,
+  "endMs": 19335,
+  "timestampMs": 19248,
+  "confidence": 0
+ },
+ {
+  "text": " Millimetern",
+  "startMs": 19335,
+  "endMs": 19510,
+  "timestampMs": 19423,
+  "confidence": 0
+ },
+ {
+  "text": " Luftspalt",
+  "startMs": 19510,
+  "endMs": 20140,
+  "timestampMs": 19825,
+  "confidence": 1
+ },
+ {
+  "text": " knapp",
+  "startMs": 20140,
+  "endMs": 20490,
+  "timestampMs": 20315,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 20490,
+  "endMs": 20840,
+  "timestampMs": 20665,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 20840,
+  "endMs": 21050,
+  "timestampMs": 20945,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlschiene.",
+  "startMs": 21050,
+  "endMs": 22160,
+  "timestampMs": 21605,
+  "confidence": 1
+ },
+ {
+  "text": " Im",
+  "startMs": 22290,
+  "endMs": 22291,
+  "timestampMs": 22290,
+  "confidence": 1
+ },
+ {
+  "text": " Inneren",
+  "startMs": 22420,
+  "endMs": 22730,
+  "timestampMs": 22575,
+  "confidence": 1
+ },
+ {
+  "text": " sitzen",
+  "startMs": 22730,
+  "endMs": 23030,
+  "timestampMs": 22880,
+  "confidence": 1
+ },
+ {
+  "text": " starke",
+  "startMs": 23150,
+  "endMs": 23460,
+  "timestampMs": 23305,
+  "confidence": 1
+ },
+ {
+  "text": " Elektromagnete,",
+  "startMs": 23540,
+  "endMs": 24560,
+  "timestampMs": 24050,
+  "confidence": 1
+ },
+ {
+  "text": " immer",
+  "startMs": 24710,
+  "endMs": 24860,
+  "timestampMs": 24785,
+  "confidence": 1
+ },
+ {
+  "text": " abwechselnd",
+  "startMs": 24860,
+  "endMs": 25520,
+  "timestampMs": 25190,
+  "confidence": 1
+ },
+ {
+  "text": " Nordpol",
+  "startMs": 25520,
+  "endMs": 25940,
+  "timestampMs": 25730,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 25940,
+  "endMs": 26110,
+  "timestampMs": 26025,
+  "confidence": 1
+ },
+ {
+  "text": " Südpol.",
+  "startMs": 26110,
+  "endMs": 26550,
+  "timestampMs": 26330,
+  "confidence": 1
+ },
+ {
+  "text": " Dazwischen",
+  "startMs": 26760,
+  "endMs": 27260,
+  "timestampMs": 27010,
+  "confidence": 1
+ },
+ {
+  "text": " verlaufen",
+  "startMs": 27300,
+  "endMs": 27730,
+  "timestampMs": 27515,
+  "confidence": 1
+ },
+ {
+  "text": " unsichtbare",
+  "startMs": 27730,
+  "endMs": 28300,
+  "timestampMs": 28015,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfelder",
+  "startMs": 28300,
+  "endMs": 28910,
+  "timestampMs": 28605,
+  "confidence": 1
+ },
+ {
+  "text": " tief",
+  "startMs": 28910,
+  "endMs": 29120,
+  "timestampMs": 29015,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 29120,
+  "endMs": 29190,
+  "timestampMs": 29155,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 29240,
+  "endMs": 29370,
+  "timestampMs": 29305,
+  "confidence": 1
+ },
+ {
+  "text": " Stahl",
+  "startMs": 29370,
+  "endMs": 29620,
+  "timestampMs": 29495,
+  "confidence": 1
+ },
+ {
+  "text": " hinein.",
+  "startMs": 29620,
+  "endMs": 29990,
+  "timestampMs": 29805,
+  "confidence": 1
+ },
+ {
+  "text": " Weil",
+  "startMs": 30380,
+  "endMs": 30440,
+  "timestampMs": 30410,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 30440,
+  "endMs": 30610,
+  "timestampMs": 30525,
+  "confidence": 1
+ },
+ {
+  "text": " Zug",
+  "startMs": 30750,
+  "endMs": 30800,
+  "timestampMs": 30775,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 30800,
+  "endMs": 31020,
+  "timestampMs": 30910,
+  "confidence": 1
+ },
+ {
+  "text": " bewegt,",
+  "startMs": 31080,
+  "endMs": 31420,
+  "timestampMs": 31250,
+  "confidence": 1
+ },
+ {
+  "text": " wandern",
+  "startMs": 31710,
+  "endMs": 31940,
+  "timestampMs": 31825,
+  "confidence": 1
+ },
+ {
+  "text": " diese",
+  "startMs": 31940,
+  "endMs": 32200,
+  "timestampMs": 32070,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfelder",
+  "startMs": 32220,
+  "endMs": 32870,
+  "timestampMs": 32545,
+  "confidence": 1
+ },
+ {
+  "text": " blitzschnell",
+  "startMs": 32870,
+  "endMs": 33510,
+  "timestampMs": 33190,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 33530,
+  "endMs": 33800,
+  "timestampMs": 33665,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 33800,
+  "endMs": 33960,
+  "timestampMs": 33880,
+  "confidence": 1
+ },
+ {
+  "text": " Schiene.",
+  "startMs": 33960,
+  "endMs": 34600,
+  "timestampMs": 34280,
+  "confidence": 1
+ },
+ {
+  "text": " Dadurch",
+  "startMs": 34780,
+  "endMs": 35010,
+  "timestampMs": 34895,
+  "confidence": 1
+ },
+ {
+  "text": " entstehen",
+  "startMs": 35010,
+  "endMs": 35540,
+  "timestampMs": 35275,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 35540,
+  "endMs": 35610,
+  "timestampMs": 35575,
+  "confidence": 1
+ },
+ {
+  "text": " Metall",
+  "startMs": 35710,
+  "endMs": 36020,
+  "timestampMs": 35865,
+  "confidence": 1
+ },
+ {
+  "text": " tausende",
+  "startMs": 36020,
+  "endMs": 36410,
+  "timestampMs": 36215,
+  "confidence": 1
+ },
+ {
+  "text": " kreisförmige",
+  "startMs": 36500,
+  "endMs": 37210,
+  "timestampMs": 36855,
+  "confidence": 1
+ },
+ {
+  "text": " elektrische",
+  "startMs": 37210,
+  "endMs": 37840,
+  "timestampMs": 37525,
+  "confidence": 1
+ },
+ {
+  "text": " Wirbelströme.",
+  "startMs": 37850,
+  "endMs": 38920,
+  "timestampMs": 38385,
+  "confidence": 1
+ },
+ {
+  "text": " Jeder",
+  "startMs": 39120,
+  "endMs": 39190,
+  "timestampMs": 39155,
+  "confidence": 1
+ },
+ {
+  "text": " Wirbelstrom",
+  "startMs": 39190,
+  "endMs": 39680,
+  "timestampMs": 39435,
+  "confidence": 1
+ },
+ {
+  "text": " erzeugt",
+  "startMs": 39810,
+  "endMs": 40140,
+  "timestampMs": 39975,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 40140,
+  "endMs": 40350,
+  "timestampMs": 40245,
+  "confidence": 1
+ },
+ {
+  "text": " sein",
+  "startMs": 40490,
+  "endMs": 40590,
+  "timestampMs": 40540,
+  "confidence": 1
+ },
+ {
+  "text": " eigenes",
+  "startMs": 40690,
+  "endMs": 41040,
+  "timestampMs": 40865,
+  "confidence": 1
+ },
+ {
+  "text": " Gegen-Magnetfeld,",
+  "startMs": 41040,
+  "endMs": 41910,
+  "timestampMs": 41475,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 42040,
+  "endMs": 42210,
+  "timestampMs": 42125,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 42220,
+  "endMs": 42400,
+  "timestampMs": 42310,
+  "confidence": 1
+ },
+ {
+  "text": " Bewegung",
+  "startMs": 42400,
+  "endMs": 42890,
+  "timestampMs": 42645,
+  "confidence": 1
+ },
+ {
+  "text": " entgegenwirkt.",
+  "startMs": 42890,
+  "endMs": 43920,
+  "timestampMs": 43405,
+  "confidence": 1
+ },
+ {
+  "text": " So",
+  "startMs": 43920,
+  "endMs": 44040,
+  "timestampMs": 43980,
+  "confidence": 1
+ },
+ {
+  "text": " entsteht",
+  "startMs": 44190,
+  "endMs": 44400,
+  "timestampMs": 44295,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 44530,
+  "endMs": 44760,
+  "timestampMs": 44645,
+  "confidence": 1
+ },
+ {
+  "text": " gewaltige",
+  "startMs": 44760,
+  "endMs": 45300,
+  "timestampMs": 45030,
+  "confidence": 1
+ },
+ {
+  "text": " Bremskraft,",
+  "startMs": 45300,
+  "endMs": 45970,
+  "timestampMs": 45635,
+  "confidence": 1
+ },
+ {
+  "text": " komplett",
+  "startMs": 46190,
+  "endMs": 46510,
+  "timestampMs": 46350,
+  "confidence": 1
+ },
+ {
+  "text": " berührungslos.",
+  "startMs": 46510,
+  "endMs": 47600,
+  "timestampMs": 47055,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 47770,
+  "endMs": 47771,
+  "timestampMs": 47770,
+  "confidence": 1
+ },
+ {
+  "text": " gesamte",
+  "startMs": 47790,
+  "endMs": 48160,
+  "timestampMs": 47975,
+  "confidence": 1
+ },
+ {
+  "text": " Bewegungsenergie",
+  "startMs": 48160,
+  "endMs": 49040,
+  "timestampMs": 48600,
+  "confidence": 1
+ },
+ {
+  "text": " wird",
+  "startMs": 49040,
+  "endMs": 49200,
+  "timestampMs": 49120,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 49300,
+  "endMs": 49520,
+  "timestampMs": 49410,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 49640,
+  "endMs": 49700,
+  "timestampMs": 49670,
+  "confidence": 1
+ },
+ {
+  "text": " Wärme",
+  "startMs": 49700,
+  "endMs": 50010,
+  "timestampMs": 49855,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 50020,
+  "endMs": 50130,
+  "timestampMs": 50075,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 50130,
+  "endMs": 50300,
+  "timestampMs": 50215,
+  "confidence": 1
+ },
+ {
+  "text": " Schiene",
+  "startMs": 50300,
+  "endMs": 50690,
+  "timestampMs": 50495,
+  "confidence": 1
+ },
+ {
+  "text": " umgewandelt.",
+  "startMs": 50690,
+  "endMs": 51340,
+  "timestampMs": 51015,
+  "confidence": 1
+ },
+ {
+  "text": " Null",
+  "startMs": 51560,
+  "endMs": 51820,
+  "timestampMs": 51690,
+  "confidence": 1
+ },
+ {
+  "text": " Reibung,",
+  "startMs": 51820,
+  "endMs": 52410,
+  "timestampMs": 52115,
+  "confidence": 1
+ },
+ {
+  "text": " null",
+  "startMs": 52410,
+  "endMs": 52670,
+  "timestampMs": 52540,
+  "confidence": 1
+ },
+ {
+  "text": " Verschleiß,",
+  "startMs": 52670,
+  "endMs": 53290,
+  "timestampMs": 52980,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 53560,
+  "endMs": 53640,
+  "timestampMs": 53600,
+  "confidence": 1
+ },
+ {
+  "text": " selbst",
+  "startMs": 53640,
+  "endMs": 54020,
+  "timestampMs": 53830,
+  "confidence": 1
+ },
+ {
+  "text": " bei",
+  "startMs": 54030,
+  "endMs": 54230,
+  "timestampMs": 54130,
+  "confidence": 1
+ },
+ {
+  "text": " Regen",
+  "startMs": 54230,
+  "endMs": 54550,
+  "timestampMs": 54390,
+  "confidence": 1
+ },
+ {
+  "text": " oder",
+  "startMs": 54570,
+  "endMs": 54820,
+  "timestampMs": 54695,
+  "confidence": 1
+ },
+ {
+  "text": " Eis",
+  "startMs": 54820,
+  "endMs": 54840,
+  "timestampMs": 54830,
+  "confidence": 1
+ },
+ {
+  "text": " greift",
+  "startMs": 55090,
+  "endMs": 55410,
+  "timestampMs": 55250,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 55410,
+  "endMs": 55610,
+  "timestampMs": 55510,
+  "confidence": 1
+ },
+ {
+  "text": " Bremse",
+  "startMs": 55610,
+  "endMs": 55990,
+  "timestampMs": 55800,
+  "confidence": 1
+ },
+ {
+  "text": " sofort.",
+  "startMs": 55990,
+  "endMs": 56600,
+  "timestampMs": 56295,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 56710,
+  "endMs": 56810,
+  "timestampMs": 56760,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 57000,
+  "endMs": 57090,
+  "timestampMs": 57045,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 57090,
+  "endMs": 57480,
+  "timestampMs": 57285,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 57480,
+  "endMs": 57810,
+  "timestampMs": 57645,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 57810,
+  "endMs": 57920,
+  "timestampMs": 57865,
+  "confidence": 1
+ },
+ {
+  "text": " Wirbelstrombremse",
+  "startMs": 58030,
+  "endMs": 58960,
+  "timestampMs": 58495,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 58960,
+  "endMs": 59160,
+  "timestampMs": 59060,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 59160,
+  "endMs": 59310,
+  "timestampMs": 59235,
+  "confidence": 1
+ },
+ {
+  "text": " cleversten",
+  "startMs": 59310,
+  "endMs": 59840,
+  "timestampMs": 59575,
+  "confidence": 1
+ },
+ {
+  "text": " Erfindungen",
+  "startMs": 59840,
+  "endMs": 60360,
+  "timestampMs": 60100,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 60360,
+  "endMs": 60440,
+  "timestampMs": 60400,
+  "confidence": 1
+ },
+ {
+  "text": " Hochgeschwindigkeitsverkehr,",
+  "startMs": 60440,
+  "endMs": 61630,
+  "timestampMs": 61035,
+  "confidence": 1
+ },
+ {
+  "text": " reine",
+  "startMs": 61720,
+  "endMs": 62040,
+  "timestampMs": 61880,
+  "confidence": 1
+ },
+ {
+  "text": " Physik",
+  "startMs": 62040,
+  "endMs": 62430,
+  "timestampMs": 62235,
+  "confidence": 1
+ },
+ {
+  "text": " statt",
+  "startMs": 62430,
+  "endMs": 62730,
+  "timestampMs": 62580,
+  "confidence": 1
+ },
+ {
+  "text": " Reibung.",
+  "startMs": 62770,
+  "endMs": 63240,
+  "timestampMs": 63005,
+  "confidence": 1
+ }
+]

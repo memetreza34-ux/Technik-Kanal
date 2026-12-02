@@ -8,6 +8,11 @@ import {WaterNightScene} from './scenes/WaterNight';
 import {WendeschuetzScene} from './scenes/WendeschuetzScene';
 import {WechselrichterScene} from './scenes/Wechselrichter';
 import {WaermepumpeScene} from './scenes/Waermepumpe';
+import {AufzugFangbremseScene} from './scenes/AufzugFangbremse';
+import {HeizkoerperFensterScene} from './scenes/HeizkoerperFenster';
+import {SteckdoseDauerlastScene} from './scenes/SteckdoseDauerlast';
+import {HeizkoerperEntlueftenScene} from './scenes/HeizkoerperEntlueften';
+import {WirbelstrombremseScene} from './scenes/Wirbelstrombremse';
 import {FrameSceneOverlay} from '../frame/FrameOverlay';
 import {Shade, Z} from '../frame/Frame';
 import {DipToDark, NightRace, NightSceneOverlay, NightShade, NightTop, XrayTag} from './overlay/Night';
@@ -29,6 +34,11 @@ const SCENES: Record<string, SceneComp> = {
   wendeschuetz: WendeschuetzScene,
   wechselrichter: WechselrichterScene,
   waermepumpe: WaermepumpeScene,
+  'aufzug-fangbremse': AufzugFangbremseScene,
+  'heizkoerper-fenster': HeizkoerperFensterScene,
+  'steckdose-dauerlast': SteckdoseDauerlastScene,
+  'heizkoerper-entlueften': HeizkoerperEntlueftenScene,
+  wirbelstrombremse: WirbelstrombremseScene,
 };
 
 // Dezente Geräusche an Schlüsselmomenten (Beat-ID, Versatz in s, Datei, Lautstärke).
@@ -74,6 +84,39 @@ const SFX: Record<string, [string, number, string, number][]> = {
     ['done:Mikrowelle', 0.0, 'https://remotion.media/ding.wav', 0.35],
     ['jahr', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
     ['tipp', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
+  ],
+  'aufzug-fangbremse': [
+    ['frage@reißt', 0, 'https://remotion.media/switch.wav', 0.45],
+    ['regler', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+    ['regler@schlägt', 0, 'https://remotion.media/mouse-click.wav', 0.45],
+    ['keile', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+    ['keile@fest', 0, 'https://remotion.media/switch.wav', 0.5],
+  ],
+  'heizkoerper-fenster': [
+    ['kalt', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+    ['walze', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+  ],
+  'steckdose-dauerlast': [
+    ['vergleich', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['kontakt', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+    ['teufelskreis', -0.1, 'https://remotion.media/whoosh.wav', 0.25],
+    ['loesung', -0.1, 'https://remotion.media/ding.wav', 0.35],
+  ],
+  'heizkoerper-entlueften': [
+    ['luft', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['sperre', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['entlueften', -0.1, 'https://remotion.media/switch.wav', 0.3],
+    ['druck', -0.1, 'https://remotion.media/mouse-click.wav', 0.35],
+    ['tipp', -0.1, 'https://remotion.media/ding.wav', 0.35],
+  ],
+  wirbelstrombremse: [
+    ['scheibe', -0.1, 'https://remotion.media/whoosh.wav', 0.24],
+    ['magnet', -0.1, 'https://remotion.media/switch.wav', 0.35],
+    ['pole', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['wirbel', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['gegenfeld', -0.1, 'https://remotion.media/mouse-click.wav', 0.35],
+    ['waerme', -0.1, 'https://remotion.media/whoosh.wav', 0.22],
+    ['fazit', -0.1, 'https://remotion.media/ding.wav', 0.35],
   ],
 };
 
