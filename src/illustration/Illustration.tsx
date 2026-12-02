@@ -1,9 +1,9 @@
 import React from 'react';
-import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FONT} from '../short/brand';
 
-// Beschriftungs-Ebene für Langvideo-Standbilder (1920×1080).
-// Das KI-Bild enthält nie Text – Labels, Pfeile, Formeln und Diagramme setzen wir hier exakt darüber.
+// Beschriftungs-Ebene für Langvideo-Standbilder & 3D-Videos (1920×1080).
+// Das Bild/Video enthält nie Text – Labels, Pfeile, Formeln und Diagramme setzen wir hier exakt darüber.
 // Koordinaten in Pixeln des 1920×1080-Bildes.
 
 export type Pt = [number, number];
@@ -11,15 +11,17 @@ export type Pt = [number, number];
 /** in = Sekunde (ab Bildbeginn), ab der das Element eingeblendet wird; ohne in sofort sichtbar. */
 export type Label = {at: Pt; text: string; sub?: string; to?: Pt; tone?: 'main' | 'signal' | 'danger' | 'plain'; in?: number};
 export type Arrow = {from: Pt; to: Pt; tone?: Label['tone']; curve?: number; in?: number};
-export type Card = {at: Pt; title?: string; lines: {text: string; tone?: Label['tone']; big?: boolean}[]};
+export type Card = {at: Pt; title?: string; in?: number; lines: {text: string; tone?: Label['tone']; big?: boolean}[]};
 export type Chart = {
   box: [number, number, number, number]; // x, y, Breite, Höhe
   x: string; y: string;
+  in?: number;
   series: {points: Pt[]; tone?: Label['tone']}[]; // Werte 0..1 in beiden Achsen
   marks?: {at: number; text: string; tone?: Label['tone']}[]; // x-Position 0..1
 };
 export type IllustrationProps = {
-  image: string; // Pfad relativ zu public/
+  image?: string; // Pfad relativ zu public/
+  video?: string; // Optionales 3D-Video relativ zu public/
   theme?: 'dark' | 'light';
   title?: string;
   labels?: Label[];
@@ -32,7 +34,7 @@ export type IllustrationProps = {
 
 const TONE = {main: '#FF9A3C', signal: '#3FD6F0', danger: '#FF5C5C', plain: '#FFFFFF'};
 
-export const Illustration: React.FC<IllustrationProps> = ({image, theme = 'dark', title, labels = [], arrows = [], cards = [], chart, focus}) => {
+export const Illustration: React.FC<IllustrationProps> = ({image, video, theme = 'dark', title, labels = [], arrows = [], cards = [], chart, focus}) => {
   const ink = theme === 'dark' ? '#FFFFFF' : '#1B2330';
   const panel = theme === 'dark' ? 'rgba(10,16,28,0.78)' : 'rgba(255,255,255,0.9)';
   const border = theme === 'dark' ? 'rgba(255,255,255,0.22)' : 'rgba(27,35,48,0.18)';
@@ -44,7 +46,11 @@ export const Illustration: React.FC<IllustrationProps> = ({image, theme = 'dark'
   const textShadow = theme === 'dark' ? '0 2px 10px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.9)' : '0 1px 8px rgba(255,255,255,.9), 0 0 2px rgba(255,255,255,.9)';
   return (
     <AbsoluteFill style={{fontFamily: FONT.ui}}>
-      <Img src={staticFile(image)} style={{width: 1920, height: 1080, objectFit: 'cover'}} />
+      {video ? (
+        <OffthreadVideo muted src={staticFile(video)} style={{width: 1920, height: 1080, objectFit: 'cover'}} />
+      ) : image ? (
+        <Img src={staticFile(image)} style={{width: 1920, height: 1080, objectFit: 'cover'}} />
+      ) : null}
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
         <defs>
           {Object.entries(TONE).map(([k, c]) => (
@@ -78,7 +84,7 @@ export const Illustration: React.FC<IllustrationProps> = ({image, theme = 'dark'
           const k = a.tone ?? 'main';
           return <path key={i} opacity={show(a.in)} d={`M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}`} stroke={TONE[k === 'plain' ? 'plain' : k]} strokeWidth={7} fill="none" strokeLinecap="round" markerEnd={`url(#head-${k})`} />;
         })}
-        {chart ? <ChartSvg chart={chart} ink={ink} panel={panel} border={border} /> : null}
+        {chart ? <g opacity={show(chart.in)}><ChartSvg chart={chart} ink={ink} panel={panel} border={border} /></g> : null}
       </svg>
       {title ? (
         <div style={{position: 'absolute', top: 60, left: 80, display: 'flex', alignItems: 'center', gap: 18, color: ink, fontWeight: 800, fontSize: 42, letterSpacing: 0.3, textShadow}}>
@@ -97,7 +103,7 @@ export const Illustration: React.FC<IllustrationProps> = ({image, theme = 'dark'
         );
       })}
       {cards.map((c, i) => (
-        <div key={i} style={{position: 'absolute', left: c.at[0], top: c.at[1], padding: '22px 30px', borderRadius: 20, background: panel, border: `2px solid ${border}`, color: ink, minWidth: 320}}>
+        <div key={i} style={{opacity: show(c.in), position: 'absolute', left: c.at[0], top: c.at[1], padding: '22px 30px', borderRadius: 20, background: panel, border: `2px solid ${border}`, color: ink, minWidth: 320}}>
           {c.title ? <div style={{fontSize: 26, fontWeight: 700, opacity: 0.7, marginBottom: 10}}>{c.title}</div> : null}
           {c.lines.map((ln, j) => (
             <div key={j} style={{fontSize: ln.big ? 64 : 36, fontWeight: 800, color: tone(ln.tone), lineHeight: 1.25, whiteSpace: 'nowrap'}}>{ln.text}</div>

@@ -1,0 +1,201 @@
+{
+  "audio": "render-input/wie-funktioniert-gps.wav",
+  "end": 360.0,
+  "scenes": [
+    {
+      "start": 0,
+      "video": "illustration/wie-funktioniert-gps/clip_01.mp4",
+      "theme": "dark",
+      "title": "GPS – Wie findet dich dein Handy auf den Meter genau?",
+      "labels": [
+        {"at": [1340, 780], "to": [980, 690], "text": "Blauer Punkt", "sub": "Genau auf wenige Meter", "tone": "signal", "in": 1.7},
+        {"at": [520, 260], "to": [740, 290], "text": "30+ Satelliten", "sub": "20.200 km · 14.000 km/h", "tone": "main", "in": 15.8}
+      ],
+      "cards": [
+        {
+          "at": [1210, 80],
+          "title": "DAS RÄTSEL",
+          "in": 26.5,
+          "lines": [
+            {"text": "1 µs Zeitfehler", "tone": "danger"},
+            {"text": "= 300 m daneben!", "tone": "main", "big": true}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 37.59,
+      "video": "illustration/wie-funktioniert-gps/clip_02.mp4",
+      "theme": "dark",
+      "title": "1 · Der größte Irrtum: Dein Handy sendet nichts",
+      "labels": [
+        {"at": [580, 680], "to": [480, 560], "text": "Nur Empfänger", "sub": "Wie ein Autoradio – auch im Flugmodus", "tone": "signal", "in": 10.6},
+        {"at": [1380, 300], "to": [1120, 340], "text": "Position + Atomzeit", "sub": "1.575,42 MHz · Lichtgeschwindigkeit", "tone": "main", "in": 21.5}
+      ],
+      "cards": [
+        {
+          "at": [1400, 780],
+          "title": "EINWEG-FUNK",
+          "in": 3.1,
+          "lines": [
+            {"text": "Satellit → Handy", "tone": "signal"},
+            {"text": "Kein Rückkanal nötig", "tone": "plain"}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 80.18,
+      "video": "illustration/wie-funktioniert-gps/clip_03.mp4",
+      "theme": "dark",
+      "title": "2 · Laufzeit × Lichtgeschwindigkeit = Distanz",
+      "labels": [
+        {"at": [430, 340], "to": [560, 460], "text": "Blitz → Donner", "sub": "Gleiches Laufzeit-Prinzip", "tone": "main", "in": 5.9},
+        {"at": [1380, 320], "to": [1080, 480], "text": "ca. 67 Millisekunden", "sub": "× 299.792 km/s = 20.200 km", "tone": "signal", "in": 26.8}
+      ],
+      "cards": [
+        {
+          "at": [80, 790],
+          "title": "LAUFZEIT-FORMEL",
+          "in": 26.8,
+          "lines": [
+            {"text": "0,067 s × c", "tone": "signal"},
+            {"text": "≈ 20.200 km", "tone": "main", "big": true}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 122.66,
+      "video": "illustration/wie-funktioniert-gps/clip_04.mp4",
+      "theme": "light",
+      "title": "3 · Atomuhr im All vs. Quarzuhr in der Hand",
+      "labels": [
+        {"at": [1260, 300], "to": [1420, 440], "text": "Rubidium & Cäsium", "sub": "Präzision auf Nanosekunden", "tone": "signal", "in": 21.7},
+        {"at": [1280, 760], "to": [990, 710], "text": "Billiger Quarzkristall", "sub": "Driftet mehrere ms pro Tag", "tone": "danger", "in": 29.8}
+      ],
+      "cards": [
+        {
+          "at": [80, 170],
+          "title": "LICHTGESCHWINDIGKEIT",
+          "in": 7.0,
+          "lines": [
+            {"text": "1 µs  →  300 m", "tone": "main"},
+            {"text": "1 ns  →  30 cm", "tone": "signal"}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 167.58,
+      "video": "illustration/wie-funktioniert-gps/clip_05.mp4",
+      "theme": "dark",
+      "title": "4 · Trilateration: Warum du zwingend 4 Satelliten brauchst",
+      "labels": [
+        {"at": [460, 320], "to": [720, 460], "text": "1–3 Kugeln", "sub": "3D-Position nur bei exakter Uhr", "tone": "main", "in": 8.2},
+        {"at": [1400, 420], "to": [980, 520], "text": "4. Satellit = Trick!", "sub": "Löst X, Y, Z + Uhrenfehler Δt", "tone": "signal", "in": 47.4}
+      ],
+      "cards": [
+        {
+          "at": [1380, 760],
+          "title": "4 GLEICHUNGEN",
+          "in": 52.5,
+          "lines": [
+            {"text": "Länge · Breite · Höhe", "tone": "plain"},
+            {"text": "+ Handyuhr Δt korrigiert", "tone": "signal"}
+          ]
+        }
+      ]
+    },
+    {
+      "start": 228.25,
+      "video": "illustration/wie-funktioniert-gps/clip_06.mp4",
+      "theme": "dark",
+      "title": "5 · Störfaktor Atmosphäre & Häuserschluchten",
+      "labels": [
+        {"at": [1340, 210], "to": [1120, 120], "text": "Ionosphäre & Wolken", "sub": "Bremsen Funkwellen um Nanosekunden", "tone": "main", "in": 8.0},
+        {"at": [620, 480], "to": [490, 420], "text": "Mehrwege-Effekt", "sub": "Umweg über Glasfassade", "tone": "danger", "in": 24.0},
+        {"at": [1360, 620], "to": [1080, 560], "text": "GPS + Galileo + L1/L5", "sub": "Filtert Reflexionen sofort aus", "tone": "signal", "in": 39.1}
+      ]
+    },
+    {
+      "start": 272.64,
+      "video": "illustration/wie-funktioniert-gps/clip_07.mp4",
+      "theme": "dark",
+      "title": "6 · Ohne Albert Einstein wäre GPS sofort nutzlos",
+      "labels": [
+        {"at": [460, 340], "to": [630, 380], "text": "Schwächere Gravitation", "sub": "+45 µs/Tag schneller", "tone": "signal", "in": 17.6},
+        {"at": [1360, 760], "to": [1510, 700], "text": "Hohe Geschwindigkeit", "sub": "−7 µs/Tag langsamer", "tone": "main", "in": 14.7}
+      ],
+      "cards": [
+        {
+          "at": [80, 750],
+          "title": "EINSTEIN-BILANZ PRO TAG",
+          "in": 34.0,
+          "lines": [
+            {"text": "+38 µs Zeitvorsprung", "tone": "signal"},
+            {"text": "= 11,4 km/Tag Fehler!", "tone": "danger", "big": true}
+          ]
+        }
+      ],
+      "chart": {
+        "box": [1320, 120, 520, 320],
+        "x": "Zeit (Tage)",
+        "y": "Fehler",
+        "in": 39.5,
+        "series": [
+          {"points": [[0, 0], [0.33, 0.33], [0.66, 0.66], [1, 1]], "tone": "danger"},
+          {"points": [[0, 0.02], [0.33, 0.02], [0.66, 0.02], [1, 0.02]], "tone": "signal"}
+        ],
+        "marks": [
+          {"at": 0.48, "text": ">11 km/Tag Drift", "tone": "danger"}
+        ]
+      }
+    },
+    {
+      "start": 318.30,
+      "video": "illustration/wie-funktioniert-gps/clip_08.mp4",
+      "theme": "dark",
+      "title": "Alles greift perfekt ineinander",
+      "labels": [
+        {"at": [520, 220], "to": [780, 260], "text": "Atomuhr + Relativität", "sub": "Im Orbit synchronisiert", "tone": "main", "in": 6.0},
+        {"at": [1380, 760], "to": [980, 820], "text": "4+ Satelliten · Passiv", "sub": "Auf wenige Meter genau", "tone": "signal", "in": 28.5}
+      ],
+      "cards": [
+        {
+          "at": [1400, 100],
+          "title": "TECHNIK VERSTEHEN",
+          "in": 33.0,
+          "lines": [
+            {"text": "Lichtlaufzeit + 4. Satellit", "tone": "signal"},
+            {"text": "+ Einsteins Relativität", "tone": "main"}
+          ]
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {"at": 0.1, "src": "sfx/impact-sub.wav", "volume": 0.35},
+    {"at": 26.5, "src": "sfx/spark-zap.wav", "volume": 0.25},
+    {"at": 37.6, "src": "sfx/whoosh-soft.wav", "volume": 0.30},
+    {"at": 59.0, "src": "sfx/hum-electric.wav", "volume": 0.22},
+    {"at": 80.2, "src": "sfx/whoosh-soft.wav", "volume": 0.30},
+    {"at": 87.8, "src": "sfx/spark-zap.wav", "volume": 0.30},
+    {"at": 107.0, "src": "sfx/click-mech.wav", "volume": 0.30},
+    {"at": 122.7, "src": "sfx/whoosh-fast.wav", "volume": 0.30},
+    {"at": 144.4, "src": "sfx/hum-electric.wav", "volume": 0.22},
+    {"at": 161.7, "src": "sfx/impact-sub.wav", "volume": 0.28},
+    {"at": 167.6, "src": "sfx/whoosh-soft.wav", "volume": 0.30},
+    {"at": 175.8, "src": "sfx/click-mech.wav", "volume": 0.25},
+    {"at": 178.3, "src": "sfx/click-mech.wav", "volume": 0.25},
+    {"at": 186.5, "src": "sfx/click-mech.wav", "volume": 0.25},
+    {"at": 215.0, "src": "sfx/chime-clear.wav", "volume": 0.35},
+    {"at": 228.3, "src": "sfx/whoosh-soft.wav", "volume": 0.30},
+    {"at": 252.3, "src": "sfx/spark-zap.wav", "volume": 0.28},
+    {"at": 267.4, "src": "sfx/chime-clear.wav", "volume": 0.30},
+    {"at": 272.6, "src": "sfx/whoosh-fast.wav", "volume": 0.30},
+    {"at": 306.7, "src": "sfx/impact-sub.wav", "volume": 0.32},
+    {"at": 318.3, "src": "sfx/whoosh-soft.wav", "volume": 0.30},
+    {"at": 353.9, "src": "sfx/chime-clear.wav", "volume": 0.38}
+  ]
+}

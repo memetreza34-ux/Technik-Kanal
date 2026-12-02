@@ -49,7 +49,9 @@ Die Renderprüfung kontrolliert Bildformat, Bildrate, Laufzeit und Audiospur. Vo
 
 Die früheren Dateien bleiben über den Git-Verlauf vor der YouTube-Umstellung wiederherstellbar.
 
-## Shorts (9:16, 30–60 s)
+## Shorts (9:16, 60–90 s)
+Reguläre Shorts dauern 60 bis 90 Sekunden. Kürzere Clips dienen als ausdrücklich gewünschte Produktions- oder Stiltests.
+
 Pro Short ein Ordner `shorts/YYYY-MM-DD_thema/` mit `short.json` (Szenen, eine Zeile Sprechtext pro Szene), `script-fliesstext.txt` (dieselben Zeilen) und `quellen.md`.
 
 ```bash

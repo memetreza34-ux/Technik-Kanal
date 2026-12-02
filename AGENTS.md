@@ -4,7 +4,7 @@ YouTube-Kanal „Technik verstehen“: Technik einfach erklärt, auf **Deutsch**
 
 | Format | Größe | Art | Regeln |
 |---|---|---|---|
-| **Short** | 9:16, 1080×1920, 30 fps | animierte Szene (oft 3D), Untertitel | [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
+| **Short** | 9:16, 1080×1920, 30 fps, 60–90 s | animierte Szene (oft 3D), Untertitel | [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
 | **Langvideo** | 16:9, 1920×1080, 30 fps | beschriftete KI-Standbilder im Takt der Stimme | [docs/BILDWELT-LANGVIDEO.md](docs/BILDWELT-LANGVIDEO.md) |
 
 Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Quellen pro Video in `quellen.md`.
@@ -37,6 +37,8 @@ npm run short:captions -- <ordner>               # schreibt <ordner>/audio/capti
 Funktioniert für `shorts/…` und `videos/…`. `.wav`/`.mp4` kommen nicht ins Git.
 
 ## 2. Short bauen
+
+Plane reguläre Shorts auf **60 bis 90 Sekunden**. Miss die Laufzeit am erzeugten Sprechertext und gib jedem Bildwechsel einen sichtbaren Erklärungsschritt. Die 15-Sekunden-Clips sind Stiltests.
 
 Vorlagen: `shorts/2026-11-15_waermepumpe/` (3D, Nacht-Welt – **der Maßstab**), weitere in `shorts/`.
 
@@ -102,6 +104,8 @@ videos/<YYYY-MM-DD>_<thema>/
    npx remotion render src/index.ts Bildfolge videos/<ordner>/export/video.mp4 --props=videos/<ordner>/video.json --codec=h264 --audio-codec=aac --crf=18
    ```
 7. Prüfen (Abschnitt 5).
+
+Die GPS-Folge nutzt zusätzlich lokale MP4-Einspieler unter `public/illustration/wie-funktioniert-gps/` und WAV-Effekte unter `public/sfx/`. Die Konfiguration `videos/2026-11-29_wie-funktioniert-gps/video.json` enthält die genauen Pfade. Stelle die Medien von der Produktions-SSD bereit, wenn du den GPS-Export neu renderst.
 
 Code: `src/illustration/Illustration.tsx` (Beschriftung), `src/illustration/Bildfolge.tsx` (Video aus Bildern). Labels: `tone` = `main` (orange), `signal` (cyan), `danger` (rot), `plain`; `at` = Textanker, `to` = Punkt am Bauteil, Koordinaten in 1920×1080.
 

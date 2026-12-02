@@ -1,0 +1,55 @@
+Du stehst mitten in einer fremden Stadt, tippst auf die Karte in deinem Smartphone, und ein kleiner blauer Punkt zeigt auf wenige Meter genau, an welcher Straßenecke du stehst.
+Sogar im Flugmodus, ohne mobiles Internet und ohne WLAN funktioniert diese Ortung zuverlässig.
+Möglich machen das über dreißig Satelliten, die in über zwanzigtausend Kilometern Höhe mit rund vierzehntausend Kilometern pro Stunde um die Erde rasen.
+Doch woher weiß dein winziger Smartphone-Chip so exakt, wo du bist, wenn schon eine einzige millionstel Sekunde Zeitfehler deine Position um dreihundert Meter verschieben würde?
+Die Antwort verbindet Atomuhren im Weltraum mit einem überraschenden Trick bei deinem Handy und sogar mit Einsteins Relativitätstheorie.
+
+Bevor wir ins All fliegen, räumen wir zuerst mit dem größten Irrtum auf: Dein Smartphone funkt beim GPS niemals zu den Satelliten hinauf.
+Es ist ein reiner Empfänger, genau wie ein klassisches Autoradio.
+Genau deshalb funktioniert die Ortung auch mitten auf dem Ozean oder tief in den Bergen ohne jedes Mobilfunknetz.
+Stattdessen senden die GPS-Satelliten ununterbrochen zwei einfache Informationen Richtung Erde: „Wo genau befinde ich mich gerade auf meiner Bahn?“ – und: „Wie spät ist es auf meiner Atomuhr auf die Nanosekunde genau?“
+Dieses Funksignal reist auf der festen Frequenz von 1.575,42 Megahertz mit Lichtgeschwindigkeit durch das Vakuum – also mit rund dreihunderttausend Kilometern pro Sekunde.
+
+Aber wie wird aus einer gesendeten Uhrzeit bitte eine präzise Entfernung?
+Das Prinzip kennst du bereits von jedem Sommergewitter: Siehst du den Blitz und zählst die Sekunden bis zum Donner, weißt du sofort, wie weit das Gewitter entfernt ist.
+Bei GPS ist das Funksignal genau dieser Blitz, nur noch viel schneller.
+Dein Smartphone liest aus dem empfangenen Datenpaket, zu welcher exakten Uhrzeit der Satellit das Signal abgeschickt hat, und vergleicht sie mit der Ankunftszeit.
+Braucht das Signal beispielsweise siebenundsechzig Millisekunden vom Orbit bis in deine Hand, multipliziert der Chip diese Laufzeit mit der Lichtgeschwindigkeit – und kennt sofort die exakte Distanz von rund zwanzigtausendzweihundert Kilometern.
+Das klingt auf dem Papier simpel – bis man nachrechnet, wie gnadenlos genau die Uhren dafür laufen müssen.
+
+Licht legt in einer einzigen Sekunde fast dreihunderttausend Kilometer zurück.
+In einer einzigen millionstel Sekunde – einer Mikrosekunde – fliegt das Signal immerhin dreihundert Meter weit.
+Und in nur einer milliardstel Sekunde, also einer einzigen Nanosekunde, bewegt sich die Funkwelle immer noch rund dreißig Zentimeter!
+Deshalb trägt jeder GPS-Satellit gleich mehrere extrem stabile Rubidium- und Cäsium-Atomuhren an Bord, die in Millionen von Jahren kaum eine Sekunde abweichen.
+In deinem Smartphone dagegen steckt nur ein winziger, günstiger Quarzkristall für wenige Cent, der pro Tag um mehrere Millisekunden falsch geht.
+Würde dein Chip dieser billigen Handyuhr blind vertrauen, wärst du innerhalb weniger Augenblicke angeblich hunderte Kilometer weit entfernt.
+Wie also löst die Technik dieses scheinbar unmögliche Uhrenproblem?
+
+Mit nur einem einzigen Satelliten kennst du lediglich deinen genauen Abstand zu ihm.
+Geometrisch bedeutet das: Du könntest dich überall auf einer riesigen Kugel um diesen Satelliten herum befinden.
+Kommt ein zweiter Satellit dazu, schneiden sich zwei gewaltige Kugeln im Raum – und übrig bleibt nur noch ein großer Schnittkreis auf der Erdoberfläche.
+Erst ein dritter Satellit schrumpft diesen Kreis auf zwei einzelne mögliche Schnittpunkte zusammen.
+Einer davon schwebt meist unlogisch weit draußen im Weltraum, der andere liegt auf der Erdoberfläche – also genau dein Standort in drei Dimensionen.
+Theoretisch wären drei Satelliten also genug – praktisch stimmt deine billige Handyuhr aber hinten und vorne nicht!
+Wenn deine Uhr nur um eine hundertstel Sekunde falsch geht, treffen sich die drei Kugeln gar nicht erst an einem Punkt.
+Genau hier kommt der entscheidende Trick: Dein Handy braucht zwingend einen vierten Satelliten.
+Mit vier Abstandsgleichungen löst der Chip vier Unbekannte gleichzeitig: deine Länge, deine Breite, deine Höhe und den genauen Fehler deiner eigenen Handyuhr – und rechnet seine eigene Ungenauigkeit einfach komplett heraus!
+
+Selbst wenn vier Satelliten sichtbar sind und der Uhrenfehler herausgerechnet ist, fliegt das Funksignal nicht durch ein perfektes Nichts.
+Weit oben in der Ionosphäre bremsen elektrisch geladene Teilchen die Funkwellen minimal ab, und weiter unten in der Troposphäre sorgen Wasserdampf und dichte Wolken für weitere winzige Verzögerungen von einigen Nanosekunden.
+Noch schwieriger wird es zwischen hohen Häuserfassaden in der Stadt: Prallt das GPS-Signal erst von einer gläsernen Hauswand ab, bevor es dein Smartphone erreicht, legt es einen Umweg zurück.
+Durch diesen sogenannten Mehrwege-Effekt springt dein blauer Punkt plötzlich auf die falsche Straßenseite.
+Moderne Smartphones empfangen deshalb gleichzeitig mehrere Frequenzen sowie Signale von europäischen Galileo- und weiteren Satelliten, um verzögerte oder reflektierte Wellen sofort auszusortieren.
+
+Und als wäre das noch nicht genug Präzision, spielt oben im Orbit sogar Albert Einstein persönlich mit.
+Weil sich die Satelliten mit rund vierzehntausend Kilometern pro Stunde extrem schnell bewegen, ticken ihre Atomuhren laut spezieller Relativitätstheorie pro Tag etwa sieben Mikrosekunden langsamer als unsere Uhren am Boden.
+Gleichzeitig ist die Schwerkraft der Erde in zwanzigtausend Kilometern Höhe aber deutlich schwächer als hier unten auf der Straße.
+Laut allgemeiner Relativitätstheorie laufen die Atomuhren im schwächeren Schwerefeld deshalb um rund fünfundvierzig Mikrosekunden pro Tag schneller.
+Zählt man beide Effekte zusammen, gehen die Satellitenuhren jeden einzelnen Tag achtunddreißig Mikrosekunden vor.
+Ohne eine eingebaute relativistische Korrektur würde sich jeden Tag ein Positionsfehler von über elf Kilometern aufsummieren – das gesamte System wäre nach wenigen Stunden völlig unbrauchbar!
+
+Fassen wir also zusammen, was jedes Mal passiert, wenn du nur kurz auf die Karte schaust:
+Über zwanzigtausend Kilometer über dir rasen rund dreißig Satelliten mit Atomuhren, deren Takt sogar Einsteins Relativitätstheorie mit einberechnet.
+Ihre Funksignale rasen mit Lichtgeschwindigkeit durch Ionosphäre und Atmosphäre hinab in deinen winzigen Empfänger.
+Aus mindestens vier Satelliten berechnet dein Smartphone gleichzeitig seine genaue Position im Raum und korrigiert seine eigene billige Quarzuhr auf wenige Nanosekunden herunter.
+All das geschieht völlig passiv, ohne einen einzigen Funkspruch zurück ins All – und innerhalb von Sekundenbruchteilen, genau in dem Moment, in dem der kleine blaue Punkt auf deinem Bildschirm erscheint.
