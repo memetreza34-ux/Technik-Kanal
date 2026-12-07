@@ -76,8 +76,9 @@ Ablauf:
 - **Hintergrund immer klar – entweder tiefes Schwarz oder echte Umgebung:** Kein künstliches Sci-Fi-/Neon-Bodenraster, keine komischen Studio-Säulen, keine Deko-Partikel und keine grellweißen Leerräume. **Ein einzelner Gegenstand/Mechanismus im Fokus → reines Schwarz (`add_black_stage()`, nichts anderes im Bild). Mehrere Objekte oder Raumbezug → echte, gedimmte Umgebung** (Werkbank, Küche, Flur, Gleis). Entscheide das selbst passend zum Thema.
 - **Zügiger Qualitäts-Ablauf:** Skript vor Audio einfrieren → 1× `voice:youtube` + `short:captions` → **5–8 Keyframe-Stills mit `--test` prüfen** → erst dann 1× Vollrender → End-Check mit `ffprobe` und Stichproben-Frames.
 - Bei 3D: **Nacht-Welt ist der Maßstab** – Welt drumherum (z. B. aufgeschnittenes Haus), Kamerafahrt ins Gerät, aufschneiden, Ströme als leuchtende Teilchen, am Ende zurück in die Totale.
-- Text: **Untertitel ist der Haupttext**, genau **eine Zeile**, max. 860 px breit, bei **y 1420**, Schlüsselwort farbig. Erlaubt zusätzlich: kleine Zwischenüberschrift oben (`Heading`) und kurze Markierungen am Bauteil (`Marker`). **Keine** Karten, Merksätze, Fortschrittsbalken, Kanal-Marke.
+- **Untertitel & Ruhezone:** Untertitel ist der Haupttext, genau **eine Zeile**, max. 860 px breit, bei **y 1420**, Schlüsselwort farbig. Erlaubt zusätzlich: kleine Zwischenüberschrift oben (`Heading`) und kurze Markierungen am Bauteil (`Marker`). **Keine** Karten, Merksätze, Fortschrittsbalken, Kanal-Marke.
 - **Unten ab y 1530 frei** (App-Bedienung). Seitenrand rechts 120 px zwischen y 900–1700 frei.
+- **Upload-Pakete zum Veröffentlichen:** Immer auf `/Volumes/T7/Technik-Ausgaben/Upload-Pakete/Paket-XX/` mit **maximal 7 Clips pro Paket-Ordner** (`01_<thema>/` bis `07_<thema>/`). Jeder Clip-Ordner enthält genau drei fertige Dateien: `short.mp4`, `cover.jpg` (`1080×1920`, starker Hook ohne Textmüll) und `caption.txt` (1:1 Copy-Paste-fertig mit Titel, Beschreibung und Hashtags).
 
 ## 3. Langvideo bauen
 
