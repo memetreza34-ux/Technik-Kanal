@@ -1,0 +1,33 @@
+{
+  "fps": 30,
+  "total_frames": 1785,
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/tuerschloss/55-sekunden/audio/voiceover.wav",
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/tuerschloss/55-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/tuerschloss/55-sekunden/audio/captions.json",
+  "headings": [
+    {"start": 0.2,  "end": 5.0,  "text": "WARUM BLOCKIERT DAS SCHLOSS?", "accent": "#FF6B4A"},
+    {"start": 5.2,  "end": 18.0, "text": "BLICK IN DEN PROFILZYLINDER",   "accent": "#22D3EE"},
+    {"start": 20.0, "end": 34.5, "text": "FALSCHER SCHLÜSSEL VERKEILT",   "accent": "#FF6B4A"},
+    {"start": 35.0, "end": 47.0, "text": "ALLE 5 STIFTE AUF SCHERLINIE",  "accent": "#34D399"},
+    {"start": 47.5, "end": 58.0, "text": "KERN DREHT & RIEGEL FÄHRT AUS", "accent": "#34D399"}
+  ],
+  "markers": [
+    {"start": 8.0,  "end": 14.2, "label": "Spiralfedern", "sub": "drücken Stifte in den Kern",    "ax": 0.46, "ay": 0.28, "dx": 0.54, "dy": 0.20, "color": "cyan"},
+    {"start": 14.5, "end": 19.8, "label": "Stiftpaar",    "sub": "Gehäusestift + Kernstift",      "ax": 0.52, "ay": 0.44, "dx": 0.54, "dy": 0.26, "color": "orange"},
+    {"start": 21.8, "end": 26.5, "label": "Scherlinie",   "sub": "Stifte kreuzen die Trennlinie",  "ax": 0.50, "ay": 0.49, "dx": 0.52, "dy": 0.28, "color": "cyan"},
+    {"start": 28.0, "end": 34.5, "label": "Verkeilt!",    "sub": "Stift steht über Scherlinie",   "ax": 0.48, "ay": 0.48, "dx": 0.54, "dy": 0.26, "color": "orange"},
+    {"start": 41.5, "end": 47.2, "label": "Spalt frei!",  "sub": "Alle 5 Fugen exakt bündig",     "ax": 0.50, "ay": 0.49, "dx": 0.52, "dy": 0.26, "color": "cyan"},
+    {"start": 49.5, "end": 55.5, "label": "Stahlriegel",  "sub": "Schließnase schiebt Riegel",    "ax": 0.14, "ay": 0.50, "dx": 0.28, "dy": 0.32, "color": "cyan"}
+  ],
+  "highlights": {
+    "orange": ["falschen", "verkeilt", "millimeter", "gehäusestift"],
+    "cyan": ["profilzylinders", "spiralfedern", "kernstift", "scherlinie", "trennfugen", "zylinderkern", "schließnase", "stahlriegel"]
+  },
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav",  "ms": 2300,  "vol": 0.42},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5100,  "vol": 0.28},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav",  "ms": 33200, "vol": 0.42},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 44300, "vol": 0.22},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav",  "ms": 52200, "vol": 0.38}
+  ]
+}

@@ -21,7 +21,7 @@ Seitenränder: 80 px links, 120 px rechts zwischen y 900–1700 (Like/Kommentar-
 3. **Zahlen stehen im Untertitel**, wenn sie gesagt werden – nicht als extra Karte.
 4. **Kein Fortschrittsbalken, keine Marke oben.**
 5. **Übergang zwischen Kapiteln**: Kamerafahrt, Aufschneiden, Scan – nie harter Sprung mit Text.
-6. **Jeder Short ist individuell** – Welt, Farben und Bühne passen zum Thema (Theme `light` oder `dark`).
+6. **Jeder Short ist individuell** – Hintergrund ist immer **entweder tiefes Schwarz oder eine echte, gedimmte Umgebung** (Werkbank, Wohnung, Technikraum). Keine künstlichen Neon-/Raster-Bühnen oder grauen Säulen.
 7. **Bei richtiger 3D-Animation ist die Nacht-Welt der Maßstab** (Vorlage `src/short/scenes/Waermepumpe.tsx`): Welt → Kamerafahrt ins Gerät, aufschneiden → zurück in die Totale; leuchtende Teilchen, warmes Licht, Atmosphäre.
 
 Code: `src/frame/Frame.tsx` (Zonen `Z`, `CaptionSlot`, `Mark`, `Shade`, `ZoneGuide`). `Heading` und `Marker` sind erlaubt, `CardSlot` nur für alte Videos.

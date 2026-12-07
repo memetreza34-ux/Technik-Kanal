@@ -1,0 +1,1003 @@
+[
+ {
+  "text": "Eine",
+  "startMs": 150,
+  "endMs": 200,
+  "timestampMs": 175,
+  "confidence": 1
+ },
+ {
+  "text": " Waschmaschine",
+  "startMs": 200,
+  "endMs": 850,
+  "timestampMs": 525,
+  "confidence": 1
+ },
+ {
+  "text": " wäscht",
+  "startMs": 850,
+  "endMs": 1200,
+  "timestampMs": 1025,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 1200,
+  "endMs": 1450,
+  "timestampMs": 1325,
+  "confidence": 1
+ },
+ {
+  "text": " Kleidung",
+  "startMs": 1450,
+  "endMs": 1820,
+  "timestampMs": 1635,
+  "confidence": 1
+ },
+ {
+  "text": " gar",
+  "startMs": 1860,
+  "endMs": 2000,
+  "timestampMs": 1930,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 2000,
+  "endMs": 2250,
+  "timestampMs": 2125,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 2250,
+  "endMs": 2500,
+  "timestampMs": 2375,
+  "confidence": 1
+ },
+ {
+  "text": " schnelles",
+  "startMs": 2500,
+  "endMs": 2880,
+  "timestampMs": 2690,
+  "confidence": 1
+ },
+ {
+  "text": " Drehen.",
+  "startMs": 2960,
+  "endMs": 3460,
+  "timestampMs": 3210,
+  "confidence": 1
+ },
+ {
+  "text": " Tatsächlich",
+  "startMs": 3500,
+  "endMs": 3930,
+  "timestampMs": 3715,
+  "confidence": 1
+ },
+ {
+  "text": " bewegt",
+  "startMs": 3990,
+  "endMs": 4180,
+  "timestampMs": 4085,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 4180,
+  "endMs": 4340,
+  "timestampMs": 4260,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 4340,
+  "endMs": 4460,
+  "timestampMs": 4400,
+  "confidence": 1
+ },
+ {
+  "text": " Trommel",
+  "startMs": 4460,
+  "endMs": 4740,
+  "timestampMs": 4600,
+  "confidence": 1
+ },
+ {
+  "text": " beim",
+  "startMs": 4740,
+  "endMs": 4900,
+  "timestampMs": 4820,
+  "confidence": 1
+ },
+ {
+  "text": " Waschen",
+  "startMs": 4900,
+  "endMs": 5180,
+  "timestampMs": 5040,
+  "confidence": 1
+ },
+ {
+  "text": " überraschend",
+  "startMs": 5180,
+  "endMs": 5700,
+  "timestampMs": 5440,
+  "confidence": 1
+ },
+ {
+  "text": " langsam.",
+  "startMs": 5700,
+  "endMs": 6160,
+  "timestampMs": 5930,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 6270,
+  "endMs": 6470,
+  "timestampMs": 6370,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 6470,
+  "endMs": 6600,
+  "timestampMs": 6535,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 6600,
+  "endMs": 6690,
+  "timestampMs": 6645,
+  "confidence": 1
+ },
+ {
+  "text": " Innere.",
+  "startMs": 6750,
+  "endMs": 7160,
+  "timestampMs": 6955,
+  "confidence": 1
+ },
+ {
+  "text": " In",
+  "startMs": 7230,
+  "endMs": 7260,
+  "timestampMs": 7245,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 7260,
+  "endMs": 7400,
+  "timestampMs": 7330,
+  "confidence": 1
+ },
+ {
+  "text": " gelochten",
+  "startMs": 7450,
+  "endMs": 7860,
+  "timestampMs": 7655,
+  "confidence": 1
+ },
+ {
+  "text": " Edelstahltrommel",
+  "startMs": 7950,
+  "endMs": 8660,
+  "timestampMs": 8305,
+  "confidence": 1
+ },
+ {
+  "text": " sitzen",
+  "startMs": 8660,
+  "endMs": 8880,
+  "timestampMs": 8770,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 9010,
+  "endMs": 9160,
+  "timestampMs": 9085,
+  "confidence": 1
+ },
+ {
+  "text": " schräge",
+  "startMs": 9160,
+  "endMs": 9530,
+  "timestampMs": 9345,
+  "confidence": 1
+ },
+ {
+  "text": " Mitnehmerrippen.",
+  "startMs": 9580,
+  "endMs": 10440,
+  "timestampMs": 10010,
+  "confidence": 1
+ },
+ {
+  "text": " Sie",
+  "startMs": 10570,
+  "endMs": 10720,
+  "timestampMs": 10645,
+  "confidence": 1
+ },
+ {
+  "text": " heben",
+  "startMs": 10840,
+  "endMs": 11020,
+  "timestampMs": 10930,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 11020,
+  "endMs": 11200,
+  "timestampMs": 11110,
+  "confidence": 1
+ },
+ {
+  "text": " nasse",
+  "startMs": 11200,
+  "endMs": 11500,
+  "timestampMs": 11350,
+  "confidence": 1
+ },
+ {
+  "text": " Wäsche",
+  "startMs": 11500,
+  "endMs": 11910,
+  "timestampMs": 11705,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 11910,
+  "endMs": 12090,
+  "timestampMs": 12000,
+  "confidence": 1
+ },
+ {
+  "text": " oben,",
+  "startMs": 12210,
+  "endMs": 12490,
+  "timestampMs": 12350,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 12540,
+  "endMs": 12610,
+  "timestampMs": 12575,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 12710,
+  "endMs": 12770,
+  "timestampMs": 12740,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 12850,
+  "endMs": 13050,
+  "timestampMs": 12950,
+  "confidence": 1
+ },
+ {
+  "text": " abrutscht",
+  "startMs": 13050,
+  "endMs": 13520,
+  "timestampMs": 13285,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 13570,
+  "endMs": 13730,
+  "timestampMs": 13650,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 13730,
+  "endMs": 13870,
+  "timestampMs": 13800,
+  "confidence": 1
+ },
+ {
+  "text": " warme",
+  "startMs": 13950,
+  "endMs": 14240,
+  "timestampMs": 14095,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 14240,
+  "endMs": 14600,
+  "timestampMs": 14420,
+  "confidence": 1
+ },
+ {
+  "text": " klatscht.",
+  "startMs": 14640,
+  "endMs": 15350,
+  "timestampMs": 14995,
+  "confidence": 1
+ },
+ {
+  "text": " Genau",
+  "startMs": 15490,
+  "endMs": 15700,
+  "timestampMs": 15595,
+  "confidence": 1
+ },
+ {
+  "text": " dieses",
+  "startMs": 15700,
+  "endMs": 16060,
+  "timestampMs": 15880,
+  "confidence": 1
+ },
+ {
+  "text": " Fallen",
+  "startMs": 16230,
+  "endMs": 16430,
+  "timestampMs": 16330,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 16430,
+  "endMs": 16610,
+  "timestampMs": 16520,
+  "confidence": 1
+ },
+ {
+  "text": " Walken",
+  "startMs": 16610,
+  "endMs": 16970,
+  "timestampMs": 16790,
+  "confidence": 1
+ },
+ {
+  "text": " löst",
+  "startMs": 16970,
+  "endMs": 17250,
+  "timestampMs": 17110,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 17380,
+  "endMs": 17450,
+  "timestampMs": 17415,
+  "confidence": 1
+ },
+ {
+  "text": " Schmutz",
+  "startMs": 17450,
+  "endMs": 17870,
+  "timestampMs": 17660,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 17870,
+  "endMs": 18050,
+  "timestampMs": 17960,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 18050,
+  "endMs": 18230,
+  "timestampMs": 18140,
+  "confidence": 1
+ },
+ {
+  "text": " Fasern",
+  "startMs": 18230,
+  "endMs": 18800,
+  "timestampMs": 18515,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 18800,
+  "endMs": 18880,
+  "timestampMs": 18840,
+  "confidence": 0
+ },
+ {
+  "text": " genau",
+  "startMs": 18880,
+  "endMs": 19050,
+  "timestampMs": 18965,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 19050,
+  "endMs": 19200,
+  "timestampMs": 19125,
+  "confidence": 1
+ },
+ {
+  "text": " früher",
+  "startMs": 19200,
+  "endMs": 19560,
+  "timestampMs": 19380,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 19560,
+  "endMs": 19630,
+  "timestampMs": 19595,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 19740,
+  "endMs": 19840,
+  "timestampMs": 19790,
+  "confidence": 1
+ },
+ {
+  "text": " Waschbrett.",
+  "startMs": 19840,
+  "endMs": 20830,
+  "timestampMs": 20335,
+  "confidence": 1
+ },
+ {
+  "text": " Ganz",
+  "startMs": 21030,
+  "endMs": 21100,
+  "timestampMs": 21065,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 21100,
+  "endMs": 21430,
+  "timestampMs": 21265,
+  "confidence": 1
+ },
+ {
+  "text": " sitzt",
+  "startMs": 21430,
+  "endMs": 21730,
+  "timestampMs": 21580,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 21860,
+  "endMs": 21960,
+  "timestampMs": 21910,
+  "confidence": 1
+ },
+ {
+  "text": " Heizstab,",
+  "startMs": 21960,
+  "endMs": 22550,
+  "timestampMs": 22255,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 22600,
+  "endMs": 22610,
+  "timestampMs": 22605,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 22910,
+  "endMs": 23010,
+  "timestampMs": 22960,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 23010,
+  "endMs": 23410,
+  "timestampMs": 23210,
+  "confidence": 1
+ },
+ {
+  "text": " erwärmt,",
+  "startMs": 23410,
+  "endMs": 24120,
+  "timestampMs": 23765,
+  "confidence": 1
+ },
+ {
+  "text": " während",
+  "startMs": 24120,
+  "endMs": 24470,
+  "timestampMs": 24295,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 24470,
+  "endMs": 24640,
+  "timestampMs": 24555,
+  "confidence": 1
+ },
+ {
+  "text": " Pumpe",
+  "startMs": 24640,
+  "endMs": 24830,
+  "timestampMs": 24735,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 24840,
+  "endMs": 24970,
+  "timestampMs": 24905,
+  "confidence": 1
+ },
+ {
+  "text": " Lauge",
+  "startMs": 24970,
+  "endMs": 25240,
+  "timestampMs": 25105,
+  "confidence": 1
+ },
+ {
+  "text": " ständig",
+  "startMs": 25240,
+  "endMs": 25640,
+  "timestampMs": 25440,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 25640,
+  "endMs": 25930,
+  "timestampMs": 25785,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 26020,
+  "endMs": 26160,
+  "timestampMs": 26090,
+  "confidence": 1
+ },
+ {
+  "text": " Fasern",
+  "startMs": 26180,
+  "endMs": 26560,
+  "timestampMs": 26370,
+  "confidence": 1
+ },
+ {
+  "text": " spült.",
+  "startMs": 26590,
+  "endMs": 27240,
+  "timestampMs": 26915,
+  "confidence": 1
+ },
+ {
+  "text": " Erst",
+  "startMs": 27310,
+  "endMs": 27420,
+  "timestampMs": 27365,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 27510,
+  "endMs": 27580,
+  "timestampMs": 27545,
+  "confidence": 1
+ },
+ {
+  "text": " Ende",
+  "startMs": 27580,
+  "endMs": 27810,
+  "timestampMs": 27695,
+  "confidence": 1
+ },
+ {
+  "text": " dreht",
+  "startMs": 27810,
+  "endMs": 28080,
+  "timestampMs": 27945,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 28130,
+  "endMs": 28260,
+  "timestampMs": 28195,
+  "confidence": 1
+ },
+ {
+  "text": " Motor",
+  "startMs": 28260,
+  "endMs": 28550,
+  "timestampMs": 28405,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 28550,
+  "endMs": 28580,
+  "timestampMs": 28565,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 28740,
+  "endMs": 28950,
+  "timestampMs": 28845,
+  "confidence": 1
+ },
+ {
+  "text": " tausend",
+  "startMs": 28950,
+  "endMs": 29710,
+  "timestampMs": 29330,
+  "confidence": 0
+ },
+ {
+  "text": " Umdrehungen",
+  "startMs": 29710,
+  "endMs": 30330,
+  "timestampMs": 30020,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 30330,
+  "endMs": 30490,
+  "timestampMs": 30410,
+  "confidence": 1
+ },
+ {
+  "text": " Minute",
+  "startMs": 30490,
+  "endMs": 30650,
+  "timestampMs": 30570,
+  "confidence": 1
+ },
+ {
+  "text": " hoch.",
+  "startMs": 31080,
+  "endMs": 31340,
+  "timestampMs": 31210,
+  "confidence": 1
+ },
+ {
+  "text": " Jetzt",
+  "startMs": 31380,
+  "endMs": 31480,
+  "timestampMs": 31430,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 31640,
+  "endMs": 31770,
+  "timestampMs": 31705,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 31870,
+  "endMs": 31940,
+  "timestampMs": 31905,
+  "confidence": 1
+ },
+ {
+  "text": " Fliehkraft",
+  "startMs": 32040,
+  "endMs": 32330,
+  "timestampMs": 32185,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 32420,
+  "endMs": 32500,
+  "timestampMs": 32460,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 32590,
+  "endMs": 32800,
+  "timestampMs": 32695,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 32800,
+  "endMs": 33000,
+  "timestampMs": 32900,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 33060,
+  "endMs": 33110,
+  "timestampMs": 33085,
+  "confidence": 1
+ },
+ {
+  "text": " kleinen",
+  "startMs": 33170,
+  "endMs": 33450,
+  "timestampMs": 33310,
+  "confidence": 1
+ },
+ {
+  "text": " Löcher",
+  "startMs": 33460,
+  "endMs": 33760,
+  "timestampMs": 33610,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 33760,
+  "endMs": 33900,
+  "timestampMs": 33830,
+  "confidence": 1
+ },
+ {
+  "text": " außen.",
+  "startMs": 33930,
+  "endMs": 34190,
+  "timestampMs": 34060,
+  "confidence": 1
+ },
+ {
+  "text": " Damit",
+  "startMs": 34450,
+  "endMs": 34580,
+  "timestampMs": 34515,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 34640,
+  "endMs": 34750,
+  "timestampMs": 34695,
+  "confidence": 1
+ },
+ {
+  "text": " Maschine",
+  "startMs": 34750,
+  "endMs": 35080,
+  "timestampMs": 34915,
+  "confidence": 1
+ },
+ {
+  "text": " dabei",
+  "startMs": 35100,
+  "endMs": 35320,
+  "timestampMs": 35210,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 35320,
+  "endMs": 35540,
+  "timestampMs": 35430,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 35540,
+  "endMs": 35750,
+  "timestampMs": 35645,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 35780,
+  "endMs": 35910,
+  "timestampMs": 35845,
+  "confidence": 1
+ },
+ {
+  "text": " Bad",
+  "startMs": 36010,
+  "endMs": 36060,
+  "timestampMs": 36035,
+  "confidence": 1
+ },
+ {
+  "text": " hüpft,",
+  "startMs": 36060,
+  "endMs": 36360,
+  "timestampMs": 36210,
+  "confidence": 1
+ },
+ {
+  "text": " hängt",
+  "startMs": 36430,
+  "endMs": 36590,
+  "timestampMs": 36510,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 36660,
+  "endMs": 36780,
+  "timestampMs": 36720,
+  "confidence": 1
+ },
+ {
+  "text": " gesamte",
+  "startMs": 36780,
+  "endMs": 37080,
+  "timestampMs": 36930,
+  "confidence": 1
+ },
+ {
+  "text": " Trommel",
+  "startMs": 37080,
+  "endMs": 37370,
+  "timestampMs": 37225,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 37370,
+  "endMs": 37560,
+  "timestampMs": 37465,
+  "confidence": 1
+ },
+ {
+  "text": " Spiralfedern",
+  "startMs": 37560,
+  "endMs": 38310,
+  "timestampMs": 37935,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 38310,
+  "endMs": 38550,
+  "timestampMs": 38430,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 38550,
+  "endMs": 38551,
+  "timestampMs": 38550,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 38580,
+  "endMs": 38820,
+  "timestampMs": 38700,
+  "confidence": 1
+ },
+ {
+  "text": " liegt",
+  "startMs": 38820,
+  "endMs": 39090,
+  "timestampMs": 38955,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 39180,
+  "endMs": 39360,
+  "timestampMs": 39270,
+  "confidence": 1
+ },
+ {
+  "text": " massiver",
+  "startMs": 39360,
+  "endMs": 39900,
+  "timestampMs": 39630,
+  "confidence": 1
+ },
+ {
+  "text": " Betonblock.",
+  "startMs": 39900,
+  "endMs": 40770,
+  "timestampMs": 40335,
+  "confidence": 1
+ },
+ {
+  "text": " Er",
+  "startMs": 40880,
+  "endMs": 40940,
+  "timestampMs": 40910,
+  "confidence": 1
+ },
+ {
+  "text": " macht",
+  "startMs": 40940,
+  "endMs": 41200,
+  "timestampMs": 41070,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 41200,
+  "endMs": 41350,
+  "timestampMs": 41275,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 41350,
+  "endMs": 41610,
+  "timestampMs": 41480,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzig",
+  "startMs": 41610,
+  "endMs": 41920,
+  "timestampMs": 41765,
+  "confidence": 0
+ },
+ {
+  "text": " Kilo",
+  "startMs": 41920,
+  "endMs": 42120,
+  "timestampMs": 42020,
+  "confidence": 1
+ },
+ {
+  "text": " schwer",
+  "startMs": 42120,
+  "endMs": 42390,
+  "timestampMs": 42255,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 42580,
+  "endMs": 42581,
+  "timestampMs": 42580,
+  "confidence": 1
+ },
+ {
+  "text": " fängt",
+  "startMs": 42630,
+  "endMs": 42890,
+  "timestampMs": 42760,
+  "confidence": 1
+ },
+ {
+  "text": " jede",
+  "startMs": 42890,
+  "endMs": 43100,
+  "timestampMs": 42995,
+  "confidence": 1
+ },
+ {
+  "text": " Unwucht",
+  "startMs": 43100,
+  "endMs": 43460,
+  "timestampMs": 43280,
+  "confidence": 1
+ },
+ {
+  "text": " ab.",
+  "startMs": 43460,
+  "endMs": 43770,
+  "timestampMs": 43615,
+  "confidence": 1
+ }
+]

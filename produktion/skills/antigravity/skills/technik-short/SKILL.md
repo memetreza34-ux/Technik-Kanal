@@ -1,9 +1,11 @@
 ---
 name: technik-short
-description: Plane, animiere und prüfe deutschsprachige Erklär-Shorts von 60 bis 90 Sekunden für Armans Kanal „Technik verstehen“. Nutze den Skill bei neuen Shorts, Überarbeitungen der Animation oder einem Rohschnitt-Review für diesen Kanal.
+description: Plane, animiere und prüfe deutschsprachige Erklär-Shorts von 60 bis 90 Sekunden und Langvideos in 16:9 für Armans Kanal „Technik verstehen“. Nutze den Skill bei neuen Shorts, Langvideos, Überarbeitungen der Animation oder Rohschnittprüfungen für diesen Kanal.
 ---
 
-# Technik-Shorts für Arman
+# Technik-Shorts und Langvideos für Arman
+
+Lies die [Produktionsübergabe für Antigravity](../../../../ANTIGRAVITY.md). Sie enthält Armans Referenzclips, die gewünschte Bildwelt und den vollständigen Ablauf vom Fließtext zum Export in beiden Formaten.
 
 ## Referenz und Einstieg
 
@@ -20,8 +22,8 @@ description: Plane, animiere und prüfe deutschsprachige Erklär-Shorts von 60 b
 
 ## Produktion
 
-- Nutze die lokal hinterlegte Qwen-Kanalstimme. Erzeuge den vollständigen Sprechertext mit einheitlichen Stimmeinstellungen. Prüfe bei abschnittsweiser Synthese, dass Lautstärke, Sprechtempo und Übergänge über den ganzen Clip gleichmäßig bleiben. Setze Untertitel und Bildbewegungen auf die hörbaren Wort- und Satzanfänge. Bei reinen Bildkorrekturen kann die vorhandene Sprecheraufnahme weiterverwendet werden.
-- Nutze die vorhandene Remotion-Produktion, wenn ihre Bausteine passen. Blender eignet sich für neu modellierte Schnitt- und Explosionsansichten. Nutze `/Volumes/T7/Technik-Ausgaben/blender-lib/kit.py` (u. a. mit `bloom=True`, Kamera-`dof=True`, Easing-Kurven wie `ease_out_back` / `ease_spring`, Licht-Moods wie `night_industry` / `clean_lab` / `warm_workshop` / `cyber_neon`, `make_flow_mat` und `add_arrow`) sowie kräftige, zum Thema passende Farbpaletten statt grauer Einheitsräume. Plane alle 2 bis 4 Sekunden eine sichtbare Veränderung oder Kamerabewegung.
+- Nutze die lokal hinterlegte Qwen-Kanalstimme. Erzeuge den vollständigen Sprechertext mit einheitlichen Stimmeinstellungen. Prüfe bei abschnittsweiser Synthese, dass Lautstärke, Sprechtempo und Übergänge über den ganzen Clip gleichmäßig bleiben. Setze Untertitel und Bildbewegungen auf die hörbaren Wort- und Satzanfänge. Schreibe den Sprechertext als Fließtext und nutze natürliche Pausen. Plane die Bildbewegungen am tatsächlichen Timing der Aufnahme. Bei reinen Bildkorrekturen kann die vorhandene Sprecheraufnahme weiterverwendet werden.
+- Nutze die vorhandene Remotion-Produktion, wenn ihre Bausteine passen. Blender eignet sich für neu modellierte Schnitt- und Explosionsansichten. Nutze `/Volumes/T7/Technik-Ausgaben/blender-lib/kit.py` (u. a. mit `bloom=True`, Kamera-`dof=True`, Easing-Kurven passend zur Einstellung, mit sanften Beschleunigungen für Kamerafahrten, `add_black_stage` oder echte Umgebungen wie `add_kitchen_stage` / Werkbank – **entweder tiefes Schwarz oder echte Umgebung, keine künstlichen Gitter-/Säulen-Hintergründe** –, `make_flow_mat` und `add_arrow`). Leite pro gesprochenem Satz eine sichtbare Aktion ab. Führe zusammenhängende Bewegungen mit weich wechselnder Kamerageschwindigkeit über Satzgrenzen hinweg.
 - Synchronisiere Schlüssel-Animationen, `Marker` und `SFX` über `/Volumes/T7/Technik-Ausgaben/blender-lib/caption_sync.py` (oder `load_cues` in `kit.py`) direkt auf die Zeitstempel aus `audio/captions.json`. Nutze für Geräusche bevorzugt die lokalen Dateien unter `public/sfx/` (`impact-sub.wav`, `whoosh-soft.wav`, `whoosh-fast.wav`, `click-mech.wav`, `hum-electric.wav`, `chime-clear.wav`, `spark-zap.wav`).
 - Halte Untertitel im unteren Drittel auf einer Zeile mit kurzen, gesprochenen Gruppen. Markiere sparsam das entscheidende Wort. Platziere Bauteilmarkierungen am passenden Objekt und halte die Bedienflächen des Hochformats frei.
 

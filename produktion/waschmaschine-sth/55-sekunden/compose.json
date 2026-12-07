@@ -1,0 +1,32 @@
+{
+  "style": "sothatshow",
+  "fps": 30,
+  "total_frames": 1365,
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/waschmaschine-sth/55-sekunden/audio/voiceover.wav",
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/waschmaschine-sth/55-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/waschmaschine-sth/55-sekunden/audio/captions.json",
+  "cover": {
+    "end": 2.3,
+    "eyebrow": "SO FUNKTIONIERT ES WIRKLICH",
+    "title": "Wasch-\nmaschine",
+    "yellow_dot": true,
+    "sub": "Sie wäscht gar nicht durch Drehen.",
+    "still_frame": 15,
+    "export_jpg": "/Volumes/T7/Technik-Ausgaben/waschmaschine-sth-45s/cover.jpg"
+  },
+  "headings": [],
+  "markers": [
+    {"start": 7.8,  "end": 14.5, "label": "MITNEHMERRIPPEN", "ax": 0.45, "ay": 0.42, "dx": 0.50, "dy": 0.52, "color": "orange"},
+    {"start": 15.0, "end": 20.5, "label": "FALLPRINZIP",     "ax": 0.54, "ay": 0.40, "dx": 0.50, "dy": 0.56, "color": "orange"},
+    {"start": 21.8, "end": 26.8, "label": "HEIZSTAB",        "ax": 0.48, "ay": 0.62, "dx": 0.50, "dy": 0.72, "color": "orange"},
+    {"start": 29.0, "end": 35.8, "label": "1000+ U/MIN",     "ax": 0.50, "ay": 0.36, "dx": 0.50, "dy": 0.48, "color": "cyan"},
+    {"start": 37.2, "end": 44.5, "label": "BETONBLOCK (20+ KG)", "ax": 0.50, "ay": 0.25, "dx": 0.50, "dy": 0.36, "color": "orange"}
+  ],
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav",  "ms": 6200,  "vol": 0.30},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav",   "ms": 14600, "vol": 0.32},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 28900, "vol": 0.20},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav",   "ms": 37500, "vol": 0.35},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav",  "ms": 42500, "vol": 0.22}
+  ]
+}

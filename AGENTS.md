@@ -11,6 +11,10 @@ Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Qu
 
 ---
 
+## Produktionsübergabe für Antigravity
+
+Für Shorts und Langvideos zuerst die [Referenzclips und Produktionsentscheidungen](produktion/ANTIGRAVITY.md) zur Bildwelt, zum Fließtext und zur Kameraführung lesen.
+
 ## 0. Voraussetzungen (vor jeder Aufgabe prüfen)
 
 - **Alles liegt auf der externen SSD, nie auf dem Mac-Speicher.** Die SSD `T7` und das Disk-Image `Mac-Projekte` müssen eingehängt sein:
@@ -68,7 +72,9 @@ Ablauf:
 6. Prüfen (Abschnitt 5).
 
 **Feste Regeln Shorts** (Details [docs/RAHMEN.md](docs/RAHMEN.md), Bausteine `src/frame/Frame.tsx`: `Z`, `CaptionSlot`, `Mark`, `Shade`, `Heading`, `Marker`):
-- Jeder Short ist **individuell**: Welt, Farben, Bühne passen zum Thema; das echte Gerät im Alltag statt abstrakter Kästen.
+- **Immer individuell & beste Methode wählen:** Welt, Farben und Werkzeug passen zum Thema (Blender EEVEE über `/Volumes/T7/Technik-Ausgaben/blender-lib/kit.py` + `compose.py --hw` für neue 3D-Mechanik/Schnitte, Remotion 2D/3D für Schaltpläne oder bestehende Szenen).
+- **Hintergrund immer klar – entweder tiefes Schwarz oder echte Umgebung:** Kein künstliches Sci-Fi-/Neon-Bodenraster, keine komischen Studio-Säulen, keine Deko-Partikel und keine grellweißen Leerräume. Entweder ein sauberes **schwarzes Studio** (`black`) oder eine **richtige, gedimmte Alltagsumgebung** (Werkbank, Küche, Flur, Gleis).
+- **Zügiger Qualitäts-Ablauf:** Skript vor Audio einfrieren → 1× `voice:youtube` + `short:captions` → **5–8 Keyframe-Stills mit `--test` prüfen** → erst dann 1× Vollrender → End-Check mit `ffprobe` und Stichproben-Frames.
 - Bei 3D: **Nacht-Welt ist der Maßstab** – Welt drumherum (z. B. aufgeschnittenes Haus), Kamerafahrt ins Gerät, aufschneiden, Ströme als leuchtende Teilchen, am Ende zurück in die Totale.
 - Text: **Untertitel ist der Haupttext**, genau **eine Zeile**, max. 860 px breit, bei **y 1420**, Schlüsselwort farbig. Erlaubt zusätzlich: kleine Zwischenüberschrift oben (`Heading`) und kurze Markierungen am Bauteil (`Marker`). **Keine** Karten, Merksätze, Fortschrittsbalken, Kanal-Marke.
 - **Unten ab y 1530 frei** (App-Bedienung). Seitenrand rechts 120 px zwischen y 900–1700 frei.

@@ -1,0 +1,26 @@
+{
+  "fps": 30,
+  "total_frames": 990,
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/kugelschreiber/35-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/kugelschreiber/35-sekunden/audio/captions.json",
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/kugelschreiber/35-sekunden/audio/voiceover.wav",
+  "highlights": {
+    "orange": ["drehrad", "stegen", "rastet", "zähne"],
+    "cyan": ["spiralfeder", "feder", "führungsnuten", "nut", "mine"]
+  },
+  "markers": [
+    {"start": 7.8, "end": 10.4, "label": "Spiralfeder", "ax": 0.64, "ay": 0.56, "dx": 0.50, "dy": 0.50, "color": "cyan"},
+    {"start": 12.3, "end": 16.5, "label": "Drücker", "ax": 0.66, "ay": 0.30, "dx": 0.50, "dy": 0.37, "color": "white"},
+    {"start": 13.6, "end": 16.8, "label": "Drehrad (Zähne)", "ax": 0.66, "ay": 0.44, "dx": 0.50, "dy": 0.46, "color": "orange"},
+    {"start": 15.0, "end": 17.0, "label": "Führungsnuten", "ax": 0.34, "ay": 0.58, "dx": 0.46, "dy": 0.51, "color": "cyan"},
+    {"start": 22.8, "end": 25.8, "label": "Eingerastet am Steg", "ax": 0.66, "ay": 0.42, "dx": 0.50, "dy": 0.47, "color": "orange"}
+  ],
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 1400, "vol": 0.45},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 3950, "vol": 0.45},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5500, "vol": 0.22},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 20300, "vol": 0.50},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 29600, "vol": 0.50},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 31400, "vol": 0.16}
+  ]
+}

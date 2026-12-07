@@ -1,0 +1,6 @@
+# Quellen – Sicherungsautomat / Leitungsschutzschalter (LS-Schalter, B16)
+
+- **Aufbau & Normen (DIN VDE 0641-11 / IEC 60898-1):** Typischer deutscher Leitungsschutzschalter (z. B. B16, 1 TE = 17,5 mm Breite) auf 35-mm-DIN-Hutschiene (EN 60715) im Unterverteiler. Schaltstellungsanzeige nach DIN: Rot = EIN (Kontakt geschlossen), Grün = AUS (Kontakt geöffnet). Aderfarben nach DIN VDE 0293-308: Braun/Schwarz/Grau = Außenleiter (L), Blau = Neutralleiter (N), Grün-Gelb = Schutzleiter (PE).
+- **Elektromagnetischer Kurzschlussauslöser:** Bei Charakteristik B löst die Kupferspule (Magnetauslöser) beim 3- bis 5-fachen Nennstrom (bei B16 also ca. 48–80 A) innerhalb weniger Millisekunden (typisch < 10 ms) aus. Der bewegliche Stahl-Schlaganker entriegelt das Schaltschloss und stößt den beweglichen Kontakt aktiv auf.
+- **Lichtbogen-Löschkammer (Deion-Kammer):** Beim Trennen hoher Ströme entsteht ein Lichtbogen zwischen festem und beweglichem Kontakt. Über die Lichtbogenleitschiene und das Eigenmagnetfeld wird der Lichtbogen in ein Paket aus mehreren isolierten Stahl-Löschblechen getrieben, dort in Teillichtbögen aufgespalten (erhöhter Anoden-/Kathodenfall), abgekühlt und gelöscht.
+- **Thermischer Überlastauslöser:** Zusätzlich besitzt der LS-Schalter ein Bimetall für langsame Überlasten (im Modell im Innenraum sichtbar mit dargestellt).

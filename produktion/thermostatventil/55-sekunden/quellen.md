@@ -1,0 +1,5 @@
+# Quellen – Heizkörper-Thermostatventil
+
+- **Funktionsprinzip (Thermostatkopf mit Wachsdehnstoffelement):** Im Thermostatkopf befindet sich ein hermetisch geschlossener Fühlzylinder mit einem temperaturabhängigen Dehnstoff (meist Spezialwachs bzw. Wachs-Kupfer-Mischung). Steigt die Raumtemperatur, dehnt sich das Wachs im Phasenübergang stark aus und schiebt einen Arbeitskolben/Übertragungsstift gegen das Ventilunterteil.
+- **Ventilunterteil & Rückholfeder:** Im Messing-Ventilkörper drückt der Ventilstift gegen eine Rückhol-Spiralfeder und bewegt den Ventilteller Richtung Ventilsitz, wodurch der Heizwasser-Volumenstrom gedrosselt oder geschlossen wird. Sinkt die Raumtemperatur, schrumpft das Wachs und die Feder öffnet das Ventil wieder.
+- **Stufe 3 vs. Stufe 5:** Die Zahlen (typisch Stufe 3 ≈ 20 °C, Stufe 5 ≈ 28 °C) verstellen über ein Gewinde lediglich den mechanischen Abstand/Sollwert bis zum Schließen. Bei kaltem Raum ist das Ventil auf Stufe 3 und Stufe 5 gleichermaßen voll geöffnet – der Raum wird auf Stufe 5 nicht schneller warm, sondern erst später abgeregelt.
