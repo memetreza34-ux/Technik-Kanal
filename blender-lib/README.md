@@ -11,6 +11,8 @@ Zentrale, 100 % kostenlose Produktions-Bibliothek für 9:16-Technik-Shorts (**ma
   - `add_extruded_profile(...)` & `add_live_cutaway(...)`: Echte 2D→3D-Profile und animierte Boolean-Schnittebenen zum Live-Aufschneiden von Gehäusen.
   - `TrackRecorder` & `project_point(...)`: Exportiert pro Frame die exakten 2D-Pixelpositionen bewegter 3D-Bauteile nach `tracks.json`.
 - **`parts.py`**: Wiederverwendbare 3D-Bauteile (`add_curved_pawl`, `add_contoured_lever`, `add_hex_bolt`, `add_ergo_buckle`, `add_ls_breaker`, `add_schuko_outlet`, `add_kettle`, `add_toaster`, `add_flow_pulses`).
+- **`physics_fx.py`**: Animierbare Physik- & Unsichtbar-Bausteine – Wasser-/Flüssigkeitsströme im Glasrohr (`add_water_stream`), Gleich- & Wechselstrom-Elektronen im Leiter (`add_electron_stream`), 3D-Magnetfeldlinien (`add_magnetic_field`), Atome mit Protonen/Neutronen & 3D-Elektronen-Orbitalen (`add_atom`) sowie Kalt→Warm-Luftströme (`add_thermal_airflow`).
+- **`manim_overlay_template.py`**: Transparente 9:16- & 16:9-Manim-Vorlage für Schaltpläne, Kurven, Winkel und Live-Zähler über Blender-Frames.
 - **`compose.py`**: Post-Compositing mit mitwandernden Magazin-Callouts (`tracks.json`), transparenten **Manim-Physik-Overlays** (`overlays`), sauberem Cover-Export (`cover.export_jpg`), 1-Zeilen-Untertiteln, lokalen SFX und Apple-Silicon-Export (`--upscale-1080 --hw`).
 - **`fetch_cc0_assets.py`**: Lädt die kostenlosen Poly-Haven-Studio-HDRIs & PBR-Texturen auf `/Volumes/T7/Technik-Ausgaben/blender-lib/assets/`.
 

@@ -1117,10 +1117,11 @@ class TrackRecorder:
 # Animierter Live-Cutaway (Boolean-Schnittebene) & Cycles-Cover-Helfer
 # ---------------------------------------------------------------------------
 
-def add_live_cutaway(targets, name: str = "LiveCutaway", size=(2.0, 2.0, 2.0), loc=(0.0, 1.5, 0.0)):
-    """Erstellt einen unsichtbaren Boolean-Schnittkörper und hängt ihn an ein oder mehrere Objekte an.
+def add_live_cutaway(targets, name: str = "LiveCutaway", size=(2.0, 2.0, 2.0), loc=(0.0, 1.5, 0.0), cut_mat=None):
+    """Erstellt einen unsichtbaren Boolean-Schnittkörper mit optionaler farbiger Schnittfläche.
 
-    Durch Verschieben von `cutter.location` im Animations-Loop werden Gehäuse live aufgeschnitten.
+    Durch Verschieben von `cutter.location` im Animations-Loop werden Gehäuse live aufgeschnitten
+    und die freigelegte Schnittfläche automatisch mit `cut_mat` eingefärbt.
     """
     bpy.ops.mesh.primitive_cube_add(size=1.0, location=loc)
     cutter = bpy.context.active_object
@@ -1130,16 +1131,23 @@ def add_live_cutaway(targets, name: str = "LiveCutaway", size=(2.0, 2.0, 2.0), l
     cutter.hide_render = True
     cutter.display_type = "WIRE"
 
+    if cut_mat is not None:
+        cutter.data.materials.append(cut_mat)
+
     obj_list = targets if isinstance(targets, (list, tuple)) else [targets]
     for obj in obj_list:
         if obj is None or obj.type != "MESH":
             continue
+        if cut_mat is not None and cut_mat.name not in [ms.name for ms in obj.data.materials if ms]:
+            obj.data.materials.append(cut_mat)
         mod = obj.modifiers.new(name=f"Cut_{name}", type="BOOLEAN")
         mod.operation = "DIFFERENCE"
         mod.object = cutter
         if hasattr(mod, "solver"):
             avail = [i.identifier for i in mod.bl_rna.properties["solver"].enum_items]
-            mod.solver = "FLOAT" if "FLOAT" in avail else "EXACT"
+            mod.solver = "EXACT" if (cut_mat is not None and "EXACT" in avail) else ("FLOAT" if "FLOAT" in avail else "EXACT")
+        if hasattr(mod, "material_mode"):
+            mod.material_mode = "TRANSFER"
     return cutter
 
 
