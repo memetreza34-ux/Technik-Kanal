@@ -1,6 +1,6 @@
 # Produktionsübergabe für Antigravity
 
-Du produzierst deutsche Shorts und Langvideos für Armans Kanal „Technik verstehen“. Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und Bilder bis zum geprüften Export nach den vorhandenen Projektregeln.
+Du produzierst deutsche Shorts (Ziel: max. 30 Min. Produktion) und 5–7-Minuten-Langvideos (~2,5–3 Std. Produktion) für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und Bilder bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
 
 ## Drei Referenzen auf der SSD
 
