@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Exakter Studio-Hintergrund wie in den Wisonaut-Videos (#0A0E17) -->
+    <radialGradient id="studioBg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#141E30"/>
+      <stop offset="100%" stop-color="#0A0E17"/>
+    </radialGradient>
+    <!-- Subtiler Metallic-Verlauf für das linke W (wie die 3D-Bauteile im Video) -->
+    <linearGradient id="metalWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <!-- Energie-Türkis für den abgeschnittenen Technik-Schenkel -->
+    <linearGradient id="techCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5CF2D6"/>
+      <stop offset="100%" stop-color="#18B89C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#studioBg)"/>
+
+  <!-- Sehr dezenter technischer Schnitt-Kreis + Explosions-Markierung im Hintergrund -->
+  <circle cx="512" cy="512" r="396" fill="none" stroke="#1E293B" stroke-width="4"/>
+  <circle cx="512" cy="512" r="356" fill="none" stroke="#1E293B" stroke-width="3" stroke-dasharray="8 16"/>
+
+  <!-- Feine Zahnrad-/Skalen-Zähne nur als dezenter Technik-Bogen unten links (kein Spielzeug-Zahnrad) -->
+  <g stroke="#24344D" stroke-width="10" stroke-linecap="round">
+    <line x1="218" y1="682" x2="190" y2="698"/>
+    <line x1="248" y1="726" x2="224" y2="746"/>
+    <line x1="286" y1="764" x2="266" y2="788"/>
+    <line x1="330" y1="794" x2="314" y2="822"/>
+  </g>
+  <!-- Gegenstück oben rechts -->
+  <g stroke="#24344D" stroke-width="10" stroke-linecap="round">
+    <line x1="806" y1="342" x2="834" y2="326"/>
+    <line x1="776" y1="298" x2="800" y2="278"/>
+    <line x1="738" y1="260" x2="758" y2="236"/>
+    <line x1="694" y1="230" x2="710" y2="202"/>
+  </g>
+
+  <!-- Gestrichelte Explosions-/Schnittachse durch das W (Zitat aus den Querschnitt-Videos) -->
+  <line x1="590" y1="720" x2="704" y2="320" stroke="#334155" stroke-width="4" stroke-dasharray="10 10"/>
+
+  <!-- Haupt-W in sauberem Metall-Weiß -->
+  <polygon points="244,352 330,352 404,600 488,386 536,386 600,548 564,642 512,510 440,704 368,704"
+           fill="url(#metalWhite)"/>
+
+  <!-- Abgespaltener, leicht nach rechts versetzter Technik-Schenkel (Explosions-Schnitt-Effekt!) -->
+  <polygon points="628,602 698,352 784,352 664,704 592,704"
+           fill="url(#techCyan)"/>
+
+  <!-- Kupfer/Gelb-Akzente wie bei Spulen & Sicherung in den Shorts -->
+  <line x1="368" y1="764" x2="548" y2="764" stroke="#FFD23F" stroke-width="10" stroke-linecap="round"/>
+  <line x1="564" y1="764" x2="640" y2="764" stroke="#FF8C42" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="656" cy="764" r="12" fill="#2DE1C2"/>
+
+  <!-- Gelber Fokus-Diamant oben über der Achse -->
+  <polygon points="512,240 546,274 512,308 478,274" fill="#FFD23F"/>
+</svg>

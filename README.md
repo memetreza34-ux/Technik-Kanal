@@ -1,6 +1,6 @@
-# Technik-Kanal – YouTube-Videos
+# Wisonaut (Technik-Kanal) – Shorts & YouTube-Videos
 
-Dieses Repository enthält **YouTube-Videos im 16:9-Querformat** und **Shorts im 9:16-Hochformat** (Remotion-Composition `TechnikShort`).
+Dieses Repository enthält **Shorts im 9:16-Hochformat** (`blender-lib/` + Manim + Remotion `TechnikShort`) und **YouTube-Videos im 16:9-Querformat** für den Kanal **Wisonaut**.
 
 ## Produktionsformat
 - Full HD: **1920 × 1080**, **30 FPS**
@@ -11,7 +11,9 @@ Dieses Repository enthält **YouTube-Videos im 16:9-Querformat** und **Shorts im
 - Skript, Bildaussage und Sprache müssen exakt zusammenpassen
 
 ## Struktur
-- `src/`: wiederverwendbare Remotion-Engine für 16:9
+- `blender-lib/`: zentrale kostenlose 3D- & Compositing-Bibliothek (`kit.py`, `parts.py`, `compose.py`, `fetch_cc0_assets.py`) mit 2K-Studio-HDRI, OpenImageDenoise, `add_live_cutaway`, Cycles-Metal-Cover, `TrackRecorder` und transparenten Manim-Overlays
+- `channel/branding/`: finales Vektor-Logo (`wisonaut_logo_F_video_match.svg`) und 1:1 kopierbare Kanal-Bios (`bio_und_texte.txt`)
+- `src/`: wiederverwendbare Remotion-Engine für 16:9 und 9:16
 - `videos/_vorlage/`: Vorlage für neue Video-Projekte
 - `videos/YYYY-MM-DD_thema/`: Recherche, Skript, Bildplanung, Audio und fertiger Export pro YouTube-Video
 - `channel/audio/reference/`: kalibrierte Master-Referenzstimme (`stickman-user-clone`, 0,95× Tempo, max. 0,30 s Pausen)

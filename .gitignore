@@ -16,3 +16,4 @@ public/shorts/
 public/3d/
 export/
 shorts/**/alt*/*.mp4
+__pycache__/

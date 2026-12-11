@@ -22,6 +22,7 @@ Seitenränder: 80 px links, 120 px rechts zwischen y 900–1700 (Like/Kommentar-
 4. **Kein Fortschrittsbalken, keine Marke oben.**
 5. **Übergang zwischen Kapiteln**: Kamerafahrt, Aufschneiden, Scan – nie harter Sprung mit Text.
 6. **Jeder Short ist individuell** – Hintergrund ist immer **entweder reines Schwarz (für komplexe Einzelteile / Explosionsansicht in der Luft) oder eine echte, gedimmte Umgebung** (für Alltag & Raumbezug: Küche, Werkbank, Wohnung, Schiene). Bei komplexen Geräten gezielt wechseln: Umgebung → Teil auf Schwarz auseinandernehmen & beschriften → zurück. Keine künstlichen Neon-/Raster-Bühnen oder grauen Säulen.
-7. **Bei richtiger 3D-Animation ist die Nacht-Welt der Maßstab** (Vorlage `src/short/scenes/Waermepumpe.tsx`): Welt → Kamerafahrt ins Gerät, aufschneiden → zurück in die Totale; leuchtende Teilchen, warmes Licht, Atmosphäre.
+7. **Bei richtiger 3D-Animation ist die Nacht-Welt der Maßstab** (Vorlage `src/short/scenes/Waermepumpe.tsx`): Welt → Kamerafahrt ins Gerät, live aufschneiden (`add_live_cutaway`) → zurück in die Totale; leuchtende Teilchen, warmes Licht, Atmosphäre.
+8. **Alle kostenlosen Tools kombinieren (`blender-lib/` + Manim + Remotion):** EEVEE mit 2K CC0-Studio-HDRI & OpenImageDenoise für flüssige 3D-Animationen, transparente Manim-Overlays für unsichtbare Physik (Wellen, Magnetfelder, Winkel, Graphen), `TrackRecorder` für pixelgenau mitwandernde Beschriftungen und Cycles Metal GPU für das Cover-Standbild.
 
-Code: `src/frame/Frame.tsx` (Zonen `Z`, `CaptionSlot`, `Mark`, `Shade`, `ZoneGuide`). `Heading` und `Marker` sind erlaubt, `CardSlot` nur für alte Videos.
+Code: `src/frame/Frame.tsx` (Zonen `Z`, `CaptionSlot`, `Mark`, `Shade`, `ZoneGuide`), `blender-lib/` (`kit.py`, `parts.py`, `compose.py`, `fetch_cc0_assets.py`). `Heading` und `Marker` sind erlaubt, `CardSlot` nur für alte Videos.

@@ -1,6 +1,6 @@
-# Technik verstehen – Anleitung für KI-Agenten (Codex, Antigravity, Claude)
+# Wisonaut (Technik-Kanal) – Anleitung für KI-Agenten (Codex, Antigravity, Claude)
 
-YouTube-Kanal „Technik verstehen“: Technik einfach erklärt, auf **Deutsch**. Gebaut mit **Remotion** (React-Videos) und **Three.js** (3D). Diese Datei reicht, um ohne Vorwissen **Shorts und Langvideos komplett** zu bauen: Skript → Stimme → Untertitel → Bilder/Animation → Render → Prüfen.
+Kanal **„Wisonaut“**: Alltagstechnik, Mechanik, Elektrotechnik und Physik einfach erklärt, auf **Deutsch** (Branding-SVG & Bios in `channel/branding/`). Gebaut mit **Blender 5.2 (`blender-lib/`)**, **Manim** (Physik-/Diagramm-Overlays) und **Remotion** (React/Three.js). Diese Datei reicht, um ohne Vorwissen **Shorts und Langvideos komplett** zu bauen: Skript → Stimme → Untertitel → Bilder/Animation → Render → Prüfen.
 
 | Format | Größe | Art | Regeln |
 |---|---|---|---|
@@ -72,7 +72,13 @@ Ablauf:
 6. Prüfen (Abschnitt 5).
 
 **Feste Regeln Shorts** (Details [docs/RAHMEN.md](docs/RAHMEN.md), Bausteine `src/frame/Frame.tsx`: `Z`, `CaptionSlot`, `Mark`, `Shade`, `Heading`, `Marker`):
-- **Immer individuell & beste Methode wählen:** Welt, Farben und Werkzeug passen zum Thema (Blender EEVEE über `/Volumes/T7/Technik-Ausgaben/blender-lib/kit.py` + `compose.py --hw` für neue 3D-Mechanik/Schnitte, Remotion 2D/3D für Schaltpläne oder bestehende Szenen).
+- **Immer individuell & alle kostenlosen Tools optimal ausnutzen (30-Minuten-Standard für Wisonaut, 0 Credits):**
+  1. **Min. 0–4 (Skript & Stimme):** Fließtext einfrieren → lokale Qwen-Stimme + Wort-Zeitmarken (`short:captions`).
+  2. **Min. 4–14 (Echte 3D-Qualität & Live-Mechanik):** Detailreiche 3D-Bauteile über `blender-lib/kit.py` & `blender-lib/parts.py` (extrudierte 2D-Profile, Schrauben, Platinen, `add_live_cutaway` für echte animierte Boolean-Schnittebenen, CC0-PBRs & CC0-GLBs via `import_glb`) + 3–4 Winkel-Prüfbilder vorab abnehmen.
+  3. **Min. 14–19 (Rohschnitt & Prüfung):** Fließende Kamerafahrt & Ströme als schneller **EEVEE-Rohschnitt** (`540×960`) → unabhängiger blinder Check via `short-zuschauercheck` → Schwachstellen beheben.
+  4. **Min. 19–27 (Final-Animation + Manim-Overlays):** Finaler Render in **Blender EEVEE + 2K CC0-Studio-HDRI + OpenImageDenoise + Bloom** (`864×1536`, 12–16 Samples, ~6–8 Min. für 45 s) für flüssige Bewegung ohne Partikel-/Umgebungslimit. Für unsichtbare Physik (Magnetfeldlinien, Wellen, Schaltpläne, 90°-Winkel, Zähler) transparente **Manim**-Overlays (`overlays` in `compose.py`) einmischen.
+  5. **Min. 27–30 (Cycles-Cover & Export):** Das **Cover** einmalig in **Cycles Metal GPU (Apple M4)** (`render_cycles_cover`, ~4 s, 85mm-Makrolook), pixelgenau mitwandernde Beschriftungen via `TrackRecorder` (`tracks.json`), `compose.py --upscale-1080 --hw` + `ffprobe`-Check → Ablage in `Paket-XX`.
+  6. Remotion 2D/3D weiterhin für Schaltpläne oder bestehende Szenen; kostenlose CC0-HDRIs/PBRs liegen reproduzierbar über `blender-lib/fetch_cc0_assets.py` auf `/Volumes/T7/Technik-Ausgaben/blender-lib/assets/`.
 - **Hintergrund immer klar – Mix aus echter Welt & reinem Schwarz:** Kein künstliches Sci-Fi-/Neon-Bodenraster, keine komischen Studio-Säulen, keine Deko-Partikel und keine grellweißen Leerräume. **Alltag, mehrere Objekte oder Raumbezug (z. B. Herd, Zug auf Schiene) → echte, gedimmte Umgebung. Komplexe Mechanik oder einzelnes Bauteil → reines Schwarz (`add_black_stage()`, nichts anderes im Bild).** Bei komplexen Themen gerne **wechseln**: in der echten Umgebung starten → Bauteil auf Schwarz in der Luft auseinandernehmen (`animate_explode`) & sauber beschriften → zurück in die Umgebung. Entscheide das selbst passend zum Thema.
 - **Zügiger Qualitäts-Ablauf:** Skript vor Audio einfrieren → 1× `voice:youtube` + `short:captions` → **5–8 Keyframe-Stills mit `--test` prüfen** → erst dann 1× Vollrender → End-Check mit `ffprobe` und Stichproben-Frames.
 - Bei 3D: **Nacht-Welt ist der Maßstab** – Welt drumherum (z. B. aufgeschnittenes Haus), Kamerafahrt ins Gerät, aufschneiden, Ströme als leuchtende Teilchen, am Ende zurück in die Totale.
