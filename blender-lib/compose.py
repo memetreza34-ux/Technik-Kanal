@@ -126,11 +126,14 @@ def draw_magazine_callout(overlay: Image.Image, w: int, h: int, m: dict, t: floa
     draw.ellipse((dx - r_outer, dy - r_outer, dx + r_outer, dy + r_outer), fill=(12, 16, 22, round(195 * alpha)), outline=(*col, a), width=max(2, round(3.5 * sx)))
     draw.ellipse((dx - r_inner, dy - r_inner, dx + r_inner, dy + r_inner), fill=(*col, a))
 
-    # Größerer, kräftiger Callout-Text mit weichem Schatten + dünner Kontur
-    ty = ly - round(46 * sx) - (round(28 * sx) if sub else 0)
-    draw_shadow_text(overlay, (tx0, ty), label, font_title, (*COLORS["white"], a), shadow_alpha=sh_a, offset=max(2, round(3 * sx)), stroke_w=max(1, round(2 * sx)))
+    # Größerer, kräftiger Callout-Text sauber ÜBER der Unterstreichung (kein Durchstreichen!)
     if sub:
-        draw_shadow_text(overlay, (tx0, ty + round(44 * sx)), sub, font_sub, (*COLORS["steel"], a), shadow_alpha=sh_a, offset=max(2, round(2 * sx)), stroke_w=max(1, round(1.5 * sx)))
+        ty = ly - round(94 * sx)
+        draw_shadow_text(overlay, (tx0, ty), label, font_title, (*COLORS["white"], a), shadow_alpha=sh_a, offset=max(2, round(3 * sx)), stroke_w=max(1, round(2 * sx)))
+        draw_shadow_text(overlay, (tx0, ty + round(48 * sx)), sub, font_sub, (*COLORS["steel"], a), shadow_alpha=sh_a, offset=max(2, round(2 * sx)), stroke_w=max(1, round(1.5 * sx)))
+    else:
+        ty = ly - round(54 * sx)
+        draw_shadow_text(overlay, (tx0, ty), label, font_title, (*COLORS["white"], a), shadow_alpha=sh_a, offset=max(2, round(3 * sx)), stroke_w=max(1, round(2 * sx)))
 
 
 def draw_sth_cover(overlay: Image.Image, w: int, h: int, cov: dict, t: float, font_eye, font_title, font_sub, force_full: bool = False):
