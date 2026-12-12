@@ -16,8 +16,8 @@ Seitenränder: 80 px links, 120 px rechts zwischen y 900–1700 (Like/Kommentar-
 
 ## Regeln
 
-1. **Untertitel = Haupttext.** Zusätzlich erlaubt: kleine Zwischenüberschrift oben (`Heading`) und kurze Markierungen am Bauteil (`Marker`). Keine Datenkarten, kein Merksatz.
-2. **Betonung per Farbe im Untertitel**: das Schlüsselwort gelb hinterlegt (`Mark`); Phasen/Bauteile dürfen in ihrer Farbe stehen. Bei Stimme: das gerade gesprochene Wort ist farbig.
+1. **Untertitel = Haupttext; Überschrift nur am Anfang.** Der Titel erscheint nur im Einstieg (0–2,5 s) und verschwindet dann komplett – keine Zwischen-Überschriften mitten im Video. Zusätzlich erlaubt: kurze, mitwandernde Bauteil-Markierungen (`Marker` / `TrackRecorder`). Keine Datenkarten, kein Merksatz.
+2. **Einheitliche Farbe pro Video (themen-individuell):** Pro Video wird eine passende Akzentfarbe gewählt und konsequent für Titel-Akzent, alle Callouts und die aktive Untertitel-Markierung genutzt (kein wilder Farbwechsel im selben Video).
 3. **Zahlen stehen im Untertitel**, wenn sie gesagt werden – nicht als extra Karte.
 4. **Kein Fortschrittsbalken, keine Marke oben.**
 5. **Übergang zwischen Kapiteln**: Kamerafahrt, Aufschneiden, Scan – nie harter Sprung mit Text.

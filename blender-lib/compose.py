@@ -154,7 +154,8 @@ def draw_sth_cover(overlay: Image.Image, w: int, h: int, cov: dict, t: float, fo
     x0 = round(84 * sx)
     y_eye = round(140 * sx)
     eyebrow = " ".join(list(cov.get("eyebrow", "SO FUNKTIONIERT ES WIRKLICH").upper())) if cov.get("track_eyebrow", False) else cov.get("eyebrow", "SO FUNKTIONIERT ES WIRKLICH").upper()
-    gold = (245, 184, 46)
+    accent_name = cov.get("accent_color", "gold")
+    gold = COLORS.get(accent_name, (245, 184, 46))
     draw_shadow_text(overlay, (x0, y_eye), eyebrow, font_eye, (*gold, a), shadow_alpha=round(180 * alpha), offset=2, stroke_w=0)
 
     title_txt = cov.get("title", "Waschmaschine")
@@ -274,6 +275,7 @@ def main():
     markers = cfg.get("markers", [])
     headings = cfg.get("headings", [])
     highlights = cfg.get("highlights", {})
+    default_accent = COLORS.get(cfg.get("accent_color", "gold"), COLORS["gold"])
     overlays = cfg.get("overlays", [])
     tracks = json.loads(Path(cfg["tracks"]).read_text(encoding="utf-8")) if cfg.get("tracks") and Path(cfg["tracks"]).exists() else {}
     max_cap_w = round(860 * sx)
@@ -354,11 +356,11 @@ def main():
                     else:
                         fill_col = COLORS["white"]
                         if is_active:
-                            fill_col = COLORS["gold"]
+                            fill_col = default_accent
                             low = word_txt.lower()
                             for c_name, keys in highlights.items():
                                 if any(k in low for k in keys):
-                                    fill_col = COLORS.get(c_name, COLORS["gold"])
+                                    fill_col = COLORS.get(c_name, default_accent)
                                     break
                         draw.text(
                             (x, cap_y),
