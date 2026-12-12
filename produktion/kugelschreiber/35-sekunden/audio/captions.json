@@ -1,0 +1,744 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 220,
+  "endMs": 260,
+  "timestampMs": 240,
+  "confidence": 1
+ },
+ {
+  "text": " rastet",
+  "startMs": 260,
+  "endMs": 560,
+  "timestampMs": 410,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 560,
+  "endMs": 710,
+  "timestampMs": 635,
+  "confidence": 1
+ },
+ {
+  "text": " Mine",
+  "startMs": 810,
+  "endMs": 940,
+  "timestampMs": 875,
+  "confidence": 1
+ },
+ {
+  "text": " beim",
+  "startMs": 940,
+  "endMs": 1150,
+  "timestampMs": 1045,
+  "confidence": 1
+ },
+ {
+  "text": " ersten",
+  "startMs": 1150,
+  "endMs": 1470,
+  "timestampMs": 1310,
+  "confidence": 1
+ },
+ {
+  "text": " Klick",
+  "startMs": 1470,
+  "endMs": 1730,
+  "timestampMs": 1600,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 1730,
+  "endMs": 1880,
+  "timestampMs": 1805,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 1910,
+  "endMs": 1970,
+  "timestampMs": 1940,
+  "confidence": 1
+ },
+ {
+  "text": " Kugelschreiber",
+  "startMs": 2050,
+  "endMs": 2770,
+  "timestampMs": 2410,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 2770,
+  "endMs": 2890,
+  "timestampMs": 2830,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 3160,
+  "endMs": 3161,
+  "timestampMs": 3160,
+  "confidence": 1
+ },
+ {
+  "text": " springt",
+  "startMs": 3180,
+  "endMs": 3520,
+  "timestampMs": 3350,
+  "confidence": 1
+ },
+ {
+  "text": " beim",
+  "startMs": 3600,
+  "endMs": 3710,
+  "timestampMs": 3655,
+  "confidence": 1
+ },
+ {
+  "text": " zweiten",
+  "startMs": 3840,
+  "endMs": 4050,
+  "timestampMs": 3945,
+  "confidence": 1
+ },
+ {
+  "text": " Klick",
+  "startMs": 4050,
+  "endMs": 4240,
+  "timestampMs": 4145,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 4380,
+  "endMs": 4470,
+  "timestampMs": 4425,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 4560,
+  "endMs": 4810,
+  "timestampMs": 4685,
+  "confidence": 1
+ },
+ {
+  "text": " zurück?",
+  "startMs": 4810,
+  "endMs": 5200,
+  "timestampMs": 5005,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 5470,
+  "endMs": 5720,
+  "timestampMs": 5595,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 5880,
+  "endMs": 5910,
+  "timestampMs": 5895,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 5910,
+  "endMs": 6030,
+  "timestampMs": 5970,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 6030,
+  "endMs": 6220,
+  "timestampMs": 6125,
+  "confidence": 1
+ },
+ {
+  "text": " Schaft.",
+  "startMs": 6220,
+  "endMs": 6750,
+  "timestampMs": 6485,
+  "confidence": 1
+ },
+ {
+  "text": " Vorne",
+  "startMs": 6800,
+  "endMs": 7050,
+  "timestampMs": 6925,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 7160,
+  "endMs": 7430,
+  "timestampMs": 7295,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 7430,
+  "endMs": 7640,
+  "timestampMs": 7535,
+  "confidence": 1
+ },
+ {
+  "text": " echte",
+  "startMs": 7640,
+  "endMs": 7890,
+  "timestampMs": 7765,
+  "confidence": 1
+ },
+ {
+  "text": " Spiralfeder",
+  "startMs": 8000,
+  "endMs": 8470,
+  "timestampMs": 8235,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 8470,
+  "endMs": 8590,
+  "timestampMs": 8530,
+  "confidence": 1
+ },
+ {
+  "text": " Mine",
+  "startMs": 8670,
+  "endMs": 8830,
+  "timestampMs": 8750,
+  "confidence": 1
+ },
+ {
+  "text": " dauerhaft",
+  "startMs": 8840,
+  "endMs": 9310,
+  "timestampMs": 9075,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 9310,
+  "endMs": 9510,
+  "timestampMs": 9410,
+  "confidence": 1
+ },
+ {
+  "text": " hinten.",
+  "startMs": 9510,
+  "endMs": 10060,
+  "timestampMs": 9785,
+  "confidence": 1
+ },
+ {
+  "text": " Oben",
+  "startMs": 10200,
+  "endMs": 10380,
+  "timestampMs": 10290,
+  "confidence": 1
+ },
+ {
+  "text": " greifen",
+  "startMs": 10560,
+  "endMs": 10810,
+  "timestampMs": 10685,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 10810,
+  "endMs": 11050,
+  "timestampMs": 10930,
+  "confidence": 1
+ },
+ {
+  "text": " Bauteile",
+  "startMs": 11050,
+  "endMs": 11540,
+  "timestampMs": 11295,
+  "confidence": 1
+ },
+ {
+  "text": " ineinander:",
+  "startMs": 11540,
+  "endMs": 12280,
+  "timestampMs": 11910,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 12560,
+  "endMs": 12561,
+  "timestampMs": 12560,
+  "confidence": 1
+ },
+ {
+  "text": " Drücker,",
+  "startMs": 12560,
+  "endMs": 13080,
+  "timestampMs": 12820,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 13300,
+  "endMs": 13301,
+  "timestampMs": 13300,
+  "confidence": 1
+ },
+ {
+  "text": " kleines",
+  "startMs": 13420,
+  "endMs": 13720,
+  "timestampMs": 13570,
+  "confidence": 1
+ },
+ {
+  "text": " Drehrad",
+  "startMs": 13720,
+  "endMs": 14130,
+  "timestampMs": 13925,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 14190,
+  "endMs": 14250,
+  "timestampMs": 14220,
+  "confidence": 1
+ },
+ {
+  "text": " schrägen",
+  "startMs": 14290,
+  "endMs": 14590,
+  "timestampMs": 14440,
+  "confidence": 1
+ },
+ {
+  "text": " Zähnen",
+  "startMs": 14710,
+  "endMs": 14970,
+  "timestampMs": 14840,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 15160,
+  "endMs": 15161,
+  "timestampMs": 15160,
+  "confidence": 1
+ },
+ {
+  "text": " Führungsnuten",
+  "startMs": 15160,
+  "endMs": 15810,
+  "timestampMs": 15485,
+  "confidence": 0
+ },
+ {
+  "text": " im",
+  "startMs": 15810,
+  "endMs": 15900,
+  "timestampMs": 15855,
+  "confidence": 1
+ },
+ {
+  "text": " Gehäuse.",
+  "startMs": 15900,
+  "endMs": 16430,
+  "timestampMs": 16165,
+  "confidence": 1
+ },
+ {
+  "text": " Beim",
+  "startMs": 16780,
+  "endMs": 16781,
+  "timestampMs": 16780,
+  "confidence": 1
+ },
+ {
+  "text": " ersten",
+  "startMs": 17090,
+  "endMs": 17140,
+  "timestampMs": 17115,
+  "confidence": 1
+ },
+ {
+  "text": " Drücken",
+  "startMs": 17140,
+  "endMs": 17600,
+  "timestampMs": 17370,
+  "confidence": 1
+ },
+ {
+  "text": " schiebt",
+  "startMs": 17600,
+  "endMs": 17980,
+  "timestampMs": 17790,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 18080,
+  "endMs": 18120,
+  "timestampMs": 18100,
+  "confidence": 1
+ },
+ {
+  "text": " Drücker",
+  "startMs": 18120,
+  "endMs": 18530,
+  "timestampMs": 18325,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 18530,
+  "endMs": 18680,
+  "timestampMs": 18605,
+  "confidence": 1
+ },
+ {
+  "text": " Drehrad",
+  "startMs": 18690,
+  "endMs": 19050,
+  "timestampMs": 18870,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 19110,
+  "endMs": 19210,
+  "timestampMs": 19160,
+  "confidence": 1
+ },
+ {
+  "text": " seiner",
+  "startMs": 19210,
+  "endMs": 19440,
+  "timestampMs": 19325,
+  "confidence": 1
+ },
+ {
+  "text": " Nut.",
+  "startMs": 19500,
+  "endMs": 19860,
+  "timestampMs": 19680,
+  "confidence": 1
+ },
+ {
+  "text": " Sobald",
+  "startMs": 19960,
+  "endMs": 20170,
+  "timestampMs": 20065,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 20170,
+  "endMs": 20230,
+  "timestampMs": 20200,
+  "confidence": 1
+ },
+ {
+  "text": " loslässt,",
+  "startMs": 20290,
+  "endMs": 20750,
+  "timestampMs": 20520,
+  "confidence": 1
+ },
+ {
+  "text": " rutschen",
+  "startMs": 20950,
+  "endMs": 21300,
+  "timestampMs": 21125,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 21300,
+  "endMs": 21440,
+  "timestampMs": 21370,
+  "confidence": 1
+ },
+ {
+  "text": " schrägen",
+  "startMs": 21440,
+  "endMs": 21800,
+  "timestampMs": 21620,
+  "confidence": 1
+ },
+ {
+  "text": " Zähne",
+  "startMs": 21800,
+  "endMs": 22070,
+  "timestampMs": 21935,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 22070,
+  "endMs": 22260,
+  "timestampMs": 22165,
+  "confidence": 1
+ },
+ {
+  "text": " Stufe",
+  "startMs": 22260,
+  "endMs": 22470,
+  "timestampMs": 22365,
+  "confidence": 1
+ },
+ {
+  "text": " weiter",
+  "startMs": 22520,
+  "endMs": 22760,
+  "timestampMs": 22640,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 22820,
+  "endMs": 22920,
+  "timestampMs": 22870,
+  "confidence": 1
+ },
+ {
+  "text": " bleiben",
+  "startMs": 22920,
+  "endMs": 23260,
+  "timestampMs": 23090,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 23260,
+  "endMs": 23330,
+  "timestampMs": 23295,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 23370,
+  "endMs": 23490,
+  "timestampMs": 23430,
+  "confidence": 1
+ },
+ {
+  "text": " flachen",
+  "startMs": 23490,
+  "endMs": 23800,
+  "timestampMs": 23645,
+  "confidence": 1
+ },
+ {
+  "text": " Stegen",
+  "startMs": 23810,
+  "endMs": 24100,
+  "timestampMs": 23955,
+  "confidence": 1
+ },
+ {
+  "text": " hängen",
+  "startMs": 24100,
+  "endMs": 24600,
+  "timestampMs": 24350,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 24600,
+  "endMs": 24900,
+  "timestampMs": 24750,
+  "confidence": 0
+ },
+ {
+  "text": " die",
+  "startMs": 24900,
+  "endMs": 24901,
+  "timestampMs": 24900,
+  "confidence": 1
+ },
+ {
+  "text": " Mine",
+  "startMs": 24950,
+  "endMs": 25200,
+  "timestampMs": 25075,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 25200,
+  "endMs": 25490,
+  "timestampMs": 25345,
+  "confidence": 1
+ },
+ {
+  "text": " draußen.",
+  "startMs": 25490,
+  "endMs": 26080,
+  "timestampMs": 25785,
+  "confidence": 1
+ },
+ {
+  "text": " Beim",
+  "startMs": 26170,
+  "endMs": 26280,
+  "timestampMs": 26225,
+  "confidence": 1
+ },
+ {
+  "text": " zweiten",
+  "startMs": 26400,
+  "endMs": 26650,
+  "timestampMs": 26525,
+  "confidence": 1
+ },
+ {
+  "text": " Klick",
+  "startMs": 26700,
+  "endMs": 26850,
+  "timestampMs": 26775,
+  "confidence": 1
+ },
+ {
+  "text": " dreht",
+  "startMs": 27070,
+  "endMs": 27170,
+  "timestampMs": 27120,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 27170,
+  "endMs": 27370,
+  "timestampMs": 27270,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 27370,
+  "endMs": 27530,
+  "timestampMs": 27450,
+  "confidence": 1
+ },
+ {
+  "text": " Rad",
+  "startMs": 27560,
+  "endMs": 27730,
+  "timestampMs": 27645,
+  "confidence": 1
+ },
+ {
+  "text": " erneut",
+  "startMs": 27770,
+  "endMs": 28050,
+  "timestampMs": 27910,
+  "confidence": 1
+ },
+ {
+  "text": " weiter,",
+  "startMs": 28160,
+  "endMs": 28440,
+  "timestampMs": 28300,
+  "confidence": 1
+ },
+ {
+  "text": " fällt",
+  "startMs": 28440,
+  "endMs": 29030,
+  "timestampMs": 28735,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 29130,
+  "endMs": 29280,
+  "timestampMs": 29205,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 29280,
+  "endMs": 29420,
+  "timestampMs": 29350,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 29420,
+  "endMs": 29660,
+  "timestampMs": 29540,
+  "confidence": 1
+ },
+ {
+  "text": " tiefe",
+  "startMs": 29660,
+  "endMs": 30040,
+  "timestampMs": 29850,
+  "confidence": 1
+ },
+ {
+  "text": " Nut,",
+  "startMs": 30040,
+  "endMs": 30100,
+  "timestampMs": 30070,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 30390,
+  "endMs": 30410,
+  "timestampMs": 30400,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 30410,
+  "endMs": 30540,
+  "timestampMs": 30475,
+  "confidence": 1
+ },
+ {
+  "text": " Feder",
+  "startMs": 30540,
+  "endMs": 30760,
+  "timestampMs": 30650,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 30760,
+  "endMs": 31070,
+  "timestampMs": 30915,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 31070,
+  "endMs": 31120,
+  "timestampMs": 31095,
+  "confidence": 1
+ },
+ {
+  "text": " Mine",
+  "startMs": 31260,
+  "endMs": 31380,
+  "timestampMs": 31320,
+  "confidence": 1
+ },
+ {
+  "text": " zurück.",
+  "startMs": 31380,
+  "endMs": 31880,
+  "timestampMs": 31630,
+  "confidence": 1
+ }
+]

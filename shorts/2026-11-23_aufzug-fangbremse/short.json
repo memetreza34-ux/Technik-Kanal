@@ -1,0 +1,14 @@
+{
+  "format": "short-9x16",
+  "title": "Warum stürzt ein Aufzug bei Seilriss nicht ab?",
+  "status": "draft",
+  "scene": "aufzug-fangbremse",
+  "style": "frame",
+  "theme": "dark",
+  "overlays": true,
+  "scenes": [
+    {"id": "frage", "text": "Ein Aufzugsseil reißt, warum stürzt die Kabine nicht ab?"},
+    {"id": "regler", "text": "Ein zweites Seil dreht oben den Fliehkraftregler, bei Übertempo schlägt er aus."},
+    {"id": "keile", "text": "Er zieht zwei Bremskeile fest an die Schiene, rein mechanisch, ganz ohne Strom."}
+  ]
+}

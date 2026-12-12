@@ -22,11 +22,11 @@ Technik-Kanal Voiceover Generator (stickman-user-clone / Qwen3-TTS 1.7B MLX)
 =============================================================================
 
 Erzeugt das Voiceover mit deiner kalibrierten Master-Kanalstimme (stickman-user-clone)
-aus 01-script-audio/voiceover.txt (oder 01-SKRIPT.txt) und speichert
-voiceover-raw.wav sowie voiceover-final.wav.
+aus script-fliesstext.txt und speichert voiceover-raw.wav sowie voiceover.wav im Ordner audio/.
 
 Verwendung:
-  npm run voice:youtube -- --dir "channels/science/YouTube/<woche>/<thema>" [Optionen]
+  npm run voice:youtube -- --dir "shorts/<YYYY-MM-DD_thema>" [Optionen]
+  npm run voice:youtube -- --dir "videos/<YYYY-MM-DD_thema>" [Optionen]
 
 Optionen:
   --preset <name>       Stimm-Preset (Standard: stickman-user-clone)

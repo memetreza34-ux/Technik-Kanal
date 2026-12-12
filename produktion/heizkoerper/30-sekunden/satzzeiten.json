@@ -1,0 +1,37 @@
+[
+  [
+    "Warum hängt der Heizkörper ausgerechnet unter dem Fenster?",
+    0.0,
+    4.63
+  ],
+  [
+    "Das geschlossene Fenster kühlt die Luft direkt an der Scheibe ab.",
+    4.63,
+    8.662
+  ],
+  [
+    "Die kalte Luft ist dichter und sinkt an der Scheibe nach unten.",
+    8.662,
+    12.887
+  ],
+  [
+    "Unten breitet sie sich über den Boden aus, und es zieht an den Füßen.",
+    12.887,
+    17.385
+  ],
+  [
+    "Der Heizkörper erwärmt die Luft, die an ihm vorbeiströmt.",
+    17.385,
+    21.11
+  ],
+  [
+    "Die warme Luft steigt auf und verteilt sich weiter im Zimmer.",
+    21.11,
+    25.308
+  ],
+  [
+    "Darum sitzt der Heizkörper so nah an der kalten Scheibe.",
+    25.308,
+    30.0
+  ]
+]

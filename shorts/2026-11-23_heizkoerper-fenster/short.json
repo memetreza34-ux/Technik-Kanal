@@ -1,0 +1,14 @@
+{
+  "format": "short-9x16",
+  "title": "Warum hängt der Heizkörper unter dem Fenster?",
+  "status": "draft",
+  "scene": "heizkoerper-fenster",
+  "style": "frame",
+  "theme": "light",
+  "overlays": true,
+  "scenes": [
+    {"id": "frage", "text": "Warum hängt dein Heizkörper fast immer direkt unter dem Fenster?"},
+    {"id": "kalt", "text": "Am kalten Glas fällt eisige Luft direkt nach unten."},
+    {"id": "walze", "text": "Der Heizkörper erwärmt sie sofort und verteilt die Wärme gleichmäßig im ganzen Raum."}
+  ]
+}

@@ -1,0 +1,5 @@
+# Quellen – Elektrischer Toaster (Elektromagnet-Verriegelung & Federmechanik)
+
+- **Funktionsprinzip:** Beim Herunterdrücken des Toastschlittens wird eine mechanische Rückhol-Spiralfeder gespannt und gleichzeitig der Haupt-Netzschalter geschlossen. Dadurch fließt Strom sowohl durch die Heizdrähte (Heizwendel auf Glimmerplatten) als auch durch einen Elektromagneten (Haltespule) am Boden des Toasters.
+- **Halte- & Auslösemechanik:** Der Elektromagnet zieht eine am Schlitten befestigte Stahl-Ankerplatte an und hält ihn gegen die Federkraft unten. Ein elektronischer Timer (über den Bräunungsregler/Potentiometer eingestellt; bei älteren Modellen ein Bimetallstreifen) unterbricht nach Ablauf der Zeit den Haltestrom des Elektromagneten. Das Magnetfeld bricht sofort zusammen, und die gespannte Feder schießt den Schlitten samt Toast nach oben.
+- **Ohne Strom keine Rastung:** Da kein mechanisches Einrastschloss, sondern ein Elektromagnet den Schlitten hält, rastet der Hebel bei gezogenem Netzstecker oder ausgelöster Sicherung nicht ein.

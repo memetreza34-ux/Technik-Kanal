@@ -103,5 +103,32 @@ test('3D-Asset-Manifest: nur Poly-Haven-IDs, Download-Skript und Ignorieren vorh
 });
 test('Technik-Welt: jeder Short-Szene-Anker existiert im Haus',()=>{
  const haus=fs.readFileSync('src/world/TechnikHaus.tsx','utf8');
- for(const used of fs.readFileSync('src/short/scenes/WirelessCharging.tsx','utf8').matchAll(/HAUS_ANCHORS\.(\w+)/g)) assert.match(haus,new RegExp('\\b'+used[1]+':'));
+ for(const f of fs.readdirSync('src/short/scenes').filter(n=>n.endsWith('.tsx'))){
+  const src=fs.readFileSync(path.join('src/short/scenes',f),'utf8');
+  for(const used of src.matchAll(/HAUS_ANCHORS\.(\w+)/g)) assert.match(haus,new RegExp('\\b'+used[1]+':'),f);
+ }
+});
+test('Bildfolge-Langvideos werden sauber validiert und ungültige Startzeiten abgefangen',async()=>{
+ const gps=validateVideo('videos/2026-11-29_wie-funktioniert-gps',{requireAudio:false,requireMedia:false});
+ assert.equal(gps.mode,'bildfolge');
+ assert.deepEqual(gps.errors,[]);
+ const tmpDir=await mkdtemp(path.join(os.tmpdir(),'technik-bildfolge-test-'));
+ try{
+  await writeFile(path.join(tmpDir,'script-fliesstext.txt'),'Test','utf8');
+  await writeFile(path.join(tmpDir,'quellen.md'),'Quelle','utf8');
+  await writeFile(path.join(tmpDir,'video.json'),JSON.stringify({end:10,scenes:[{start:5,image:'a.png'},{start:2,image:'b.png'}]}),'utf8');
+  const bad=validateVideo(tmpDir,{requireAudio:false,requireMedia:false});
+  assert.ok(bad.errors.some(e=>e.includes('streng steigen')));
+ }finally{
+  await rm(tmpDir,{recursive:true,force:true});
+ }
+});
+test('ShortVideo nutzt ausschließlich lokale SFX aus public/sfx/',()=>{
+ const src=fs.readFileSync('src/short/ShortVideo.tsx','utf8');
+ assert.equal(/https?:\/\/remotion\.media/.test(src),false);
+ if(fs.existsSync('public/sfx')){
+  for(const m of src.matchAll(/staticFile\(['"](sfx\/[^'"]+)['"]\)/g)){
+   assert.ok(fs.existsSync(path.join('public',m[1])),'Fehlende SFX-Datei: '+m[1]);
+  }
+ }
 });

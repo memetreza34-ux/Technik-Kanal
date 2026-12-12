@@ -1,0 +1,1024 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 190,
+  "endMs": 300,
+  "timestampMs": 245,
+  "confidence": 1
+ },
+ {
+  "text": " dreht",
+  "startMs": 450,
+  "endMs": 600,
+  "timestampMs": 525,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 600,
+  "endMs": 780,
+  "timestampMs": 690,
+  "confidence": 1
+ },
+ {
+  "text": " Thermostat",
+  "startMs": 780,
+  "endMs": 1300,
+  "timestampMs": 1040,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 1400,
+  "endMs": 1500,
+  "timestampMs": 1450,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 1500,
+  "endMs": 2190,
+  "timestampMs": 1845,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 2210,
+  "endMs": 2320,
+  "timestampMs": 2265,
+  "confidence": 1
+ },
+ {
+  "text": " Heizung",
+  "startMs": 2320,
+  "endMs": 2600,
+  "timestampMs": 2460,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 2600,
+  "endMs": 2800,
+  "timestampMs": 2700,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 2870,
+  "endMs": 3040,
+  "timestampMs": 2955,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 3040,
+  "endMs": 3320,
+  "timestampMs": 3180,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 3320,
+  "endMs": 3400,
+  "timestampMs": 3360,
+  "confidence": 1
+ },
+ {
+  "text": " selbst",
+  "startMs": 3480,
+  "endMs": 3830,
+  "timestampMs": 3655,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 3830,
+  "endMs": 3980,
+  "timestampMs": 3905,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 3980,
+  "endMs": 4350,
+  "timestampMs": 4165,
+  "confidence": 1
+ },
+ {
+  "text": " zu?",
+  "startMs": 4350,
+  "endMs": 4980,
+  "timestampMs": 4665,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 4980,
+  "endMs": 5240,
+  "timestampMs": 5110,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 5240,
+  "endMs": 5350,
+  "timestampMs": 5295,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 5350,
+  "endMs": 5420,
+  "timestampMs": 5385,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 5420,
+  "endMs": 5530,
+  "timestampMs": 5475,
+  "confidence": 1
+ },
+ {
+  "text": " weißen",
+  "startMs": 5530,
+  "endMs": 5720,
+  "timestampMs": 5625,
+  "confidence": 1
+ },
+ {
+  "text": " Drehgriff.",
+  "startMs": 5810,
+  "endMs": 6220,
+  "timestampMs": 6015,
+  "confidence": 1
+ },
+ {
+  "text": " Im",
+  "startMs": 6810,
+  "endMs": 6840,
+  "timestampMs": 6825,
+  "confidence": 1
+ },
+ {
+  "text": " Inneren",
+  "startMs": 6840,
+  "endMs": 7240,
+  "timestampMs": 7040,
+  "confidence": 1
+ },
+ {
+  "text": " sitzt",
+  "startMs": 7240,
+  "endMs": 7420,
+  "timestampMs": 7330,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 7550,
+  "endMs": 7570,
+  "timestampMs": 7560,
+  "confidence": 1
+ },
+ {
+  "text": " kleiner",
+  "startMs": 7570,
+  "endMs": 7880,
+  "timestampMs": 7725,
+  "confidence": 1
+ },
+ {
+  "text": " Metallzylinder,",
+  "startMs": 7880,
+  "endMs": 8640,
+  "timestampMs": 8260,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 8640,
+  "endMs": 8740,
+  "timestampMs": 8690,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 8960,
+  "endMs": 8961,
+  "timestampMs": 8960,
+  "confidence": 1
+ },
+ {
+  "text": " speziellem",
+  "startMs": 9030,
+  "endMs": 9510,
+  "timestampMs": 9270,
+  "confidence": 1
+ },
+ {
+  "text": " Wachs",
+  "startMs": 9510,
+  "endMs": 9760,
+  "timestampMs": 9635,
+  "confidence": 1
+ },
+ {
+  "text": " gefüllt",
+  "startMs": 9760,
+  "endMs": 10210,
+  "timestampMs": 9985,
+  "confidence": 1
+ },
+ {
+  "text": " ist.",
+  "startMs": 10210,
+  "endMs": 10480,
+  "timestampMs": 10345,
+  "confidence": 1
+ },
+ {
+  "text": " Wird",
+  "startMs": 10530,
+  "endMs": 10580,
+  "timestampMs": 10555,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 10740,
+  "endMs": 10850,
+  "timestampMs": 10795,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 10960,
+  "endMs": 10961,
+  "timestampMs": 10960,
+  "confidence": 1
+ },
+ {
+  "text": " Zimmer",
+  "startMs": 11020,
+  "endMs": 11240,
+  "timestampMs": 11130,
+  "confidence": 1
+ },
+ {
+  "text": " wärmer,",
+  "startMs": 11300,
+  "endMs": 11920,
+  "timestampMs": 11610,
+  "confidence": 1
+ },
+ {
+  "text": " schmilzt",
+  "startMs": 11920,
+  "endMs": 12580,
+  "timestampMs": 12250,
+  "confidence": 1
+ },
+ {
+  "text": " dieses",
+  "startMs": 12710,
+  "endMs": 12880,
+  "timestampMs": 12795,
+  "confidence": 1
+ },
+ {
+  "text": " Wachs",
+  "startMs": 12880,
+  "endMs": 13120,
+  "timestampMs": 13000,
+  "confidence": 1
+ },
+ {
+  "text": " leicht",
+  "startMs": 13120,
+  "endMs": 13430,
+  "timestampMs": 13275,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 13480,
+  "endMs": 13540,
+  "timestampMs": 13510,
+  "confidence": 1
+ },
+ {
+  "text": " dehnt",
+  "startMs": 13820,
+  "endMs": 13930,
+  "timestampMs": 13875,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 13930,
+  "endMs": 14150,
+  "timestampMs": 14040,
+  "confidence": 1
+ },
+ {
+  "text": " deutlich",
+  "startMs": 14230,
+  "endMs": 14620,
+  "timestampMs": 14425,
+  "confidence": 1
+ },
+ {
+  "text": " aus.",
+  "startMs": 14620,
+  "endMs": 14960,
+  "timestampMs": 14790,
+  "confidence": 1
+ },
+ {
+  "text": " Dadurch",
+  "startMs": 14960,
+  "endMs": 15360,
+  "timestampMs": 15160,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 15380,
+  "endMs": 15760,
+  "timestampMs": 15570,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 15760,
+  "endMs": 15850,
+  "timestampMs": 15805,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 15950,
+  "endMs": 16160,
+  "timestampMs": 16055,
+  "confidence": 1
+ },
+ {
+  "text": " dünnen",
+  "startMs": 16160,
+  "endMs": 16620,
+  "timestampMs": 16390,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlstift",
+  "startMs": 16620,
+  "endMs": 17120,
+  "timestampMs": 16870,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 17220,
+  "endMs": 17310,
+  "timestampMs": 17265,
+  "confidence": 1
+ },
+ {
+  "text": " vorn.",
+  "startMs": 17360,
+  "endMs": 17590,
+  "timestampMs": 17475,
+  "confidence": 1
+ },
+ {
+  "text": " Dieser",
+  "startMs": 18030,
+  "endMs": 18120,
+  "timestampMs": 18075,
+  "confidence": 1
+ },
+ {
+  "text": " Stift",
+  "startMs": 18120,
+  "endMs": 18390,
+  "timestampMs": 18255,
+  "confidence": 1
+ },
+ {
+  "text": " schiebt",
+  "startMs": 18490,
+  "endMs": 18760,
+  "timestampMs": 18625,
+  "confidence": 1
+ },
+ {
+  "text": " gegen",
+  "startMs": 18760,
+  "endMs": 18990,
+  "timestampMs": 18875,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 18990,
+  "endMs": 19020,
+  "timestampMs": 19005,
+  "confidence": 1
+ },
+ {
+  "text": " Federventil",
+  "startMs": 19130,
+  "endMs": 19630,
+  "timestampMs": 19380,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 19630,
+  "endMs": 19720,
+  "timestampMs": 19675,
+  "confidence": 1
+ },
+ {
+  "text": " Messingrohr",
+  "startMs": 19720,
+  "endMs": 20220,
+  "timestampMs": 19970,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 20220,
+  "endMs": 20250,
+  "timestampMs": 20235,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 20450,
+  "endMs": 20680,
+  "timestampMs": 20565,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 20680,
+  "endMs": 20760,
+  "timestampMs": 20720,
+  "confidence": 1
+ },
+ {
+  "text": " Ventilteller",
+  "startMs": 20860,
+  "endMs": 21290,
+  "timestampMs": 21075,
+  "confidence": 1
+ },
+ {
+  "text": " langsam",
+  "startMs": 21370,
+  "endMs": 21690,
+  "timestampMs": 21530,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 21690,
+  "endMs": 21830,
+  "timestampMs": 21760,
+  "confidence": 1
+ },
+ {
+  "text": " seinen",
+  "startMs": 21830,
+  "endMs": 22200,
+  "timestampMs": 22015,
+  "confidence": 1
+ },
+ {
+  "text": " Sitz.",
+  "startMs": 22200,
+  "endMs": 22520,
+  "timestampMs": 22360,
+  "confidence": 1
+ },
+ {
+  "text": " Sofort",
+  "startMs": 22650,
+  "endMs": 22850,
+  "timestampMs": 22750,
+  "confidence": 1
+ },
+ {
+  "text": " fließt",
+  "startMs": 22870,
+  "endMs": 23200,
+  "timestampMs": 23035,
+  "confidence": 1
+ },
+ {
+  "text": " weniger",
+  "startMs": 23200,
+  "endMs": 23550,
+  "timestampMs": 23375,
+  "confidence": 1
+ },
+ {
+  "text": " heißes",
+  "startMs": 23560,
+  "endMs": 23920,
+  "timestampMs": 23740,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 23920,
+  "endMs": 24230,
+  "timestampMs": 24075,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 24230,
+  "endMs": 24310,
+  "timestampMs": 24270,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 24370,
+  "endMs": 24470,
+  "timestampMs": 24420,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper.",
+  "startMs": 24480,
+  "endMs": 25190,
+  "timestampMs": 24835,
+  "confidence": 1
+ },
+ {
+  "text": " Kühlt",
+  "startMs": 25190,
+  "endMs": 25490,
+  "timestampMs": 25340,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 25640,
+  "endMs": 25641,
+  "timestampMs": 25640,
+  "confidence": 1
+ },
+ {
+  "text": " Raum",
+  "startMs": 25700,
+  "endMs": 25830,
+  "timestampMs": 25765,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 25880,
+  "endMs": 26280,
+  "timestampMs": 26080,
+  "confidence": 1
+ },
+ {
+  "text": " ab,",
+  "startMs": 26280,
+  "endMs": 26470,
+  "timestampMs": 26375,
+  "confidence": 1
+ },
+ {
+  "text": " zieht",
+  "startMs": 26530,
+  "endMs": 26770,
+  "timestampMs": 26650,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 26960,
+  "endMs": 27030,
+  "timestampMs": 26995,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 27030,
+  "endMs": 27170,
+  "timestampMs": 27100,
+  "confidence": 1
+ },
+ {
+  "text": " Wachs",
+  "startMs": 27220,
+  "endMs": 27460,
+  "timestampMs": 27340,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen,",
+  "startMs": 27520,
+  "endMs": 27930,
+  "timestampMs": 27725,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 27930,
+  "endMs": 28000,
+  "timestampMs": 27965,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 28270,
+  "endMs": 28271,
+  "timestampMs": 28270,
+  "confidence": 1
+ },
+ {
+  "text": " starke",
+  "startMs": 28470,
+  "endMs": 28610,
+  "timestampMs": 28540,
+  "confidence": 1
+ },
+ {
+  "text": " Spiralfeder",
+  "startMs": 28610,
+  "endMs": 29230,
+  "timestampMs": 28920,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 29230,
+  "endMs": 29600,
+  "timestampMs": 29415,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 29670,
+  "endMs": 29770,
+  "timestampMs": 29720,
+  "confidence": 1
+ },
+ {
+  "text": " Ventil",
+  "startMs": 29870,
+  "endMs": 30280,
+  "timestampMs": 30075,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 30280,
+  "endMs": 30480,
+  "timestampMs": 30380,
+  "confidence": 1
+ },
+ {
+  "text": " auf.",
+  "startMs": 30480,
+  "endMs": 30740,
+  "timestampMs": 30610,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 30760,
+  "endMs": 30830,
+  "timestampMs": 30795,
+  "confidence": 1
+ },
+ {
+  "text": " warum",
+  "startMs": 31090,
+  "endMs": 31240,
+  "timestampMs": 31165,
+  "confidence": 1
+ },
+ {
+  "text": " heizt",
+  "startMs": 31240,
+  "endMs": 31540,
+  "timestampMs": 31390,
+  "confidence": 1
+ },
+ {
+  "text": " Stufe",
+  "startMs": 31540,
+  "endMs": 31840,
+  "timestampMs": 31690,
+  "confidence": 1
+ },
+ {
+  "text": " fünf",
+  "startMs": 31840,
+  "endMs": 32020,
+  "timestampMs": 31930,
+  "confidence": 0
+ },
+ {
+  "text": " nicht",
+  "startMs": 32020,
+  "endMs": 32290,
+  "timestampMs": 32155,
+  "confidence": 1
+ },
+ {
+  "text": " schneller",
+  "startMs": 32630,
+  "endMs": 32820,
+  "timestampMs": 32725,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 32870,
+  "endMs": 33040,
+  "timestampMs": 32955,
+  "confidence": 1
+ },
+ {
+  "text": " Stufe",
+  "startMs": 33040,
+  "endMs": 33310,
+  "timestampMs": 33175,
+  "confidence": 1
+ },
+ {
+  "text": " drei?",
+  "startMs": 33310,
+  "endMs": 33730,
+  "timestampMs": 33520,
+  "confidence": 0
+ },
+ {
+  "text": " Mit",
+  "startMs": 33730,
+  "endMs": 33950,
+  "timestampMs": 33840,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 34390,
+  "endMs": 34600,
+  "timestampMs": 34495,
+  "confidence": 1
+ },
+ {
+  "text": " Drehgriff",
+  "startMs": 34600,
+  "endMs": 34990,
+  "timestampMs": 34795,
+  "confidence": 1
+ },
+ {
+  "text": " verschiebst",
+  "startMs": 34990,
+  "endMs": 35420,
+  "timestampMs": 35205,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 35560,
+  "endMs": 35561,
+  "timestampMs": 35560,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 35570,
+  "endMs": 35760,
+  "timestampMs": 35665,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 35760,
+  "endMs": 35900,
+  "timestampMs": 35830,
+  "confidence": 1
+ },
+ {
+  "text": " Abstand",
+  "startMs": 35900,
+  "endMs": 36260,
+  "timestampMs": 36080,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 36310,
+  "endMs": 36390,
+  "timestampMs": 36350,
+  "confidence": 1
+ },
+ {
+  "text": " zum",
+  "startMs": 36490,
+  "endMs": 36570,
+  "timestampMs": 36530,
+  "confidence": 1
+ },
+ {
+  "text": " Schließen",
+  "startMs": 36570,
+  "endMs": 37090,
+  "timestampMs": 36830,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 37090,
+  "endMs": 37350,
+  "timestampMs": 37220,
+  "confidence": 0
+ },
+ {
+  "text": " voll",
+  "startMs": 37350,
+  "endMs": 37440,
+  "timestampMs": 37395,
+  "confidence": 1
+ },
+ {
+  "text": " offen",
+  "startMs": 37440,
+  "endMs": 37640,
+  "timestampMs": 37540,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 37730,
+  "endMs": 37850,
+  "timestampMs": 37790,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 37850,
+  "endMs": 38000,
+  "timestampMs": 37925,
+  "confidence": 1
+ },
+ {
+  "text": " Ventil",
+  "startMs": 38000,
+  "endMs": 38210,
+  "timestampMs": 38105,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 38340,
+  "endMs": 38410,
+  "timestampMs": 38375,
+  "confidence": 1
+ },
+ {
+  "text": " Anfang",
+  "startMs": 38410,
+  "endMs": 38720,
+  "timestampMs": 38565,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 38720,
+  "endMs": 38870,
+  "timestampMs": 38795,
+  "confidence": 1
+ },
+ {
+  "text": " beiden",
+  "startMs": 38870,
+  "endMs": 39280,
+  "timestampMs": 39075,
+  "confidence": 1
+ },
+ {
+  "text": " Stufen.",
+  "startMs": 39280,
+  "endMs": 39670,
+  "timestampMs": 39475,
+  "confidence": 1
+ },
+ {
+  "text": " Auf",
+  "startMs": 39680,
+  "endMs": 39690,
+  "timestampMs": 39685,
+  "confidence": 1
+ },
+ {
+  "text": " Stufe",
+  "startMs": 40060,
+  "endMs": 40190,
+  "timestampMs": 40125,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 40190,
+  "endMs": 40380,
+  "timestampMs": 40285,
+  "confidence": 0
+ },
+ {
+  "text": " stoppt",
+  "startMs": 40380,
+  "endMs": 40770,
+  "timestampMs": 40575,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 40770,
+  "endMs": 40900,
+  "timestampMs": 40835,
+  "confidence": 1
+ },
+ {
+  "text": " bei",
+  "startMs": 40900,
+  "endMs": 41070,
+  "timestampMs": 40985,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 41090,
+  "endMs": 41290,
+  "timestampMs": 41190,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzig",
+  "startMs": 41290,
+  "endMs": 41740,
+  "timestampMs": 41515,
+  "confidence": 0
+ },
+ {
+  "text": " Grad,",
+  "startMs": 41740,
+  "endMs": 42090,
+  "timestampMs": 41915,
+  "confidence": 1
+ },
+ {
+  "text": " während",
+  "startMs": 42160,
+  "endMs": 42540,
+  "timestampMs": 42350,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 42680,
+  "endMs": 42720,
+  "timestampMs": 42700,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 42870,
+  "endMs": 42970,
+  "timestampMs": 42920,
+  "confidence": 1
+ },
+ {
+  "text": " fünf",
+  "startMs": 42970,
+  "endMs": 43160,
+  "timestampMs": 43065,
+  "confidence": 0
+ },
+ {
+  "text": " einfach",
+  "startMs": 43160,
+  "endMs": 43560,
+  "timestampMs": 43360,
+  "confidence": 1
+ },
+ {
+  "text": " weiterheizt.",
+  "startMs": 43770,
+  "endMs": 44640,
+  "timestampMs": 44205,
+  "confidence": 1
+ }
+]

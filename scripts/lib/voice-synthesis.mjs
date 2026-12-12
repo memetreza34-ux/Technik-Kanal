@@ -8,6 +8,7 @@ const execFileAsync = promisify(execFile);
 
 const REPO_ROOT = path.resolve(fileURLToPath(new URL('../../', import.meta.url)));
 
+// Muss exakt 1:1 zum gesprochenen Inhalt von user_voice_reference.wav passen (Voice-Cloning-Transkript – nicht umformulieren).
 export const MASTER_REFERENCE_TEXT =
   'Willkommen bei Alles Stickman. Wir erzählen die krassesten und faszinierendsten Geschichten der Menschheit. Unzensiert, direkt und auf den Punkt. Was passiert, wenn alles schief geht und du nur eine einzige Chance hast zu überleben? Genau das finden wir heute heraus. Lehn dich zurück und bleib bis zum Ende dran.';
 
@@ -391,6 +392,10 @@ export async function synthesizeProjectVoiceover(projectDirectory, options = {})
     const normalizedTxtPath = path.join(workDir, 'normalized-script.txt');
     await writeFile(normalizedTxtPath, `${normalizedScript}\n`, 'utf8');
 
+    const hfHome = process.env.HF_HOME || '/Users/arman/finanzneo-tts/hf';
+    const cachedBaseModel = path.join(hfHome, 'hub', 'models--mlx-community--Qwen3-TTS-12Hz-1.7B-Base-bf16');
+    const useOfflineCache = process.env.HF_HUB_OFFLINE === undefined && (await exists(cachedBaseModel));
+
     await execFileAsync(
       localVenvPython,
       [
@@ -414,7 +419,11 @@ export async function synthesizeProjectVoiceover(projectDirectory, options = {})
       {
         timeout: 60 * 60 * 1000,
         maxBuffer: 20 * 1024 * 1024,
-        env: { ...process.env, HF_HOME: '/Users/arman/finanzneo-tts/hf' }
+        env: {
+          ...process.env,
+          HF_HOME: hfHome,
+          ...(useOfflineCache ? { HF_HUB_OFFLINE: '1' } : {})
+        }
       }
     );
 

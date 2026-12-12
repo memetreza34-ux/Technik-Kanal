@@ -1,0 +1,8 @@
+Ein ICE rast mit dreihundert Stundenkilometern über die Schiene und bremst plötzlich mit voller Kraft, ohne dass auch nur ein einziges Teil die Schiene berührt. Wie geht das?
+Bei so hohen Geschwindigkeiten würden normale Bremsbeläge sofort verglühen und extrem schnell verschleißen.
+Darum senkt der Zug unter dem Fahrwerk eine lineare Wirbelstrombremse ab. Sie schwebt mit nur sieben Millimetern Luftspalt knapp über der Stahlschiene.
+Im Inneren sitzen starke Elektromagnete, immer abwechselnd Nordpol und Südpol. Dazwischen verlaufen unsichtbare Magnetfelder tief in den Stahl hinein.
+Weil der Zug sich bewegt, wandern diese Magnetfelder blitzschnell durch die Schiene. Dadurch entstehen im Metall tausende kreisförmige elektrische Wirbelströme.
+Jeder Wirbelstrom erzeugt sofort sein eigenes Gegen-Magnetfeld, das der Bewegung entgegenwirkt. So entsteht eine gewaltige Bremskraft, komplett berührungslos.
+Die gesamte Bewegungsenergie wird direkt in Wärme in der Schiene umgewandelt. Null Reibung, null Verschleiß, und selbst bei Regen oder Eis greift die Bremse sofort.
+Und genau deshalb bleibt die Wirbelstrombremse eine der cleversten Erfindungen im Hochgeschwindigkeitsverkehr, reine Physik statt Reibung.

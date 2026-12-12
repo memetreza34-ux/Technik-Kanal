@@ -1,0 +1,23 @@
+{
+  "fps": 30,
+  "total_frames": 900,
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/induktionsherd/30-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/induktionsherd/30-sekunden/audio/captions.json",
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/induktionsherd/30-sekunden/audio/voiceover.wav",
+  "highlights": {
+    "cyan": ["magnetfeld", "glasplatte", "glas"],
+    "orange": ["wirbelströme", "topfboden", "erhitzt", "kupferspule", "wechselstrom", "kocht"]
+  },
+  "markers": [
+    {"start": 9.0, "end": 12.5, "label": "Kupferspule", "ax": 0.62, "ay": 0.56, "dx": 0.50, "dy": 0.51, "color": "orange"},
+    {"start": 15.0, "end": 19.0, "label": "Magnetfeld", "ax": 0.64, "ay": 0.34, "dx": 0.50, "dy": 0.43, "color": "cyan"},
+    {"start": 22.4, "end": 26.8, "label": "Wirbelströme (Hitze)", "ax": 0.60, "ay": 0.28, "dx": 0.50, "dy": 0.42, "color": "orange"},
+    {"start": 27.2, "end": 29.8, "label": "Glasplatte kühl", "ax": 0.64, "ay": 0.57, "dx": 0.52, "dy": 0.50, "color": "cyan"}
+  ],
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 6000, "vol": 0.22},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 11500, "vol": 0.38},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 13000, "vol": 0.14},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 27500, "vol": 0.16}
+  ]
+}

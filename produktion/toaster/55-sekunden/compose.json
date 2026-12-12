@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "total_frames": 1365,
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/toaster/55-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/toaster/55-sekunden/audio/captions.json",
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/toaster/55-sekunden/audio/voiceover.wav",
+  "highlights": {
+    "orange": ["goldbraun", "heizdrähte", "glühen", "bräunen", "toast"],
+    "cyan": ["strom", "spiralfeder", "schaltkontakt", "elektromagneten", "magnet", "magnetfeld", "feder"]
+  },
+  "headings": [
+    {"start": 0.3, "end": 6.8, "text": "Warum bleibt der Toast unten?", "color": "orange"},
+    {"start": 16.5, "end": 26.0, "text": "Elektromagnet hält gegen Feder", "color": "cyan"},
+    {"start": 33.0, "end": 44.0, "text": "Kein Strom = Kein Einrasten", "color": "orange"}
+  ],
+  "markers": [
+    {"start": 11.8, "end": 14.8, "label": "Spiralfeder", "sub": "wird beim Drücken gespannt", "ax": 0.42, "ay": 0.36, "dx": 0.25, "dy": 0.48, "color": "cyan"},
+    {"start": 14.9, "end": 17.2, "label": "Schaltkontakt", "sub": "schließt den Stromkreis", "ax": 0.46, "ay": 0.59, "dx": 0.30, "dy": 0.53, "color": "cyan"},
+    {"start": 18.8, "end": 23.8, "label": "Elektromagnet", "sub": "hält Ankerplatte unten fest", "ax": 0.44, "ay": 0.34, "dx": 0.32, "dy": 0.52, "color": "cyan"},
+    {"start": 27.0, "end": 30.2, "label": "Timer-Schaltung", "sub": "zählt Bräunungszeit ab", "ax": 0.40, "ay": 0.32, "dx": 0.22, "dy": 0.46, "color": "orange"},
+    {"start": 35.0, "end": 39.2, "label": "Magnetfeld aus", "sub": "Feder katapultiert Toast hoch", "ax": 0.44, "ay": 0.34, "dx": 0.32, "dy": 0.50, "color": "orange"}
+  ],
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 7200, "vol": 0.22},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 14950, "vol": 0.45},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 17000, "vol": 0.14},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 33100, "vol": 0.48},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 37800, "vol": 0.28},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 42000, "vol": 0.16}
+  ]
+}
