@@ -1,0 +1,1164 @@
+[
+ {
+  "text": "Steckst",
+  "startMs": 150,
+  "endMs": 350,
+  "timestampMs": 250,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 430,
+  "endMs": 450,
+  "timestampMs": 440,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 450,
+  "endMs": 600,
+  "timestampMs": 525,
+  "confidence": 1
+ },
+ {
+  "text": " falschen",
+  "startMs": 600,
+  "endMs": 940,
+  "timestampMs": 770,
+  "confidence": 1
+ },
+ {
+  "text": " Schlüssel",
+  "startMs": 1030,
+  "endMs": 1500,
+  "timestampMs": 1265,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 1570,
+  "endMs": 1660,
+  "timestampMs": 1615,
+  "confidence": 1
+ },
+ {
+  "text": " Türschloss,",
+  "startMs": 1660,
+  "endMs": 2400,
+  "timestampMs": 2030,
+  "confidence": 1
+ },
+ {
+  "text": " bewegt",
+  "startMs": 2460,
+  "endMs": 2670,
+  "timestampMs": 2565,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 2800,
+  "endMs": 2860,
+  "timestampMs": 2830,
+  "confidence": 1
+ },
+ {
+  "text": " nichts",
+  "startMs": 2880,
+  "endMs": 3260,
+  "timestampMs": 3070,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 3260,
+  "endMs": 3480,
+  "timestampMs": 3370,
+  "confidence": 0
+ },
+ {
+  "text": " keinen",
+  "startMs": 3480,
+  "endMs": 3880,
+  "timestampMs": 3680,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 3880,
+  "endMs": 4460,
+  "timestampMs": 4170,
+  "confidence": 1
+ },
+ {
+  "text": " Millimeter.",
+  "startMs": 4460,
+  "endMs": 4940,
+  "timestampMs": 4700,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 5130,
+  "endMs": 5500,
+  "timestampMs": 5315,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 5500,
+  "endMs": 5660,
+  "timestampMs": 5580,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 5660,
+  "endMs": 5740,
+  "timestampMs": 5700,
+  "confidence": 1
+ },
+ {
+  "text": " Innere",
+  "startMs": 5820,
+  "endMs": 6140,
+  "timestampMs": 5980,
+  "confidence": 1
+ },
+ {
+  "text": " eines",
+  "startMs": 6140,
+  "endMs": 6410,
+  "timestampMs": 6275,
+  "confidence": 1
+ },
+ {
+  "text": " Profilzylinders.",
+  "startMs": 6490,
+  "endMs": 7320,
+  "timestampMs": 6905,
+  "confidence": 1
+ },
+ {
+  "text": " Fünf",
+  "startMs": 7320,
+  "endMs": 7610,
+  "timestampMs": 7465,
+  "confidence": 1
+ },
+ {
+  "text": " kleine",
+  "startMs": 7700,
+  "endMs": 7970,
+  "timestampMs": 7835,
+  "confidence": 1
+ },
+ {
+  "text": " Spiralfedern",
+  "startMs": 7970,
+  "endMs": 8650,
+  "timestampMs": 8310,
+  "confidence": 1
+ },
+ {
+  "text": " drücken",
+  "startMs": 8650,
+  "endMs": 9110,
+  "timestampMs": 8880,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 9110,
+  "endMs": 9300,
+  "timestampMs": 9205,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 9300,
+  "endMs": 9540,
+  "timestampMs": 9420,
+  "confidence": 1
+ },
+ {
+  "text": " Messingstifte",
+  "startMs": 9540,
+  "endMs": 10180,
+  "timestampMs": 9860,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 10290,
+  "endMs": 10410,
+  "timestampMs": 10350,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 10520,
+  "endMs": 10880,
+  "timestampMs": 10700,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 10960,
+  "endMs": 11040,
+  "timestampMs": 11000,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 11040,
+  "endMs": 11190,
+  "timestampMs": 11115,
+  "confidence": 1
+ },
+ {
+  "text": " drehbaren",
+  "startMs": 11240,
+  "endMs": 11700,
+  "timestampMs": 11470,
+  "confidence": 1
+ },
+ {
+  "text": " Zylinderkern.",
+  "startMs": 11800,
+  "endMs": 12320,
+  "timestampMs": 12060,
+  "confidence": 1
+ },
+ {
+  "text": " Jeder",
+  "startMs": 12700,
+  "endMs": 12780,
+  "timestampMs": 12740,
+  "confidence": 1
+ },
+ {
+  "text": " Stift",
+  "startMs": 12780,
+  "endMs": 12940,
+  "timestampMs": 12860,
+  "confidence": 1
+ },
+ {
+  "text": " besteht",
+  "startMs": 13070,
+  "endMs": 13480,
+  "timestampMs": 13275,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 13480,
+  "endMs": 13650,
+  "timestampMs": 13565,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 13800,
+  "endMs": 13900,
+  "timestampMs": 13850,
+  "confidence": 1
+ },
+ {
+  "text": " Teilen:",
+  "startMs": 13900,
+  "endMs": 14280,
+  "timestampMs": 14090,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 14710,
+  "endMs": 14770,
+  "timestampMs": 14740,
+  "confidence": 1
+ },
+ {
+  "text": " Gehäusestift",
+  "startMs": 14770,
+  "endMs": 15780,
+  "timestampMs": 15275,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 15780,
+  "endMs": 15960,
+  "timestampMs": 15870,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 16290,
+  "endMs": 16320,
+  "timestampMs": 16305,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 16320,
+  "endMs": 16640,
+  "timestampMs": 16480,
+  "confidence": 1
+ },
+ {
+  "text": " Kernstift",
+  "startMs": 16720,
+  "endMs": 17260,
+  "timestampMs": 16990,
+  "confidence": 1
+ },
+ {
+  "text": " unten.",
+  "startMs": 17260,
+  "endMs": 17610,
+  "timestampMs": 17435,
+  "confidence": 1
+ },
+ {
+  "text": " Solange",
+  "startMs": 17990,
+  "endMs": 18220,
+  "timestampMs": 18105,
+  "confidence": 1
+ },
+ {
+  "text": " kein",
+  "startMs": 18260,
+  "endMs": 18450,
+  "timestampMs": 18355,
+  "confidence": 1
+ },
+ {
+  "text": " oder",
+  "startMs": 18450,
+  "endMs": 18670,
+  "timestampMs": 18560,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 18670,
+  "endMs": 18840,
+  "timestampMs": 18755,
+  "confidence": 1
+ },
+ {
+  "text": " falsche",
+  "startMs": 18840,
+  "endMs": 19220,
+  "timestampMs": 19030,
+  "confidence": 1
+ },
+ {
+  "text": " Schlüssel",
+  "startMs": 19220,
+  "endMs": 19730,
+  "timestampMs": 19475,
+  "confidence": 1
+ },
+ {
+  "text": " steckt,",
+  "startMs": 19800,
+  "endMs": 20170,
+  "timestampMs": 19985,
+  "confidence": 1
+ },
+ {
+  "text": " kreuzen",
+  "startMs": 20240,
+  "endMs": 20670,
+  "timestampMs": 20455,
+  "confidence": 1
+ },
+ {
+  "text": " diese",
+  "startMs": 20790,
+  "endMs": 20980,
+  "timestampMs": 20885,
+  "confidence": 1
+ },
+ {
+  "text": " Stifte",
+  "startMs": 20980,
+  "endMs": 21360,
+  "timestampMs": 21170,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 21360,
+  "endMs": 21500,
+  "timestampMs": 21430,
+  "confidence": 1
+ },
+ {
+  "text": " sogenannte",
+  "startMs": 21500,
+  "endMs": 22000,
+  "timestampMs": 21750,
+  "confidence": 1
+ },
+ {
+  "text": " Scherlinie",
+  "startMs": 22000,
+  "endMs": 22520,
+  "timestampMs": 22260,
+  "confidence": 1
+ },
+ {
+  "text": " zwischen",
+  "startMs": 22520,
+  "endMs": 22990,
+  "timestampMs": 22755,
+  "confidence": 1
+ },
+ {
+  "text": " Kern",
+  "startMs": 22990,
+  "endMs": 23230,
+  "timestampMs": 23110,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 23230,
+  "endMs": 23410,
+  "timestampMs": 23320,
+  "confidence": 1
+ },
+ {
+  "text": " Gehäuse",
+  "startMs": 23410,
+  "endMs": 23730,
+  "timestampMs": 23570,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 23730,
+  "endMs": 24040,
+  "timestampMs": 23885,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 24040,
+  "endMs": 24041,
+  "timestampMs": 24040,
+  "confidence": 1
+ },
+ {
+  "text": " blockieren",
+  "startMs": 24120,
+  "endMs": 24630,
+  "timestampMs": 24375,
+  "confidence": 1
+ },
+ {
+  "text": " jede",
+  "startMs": 24630,
+  "endMs": 24850,
+  "timestampMs": 24740,
+  "confidence": 1
+ },
+ {
+  "text": " Drehung",
+  "startMs": 24870,
+  "endMs": 25240,
+  "timestampMs": 25055,
+  "confidence": 1
+ },
+ {
+  "text": " komplett.",
+  "startMs": 25260,
+  "endMs": 25960,
+  "timestampMs": 25610,
+  "confidence": 1
+ },
+ {
+  "text": " Steckt",
+  "startMs": 26020,
+  "endMs": 26320,
+  "timestampMs": 26170,
+  "confidence": 1
+ },
+ {
+  "text": " jetzt",
+  "startMs": 26320,
+  "endMs": 26590,
+  "timestampMs": 26455,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 26590,
+  "endMs": 26750,
+  "timestampMs": 26670,
+  "confidence": 1
+ },
+ {
+  "text": " falscher",
+  "startMs": 26750,
+  "endMs": 27170,
+  "timestampMs": 26960,
+  "confidence": 1
+ },
+ {
+  "text": " Schlüssel,",
+  "startMs": 27170,
+  "endMs": 27800,
+  "timestampMs": 27485,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 27900,
+  "endMs": 28170,
+  "timestampMs": 28035,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 28170,
+  "endMs": 28310,
+  "timestampMs": 28240,
+  "confidence": 1
+ },
+ {
+  "text": " Zacke",
+  "startMs": 28430,
+  "endMs": 28630,
+  "timestampMs": 28530,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 28630,
+  "endMs": 28890,
+  "timestampMs": 28760,
+  "confidence": 1
+ },
+ {
+  "text": " Stift",
+  "startMs": 28890,
+  "endMs": 29030,
+  "timestampMs": 28960,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 29200,
+  "endMs": 29260,
+  "timestampMs": 29230,
+  "confidence": 1
+ },
+ {
+  "text": " hoch",
+  "startMs": 29260,
+  "endMs": 29460,
+  "timestampMs": 29360,
+  "confidence": 1
+ },
+ {
+  "text": " oder",
+  "startMs": 29680,
+  "endMs": 29681,
+  "timestampMs": 29680,
+  "confidence": 1
+ },
+ {
+  "text": " lässt",
+  "startMs": 29780,
+  "endMs": 30060,
+  "timestampMs": 29920,
+  "confidence": 1
+ },
+ {
+  "text": " ihn",
+  "startMs": 30150,
+  "endMs": 30200,
+  "timestampMs": 30175,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 30200,
+  "endMs": 30250,
+  "timestampMs": 30225,
+  "confidence": 1
+ },
+ {
+  "text": " tief",
+  "startMs": 30330,
+  "endMs": 30590,
+  "timestampMs": 30460,
+  "confidence": 1
+ },
+ {
+  "text": " sitzen.",
+  "startMs": 30590,
+  "endMs": 31200,
+  "timestampMs": 30895,
+  "confidence": 1
+ },
+ {
+  "text": " Ein",
+  "startMs": 31310,
+  "endMs": 31380,
+  "timestampMs": 31345,
+  "confidence": 1
+ },
+ {
+  "text": " einziger",
+  "startMs": 31440,
+  "endMs": 31850,
+  "timestampMs": 31645,
+  "confidence": 1
+ },
+ {
+  "text": " Stift",
+  "startMs": 31850,
+  "endMs": 32140,
+  "timestampMs": 31995,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 32140,
+  "endMs": 32440,
+  "timestampMs": 32290,
+  "confidence": 1
+ },
+ {
+  "text": " dieser",
+  "startMs": 32440,
+  "endMs": 32790,
+  "timestampMs": 32615,
+  "confidence": 1
+ },
+ {
+  "text": " Linie",
+  "startMs": 32790,
+  "endMs": 33080,
+  "timestampMs": 32935,
+  "confidence": 1
+ },
+ {
+  "text": " reicht,",
+  "startMs": 33080,
+  "endMs": 33360,
+  "timestampMs": 33220,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 33640,
+  "endMs": 33641,
+  "timestampMs": 33640,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 33690,
+  "endMs": 33800,
+  "timestampMs": 33745,
+  "confidence": 1
+ },
+ {
+  "text": " Kern",
+  "startMs": 33800,
+  "endMs": 34020,
+  "timestampMs": 33910,
+  "confidence": 1
+ },
+ {
+  "text": " verkeilt",
+  "startMs": 34020,
+  "endMs": 34450,
+  "timestampMs": 34235,
+  "confidence": 1
+ },
+ {
+  "text": " sofort.",
+  "startMs": 34450,
+  "endMs": 34900,
+  "timestampMs": 34675,
+  "confidence": 1
+ },
+ {
+  "text": " Gleitest",
+  "startMs": 35050,
+  "endMs": 35400,
+  "timestampMs": 35225,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 35400,
+  "endMs": 35500,
+  "timestampMs": 35450,
+  "confidence": 1
+ },
+ {
+  "text": " dagegen",
+  "startMs": 35500,
+  "endMs": 35850,
+  "timestampMs": 35675,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 35850,
+  "endMs": 36000,
+  "timestampMs": 35925,
+  "confidence": 1
+ },
+ {
+  "text": " richtigen",
+  "startMs": 36000,
+  "endMs": 36390,
+  "timestampMs": 36195,
+  "confidence": 1
+ },
+ {
+  "text": " Schlüssel",
+  "startMs": 36500,
+  "endMs": 36950,
+  "timestampMs": 36725,
+  "confidence": 1
+ },
+ {
+  "text": " hinein,",
+  "startMs": 36950,
+  "endMs": 37340,
+  "timestampMs": 37145,
+  "confidence": 1
+ },
+ {
+  "text": " passiert",
+  "startMs": 37640,
+  "endMs": 37810,
+  "timestampMs": 37725,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 37810,
+  "endMs": 37900,
+  "timestampMs": 37855,
+  "confidence": 1
+ },
+ {
+  "text": " Wunder",
+  "startMs": 37960,
+  "endMs": 38270,
+  "timestampMs": 38115,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 38270,
+  "endMs": 38390,
+  "timestampMs": 38330,
+  "confidence": 1
+ },
+ {
+  "text": " Präzision.",
+  "startMs": 38420,
+  "endMs": 39060,
+  "timestampMs": 38740,
+  "confidence": 1
+ },
+ {
+  "text": " Jede",
+  "startMs": 39180,
+  "endMs": 39360,
+  "timestampMs": 39270,
+  "confidence": 1
+ },
+ {
+  "text": " einzelne",
+  "startMs": 39360,
+  "endMs": 39840,
+  "timestampMs": 39600,
+  "confidence": 1
+ },
+ {
+  "text": " Zacke",
+  "startMs": 39840,
+  "endMs": 40140,
+  "timestampMs": 39990,
+  "confidence": 1
+ },
+ {
+  "text": " schiebt",
+  "startMs": 40140,
+  "endMs": 40510,
+  "timestampMs": 40325,
+  "confidence": 1
+ },
+ {
+  "text": " ihren",
+  "startMs": 40610,
+  "endMs": 40830,
+  "timestampMs": 40720,
+  "confidence": 1
+ },
+ {
+  "text": " Kernstift",
+  "startMs": 40880,
+  "endMs": 41390,
+  "timestampMs": 41135,
+  "confidence": 1
+ },
+ {
+  "text": " exakt",
+  "startMs": 41420,
+  "endMs": 41680,
+  "timestampMs": 41550,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 41820,
+  "endMs": 41821,
+  "timestampMs": 41820,
+  "confidence": 1
+ },
+ {
+  "text": " weit",
+  "startMs": 41840,
+  "endMs": 42060,
+  "timestampMs": 41950,
+  "confidence": 1
+ },
+ {
+  "text": " hoch,",
+  "startMs": 42060,
+  "endMs": 42330,
+  "timestampMs": 42195,
+  "confidence": 1
+ },
+ {
+  "text": " dass",
+  "startMs": 42480,
+  "endMs": 42720,
+  "timestampMs": 42600,
+  "confidence": 1
+ },
+ {
+  "text": " alle",
+  "startMs": 42750,
+  "endMs": 43040,
+  "timestampMs": 42895,
+  "confidence": 1
+ },
+ {
+  "text": " fünf",
+  "startMs": 43040,
+  "endMs": 43240,
+  "timestampMs": 43140,
+  "confidence": 1
+ },
+ {
+  "text": " Trennfugen",
+  "startMs": 43240,
+  "endMs": 43540,
+  "timestampMs": 43390,
+  "confidence": 1
+ },
+ {
+  "text": " haargenau",
+  "startMs": 43640,
+  "endMs": 44040,
+  "timestampMs": 43840,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 44050,
+  "endMs": 44190,
+  "timestampMs": 44120,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 44190,
+  "endMs": 44330,
+  "timestampMs": 44260,
+  "confidence": 1
+ },
+ {
+  "text": " Scherlinie",
+  "startMs": 44330,
+  "endMs": 44820,
+  "timestampMs": 44575,
+  "confidence": 1
+ },
+ {
+  "text": " liegen.",
+  "startMs": 44820,
+  "endMs": 45270,
+  "timestampMs": 45045,
+  "confidence": 1
+ },
+ {
+  "text": " In",
+  "startMs": 45280,
+  "endMs": 45290,
+  "timestampMs": 45285,
+  "confidence": 1
+ },
+ {
+  "text": " diesem",
+  "startMs": 45490,
+  "endMs": 45730,
+  "timestampMs": 45610,
+  "confidence": 1
+ },
+ {
+  "text": " Moment",
+  "startMs": 45730,
+  "endMs": 46070,
+  "timestampMs": 45900,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 46070,
+  "endMs": 46160,
+  "timestampMs": 46115,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 46250,
+  "endMs": 46410,
+  "timestampMs": 46330,
+  "confidence": 1
+ },
+ {
+  "text": " Spalt",
+  "startMs": 46410,
+  "endMs": 46690,
+  "timestampMs": 46550,
+  "confidence": 1
+ },
+ {
+  "text": " komplett",
+  "startMs": 46690,
+  "endMs": 47100,
+  "timestampMs": 46895,
+  "confidence": 1
+ },
+ {
+  "text": " frei:",
+  "startMs": 47140,
+  "endMs": 47420,
+  "timestampMs": 47280,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 47730,
+  "endMs": 47740,
+  "timestampMs": 47735,
+  "confidence": 1
+ },
+ {
+  "text": " Zylinderkern",
+  "startMs": 47740,
+  "endMs": 48460,
+  "timestampMs": 48100,
+  "confidence": 1
+ },
+ {
+  "text": " dreht",
+  "startMs": 48460,
+  "endMs": 48760,
+  "timestampMs": 48610,
+  "confidence": 1
+ },
+ {
+  "text": " sich,",
+  "startMs": 48760,
+  "endMs": 49120,
+  "timestampMs": 48940,
+  "confidence": 1
+ },
+ {
+  "text": " nimmt",
+  "startMs": 49120,
+  "endMs": 49220,
+  "timestampMs": 49170,
+  "confidence": 1
+ },
+ {
+  "text": " hinten",
+  "startMs": 49590,
+  "endMs": 49780,
+  "timestampMs": 49685,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 49830,
+  "endMs": 49950,
+  "timestampMs": 49890,
+  "confidence": 1
+ },
+ {
+  "text": " Schließnase",
+  "startMs": 50000,
+  "endMs": 50690,
+  "timestampMs": 50345,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 50690,
+  "endMs": 50860,
+  "timestampMs": 50775,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 51020,
+  "endMs": 51040,
+  "timestampMs": 51030,
+  "confidence": 1
+ },
+ {
+  "text": " schiebt",
+  "startMs": 51210,
+  "endMs": 51530,
+  "timestampMs": 51370,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 51650,
+  "endMs": 51720,
+  "timestampMs": 51685,
+  "confidence": 1
+ },
+ {
+  "text": " massiven",
+  "startMs": 51720,
+  "endMs": 52200,
+  "timestampMs": 51960,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlriegel",
+  "startMs": 52200,
+  "endMs": 52750,
+  "timestampMs": 52475,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 52760,
+  "endMs": 52920,
+  "timestampMs": 52840,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 52920,
+  "endMs": 53100,
+  "timestampMs": 53010,
+  "confidence": 1
+ },
+ {
+  "text": " Tür.",
+  "startMs": 53100,
+  "endMs": 53350,
+  "timestampMs": 53225,
+  "confidence": 1
+ },
+ {
+  "text": " Ein",
+  "startMs": 53710,
+  "endMs": 53711,
+  "timestampMs": 53710,
+  "confidence": 1
+ },
+ {
+  "text": " einziger",
+  "startMs": 53820,
+  "endMs": 54110,
+  "timestampMs": 53965,
+  "confidence": 1
+ },
+ {
+  "text": " Millimeter",
+  "startMs": 54220,
+  "endMs": 54840,
+  "timestampMs": 54530,
+  "confidence": 1
+ },
+ {
+  "text": " Abweichung",
+  "startMs": 54840,
+  "endMs": 55510,
+  "timestampMs": 55175,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 55510,
+  "endMs": 55511,
+  "timestampMs": 55510,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 55510,
+  "endMs": 55600,
+  "timestampMs": 55555,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 55870,
+  "endMs": 55880,
+  "timestampMs": 55875,
+  "confidence": 1
+ },
+ {
+  "text": " Mechanik",
+  "startMs": 55880,
+  "endMs": 56370,
+  "timestampMs": 56125,
+  "confidence": 1
+ },
+ {
+  "text": " sperrt",
+  "startMs": 56370,
+  "endMs": 56740,
+  "timestampMs": 56555,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 56790,
+  "endMs": 57110,
+  "timestampMs": 56950,
+  "confidence": 1
+ },
+ {
+  "text": " sofort.",
+  "startMs": 57110,
+  "endMs": 57700,
+  "timestampMs": 57405,
+  "confidence": 1
+ }
+]

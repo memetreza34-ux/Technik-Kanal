@@ -1,0 +1,527 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 310,
+  "endMs": 360,
+  "timestampMs": 325,
+  "confidence": 1
+ },
+ {
+  "text": " hängt",
+  "startMs": 360,
+  "endMs": 790,
+  "timestampMs": 575,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 790,
+  "endMs": 1000,
+  "timestampMs": 895,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 1000,
+  "endMs": 1630,
+  "timestampMs": 1315,
+  "confidence": 1
+ },
+ {
+  "text": " ausgerechnet",
+  "startMs": 1780,
+  "endMs": 2620,
+  "timestampMs": 2200,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 2680,
+  "endMs": 3000,
+  "timestampMs": 2840,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 3000,
+  "endMs": 3200,
+  "timestampMs": 3100,
+  "confidence": 1
+ },
+ {
+  "text": " Fenster?",
+  "startMs": 3210,
+  "endMs": 3820,
+  "timestampMs": 3515,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 4630,
+  "endMs": 4920,
+  "timestampMs": 4775,
+  "confidence": 1
+ },
+ {
+  "text": " geschlossene",
+  "startMs": 5000,
+  "endMs": 5480,
+  "timestampMs": 5240,
+  "confidence": 1
+ },
+ {
+  "text": " Fenster",
+  "startMs": 5480,
+  "endMs": 5870,
+  "timestampMs": 5675,
+  "confidence": 1
+ },
+ {
+  "text": " kühlt",
+  "startMs": 5870,
+  "endMs": 6190,
+  "timestampMs": 6030,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 6270,
+  "endMs": 6360,
+  "timestampMs": 6315,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 6360,
+  "endMs": 6500,
+  "timestampMs": 6430,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 6670,
+  "endMs": 6890,
+  "timestampMs": 6780,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 7020,
+  "endMs": 7021,
+  "timestampMs": 7020,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 7030,
+  "endMs": 7200,
+  "timestampMs": 7115,
+  "confidence": 1
+ },
+ {
+  "text": " Scheibe",
+  "startMs": 7200,
+  "endMs": 7580,
+  "timestampMs": 7390,
+  "confidence": 1
+ },
+ {
+  "text": " ab.",
+  "startMs": 7580,
+  "endMs": 7850,
+  "timestampMs": 7715,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 8662,
+  "endMs": 8698,
+  "timestampMs": 8545,
+  "confidence": 1
+ },
+ {
+  "text": " kalte",
+  "startMs": 8840,
+  "endMs": 9060,
+  "timestampMs": 8950,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 9090,
+  "endMs": 9380,
+  "timestampMs": 9235,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 9380,
+  "endMs": 9540,
+  "timestampMs": 9460,
+  "confidence": 1
+ },
+ {
+  "text": " dichter",
+  "startMs": 9660,
+  "endMs": 10220,
+  "timestampMs": 9940,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 10220,
+  "endMs": 10350,
+  "timestampMs": 10285,
+  "confidence": 1
+ },
+ {
+  "text": " sinkt",
+  "startMs": 10410,
+  "endMs": 10720,
+  "timestampMs": 10565,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 10720,
+  "endMs": 10810,
+  "timestampMs": 10765,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 10870,
+  "endMs": 11030,
+  "timestampMs": 10950,
+  "confidence": 1
+ },
+ {
+  "text": " Scheibe",
+  "startMs": 11030,
+  "endMs": 11470,
+  "timestampMs": 11250,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 11470,
+  "endMs": 11720,
+  "timestampMs": 11595,
+  "confidence": 1
+ },
+ {
+  "text": " unten.",
+  "startMs": 11720,
+  "endMs": 12220,
+  "timestampMs": 11970,
+  "confidence": 1
+ },
+ {
+  "text": " Unten",
+  "startMs": 12887,
+  "endMs": 12930,
+  "timestampMs": 12870,
+  "confidence": 1
+ },
+ {
+  "text": " breitet",
+  "startMs": 12930,
+  "endMs": 13370,
+  "timestampMs": 13150,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 13370,
+  "endMs": 13560,
+  "timestampMs": 13465,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 13560,
+  "endMs": 13810,
+  "timestampMs": 13685,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 13810,
+  "endMs": 14120,
+  "timestampMs": 13965,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 14120,
+  "endMs": 14310,
+  "timestampMs": 14215,
+  "confidence": 0
+ },
+ {
+  "text": " Boden",
+  "startMs": 14310,
+  "endMs": 14700,
+  "timestampMs": 14505,
+  "confidence": 1
+ },
+ {
+  "text": " aus,",
+  "startMs": 14700,
+  "endMs": 14910,
+  "timestampMs": 14805,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 14910,
+  "endMs": 14990,
+  "timestampMs": 14950,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 15260,
+  "endMs": 15261,
+  "timestampMs": 15260,
+  "confidence": 1
+ },
+ {
+  "text": " zieht",
+  "startMs": 15320,
+  "endMs": 15500,
+  "timestampMs": 15410,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 15630,
+  "endMs": 15750,
+  "timestampMs": 15690,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 15750,
+  "endMs": 15960,
+  "timestampMs": 15855,
+  "confidence": 1
+ },
+ {
+  "text": " Füßen.",
+  "startMs": 15960,
+  "endMs": 16510,
+  "timestampMs": 16235,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 17385,
+  "endMs": 17421,
+  "timestampMs": 16695,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 17260,
+  "endMs": 17860,
+  "timestampMs": 17560,
+  "confidence": 1
+ },
+ {
+  "text": " erwärmt",
+  "startMs": 17970,
+  "endMs": 18410,
+  "timestampMs": 18190,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 18450,
+  "endMs": 18660,
+  "timestampMs": 18555,
+  "confidence": 1
+ },
+ {
+  "text": " Luft,",
+  "startMs": 18660,
+  "endMs": 18990,
+  "timestampMs": 18825,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 19160,
+  "endMs": 19190,
+  "timestampMs": 19175,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 19190,
+  "endMs": 19300,
+  "timestampMs": 19245,
+  "confidence": 1
+ },
+ {
+  "text": " ihm",
+  "startMs": 19310,
+  "endMs": 19470,
+  "timestampMs": 19390,
+  "confidence": 1
+ },
+ {
+  "text": " vorbeiströmt.",
+  "startMs": 19470,
+  "endMs": 21110,
+  "timestampMs": 20050,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 21110,
+  "endMs": 21330,
+  "timestampMs": 21220,
+  "confidence": 1
+ },
+ {
+  "text": " warme",
+  "startMs": 21330,
+  "endMs": 21670,
+  "timestampMs": 21500,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 21800,
+  "endMs": 21990,
+  "timestampMs": 21895,
+  "confidence": 1
+ },
+ {
+  "text": " steigt",
+  "startMs": 21990,
+  "endMs": 22390,
+  "timestampMs": 22190,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 22650,
+  "endMs": 22651,
+  "timestampMs": 22650,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 22820,
+  "endMs": 22940,
+  "timestampMs": 22880,
+  "confidence": 1
+ },
+ {
+  "text": " verteilt",
+  "startMs": 22980,
+  "endMs": 23290,
+  "timestampMs": 23135,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 23390,
+  "endMs": 23460,
+  "timestampMs": 23425,
+  "confidence": 1
+ },
+ {
+  "text": " weiter",
+  "startMs": 23470,
+  "endMs": 23830,
+  "timestampMs": 23650,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 23830,
+  "endMs": 23950,
+  "timestampMs": 23890,
+  "confidence": 1
+ },
+ {
+  "text": " Zimmer.",
+  "startMs": 23950,
+  "endMs": 24390,
+  "timestampMs": 24170,
+  "confidence": 1
+ },
+ {
+  "text": " Darum",
+  "startMs": 25308,
+  "endMs": 25480,
+  "timestampMs": 25355,
+  "confidence": 1
+ },
+ {
+  "text": " sitzt",
+  "startMs": 25600,
+  "endMs": 26020,
+  "timestampMs": 25810,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 26160,
+  "endMs": 26350,
+  "timestampMs": 26255,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 26350,
+  "endMs": 27520,
+  "timestampMs": 26935,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 27520,
+  "endMs": 27730,
+  "timestampMs": 27625,
+  "confidence": 1
+ },
+ {
+  "text": " nah",
+  "startMs": 27730,
+  "endMs": 28050,
+  "timestampMs": 27890,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 28050,
+  "endMs": 28260,
+  "timestampMs": 28155,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 28260,
+  "endMs": 28310,
+  "timestampMs": 28285,
+  "confidence": 1
+ },
+ {
+  "text": " kalten",
+  "startMs": 28470,
+  "endMs": 28471,
+  "timestampMs": 28470,
+  "confidence": 1
+ },
+ {
+  "text": " Scheibe.",
+  "startMs": 28470,
+  "endMs": 28471,
+  "timestampMs": 28470,
+  "confidence": 1
+ }
+]

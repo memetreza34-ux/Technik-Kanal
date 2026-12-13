@@ -1,0 +1,17 @@
+{
+  "format": "short-9x16",
+  "title": "Warum bleibt der Heizkörper oben kalt und gluckert?",
+  "status": "draft",
+  "scene": "heizkoerper-entlueften",
+  "style": "frame",
+  "theme": "light",
+  "overlays": true,
+  "scenes": [
+    {"id": "frage", "text": "Warum bleibt dein Heizkörper oben eiskalt und gluckert laut, obwohl du die Heizung voll aufgedreht hast? Das passiert jeden Winter in Millionen Wohnungen."},
+    {"id": "luft", "text": "Im Heizungswasser sind oft winzige Luftblasen gelöst, zum Beispiel nach dem Nachfüllen. Weil Luft viel leichter als Wasser ist, steigen die Blasen im Rohr nach oben und sammeln sich als dickes Luftpolster unter der Oberkante."},
+    {"id": "sperre", "text": "Schauen wir in den Heizkörper hinein. Das heiße Vorlaufwasser strömt unten ein, will aufsteigen, stößt aber gegen die eingeschlossene Luft. Das Wasser muss den Umweg nach unten nehmen, und der obere Teil bleibt kalt."},
+    {"id": "entlueften", "text": "Mit dem kleinen Vierkantschlüssel drehst du oben das Entlüftungsventil vorsichtig auf und hältst einen Becher darunter. Die Luft zischt sofort heraus, das Polster schrumpft in Sekunden, und das heiße Wasser schießt bis in die letzte Rippe."},
+    {"id": "druck", "text": "Sobald ein ruhiger Tropfen Wasser austritt, drehst du wieder zu. Prüfe danach kurz das Manometer an deiner Heizung, damit der Wasserdruck im grünen Bereich bleibt, und der ganze Heizkörper wird gleichmäßig heiß."},
+    {"id": "tipp", "text": "Und noch ein wichtiger Tipp: Wenn dein Heizkörper danach wieder komplett durchströmt wird, sparst du sofort Heizkosten, weil die Wärmeabgabe über die gesamte Fläche wieder voll funktioniert."}
+  ]
+}

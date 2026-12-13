@@ -1,0 +1,1 @@
+Der Bit dreht sich, obwohl die Spulen stillstehen. Drei versetzte Ströme lassen das Magnetfeld im Kreis wandern. Der Rotor folgt dem Feld und treibt das Getriebe an. Am Bit sinkt dadurch die Drehzahl, aber das Drehmoment steigt.

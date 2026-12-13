@@ -1,0 +1,954 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 180,
+  "endMs": 320,
+  "timestampMs": 250,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 450,
+  "endMs": 700,
+  "timestampMs": 575,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 700,
+  "endMs": 890,
+  "timestampMs": 795,
+  "confidence": 1
+ },
+ {
+  "text": " Toast",
+  "startMs": 890,
+  "endMs": 1150,
+  "timestampMs": 1020,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 1210,
+  "endMs": 1320,
+  "timestampMs": 1265,
+  "confidence": 1
+ },
+ {
+  "text": " Toaster",
+  "startMs": 1320,
+  "endMs": 1760,
+  "timestampMs": 1540,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 1760,
+  "endMs": 2080,
+  "timestampMs": 1920,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 2080,
+  "endMs": 2200,
+  "timestampMs": 2140,
+  "confidence": 1
+ },
+ {
+  "text": " lange",
+  "startMs": 2200,
+  "endMs": 2520,
+  "timestampMs": 2360,
+  "confidence": 1
+ },
+ {
+  "text": " unten,",
+  "startMs": 2520,
+  "endMs": 3020,
+  "timestampMs": 2770,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 3070,
+  "endMs": 3140,
+  "timestampMs": 3105,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 3220,
+  "endMs": 3310,
+  "timestampMs": 3265,
+  "confidence": 1
+ },
+ {
+  "text": " goldbraun",
+  "startMs": 3310,
+  "endMs": 3800,
+  "timestampMs": 3555,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 3800,
+  "endMs": 4000,
+  "timestampMs": 3900,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 4000,
+  "endMs": 4001,
+  "timestampMs": 4000,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 4000,
+  "endMs": 4180,
+  "timestampMs": 4090,
+  "confidence": 1
+ },
+ {
+  "text": " warum",
+  "startMs": 4300,
+  "endMs": 4480,
+  "timestampMs": 4390,
+  "confidence": 1
+ },
+ {
+  "text": " rastet",
+  "startMs": 4480,
+  "endMs": 4840,
+  "timestampMs": 4660,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 4840,
+  "endMs": 4940,
+  "timestampMs": 4890,
+  "confidence": 1
+ },
+ {
+  "text": " Hebel",
+  "startMs": 5050,
+  "endMs": 5320,
+  "timestampMs": 5185,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 5320,
+  "endMs": 5550,
+  "timestampMs": 5435,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 5640,
+  "endMs": 5850,
+  "timestampMs": 5745,
+  "confidence": 1
+ },
+ {
+  "text": " gar",
+  "startMs": 5860,
+  "endMs": 6040,
+  "timestampMs": 5950,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 6040,
+  "endMs": 6340,
+  "timestampMs": 6190,
+  "confidence": 1
+ },
+ {
+  "text": " erst",
+  "startMs": 6340,
+  "endMs": 6580,
+  "timestampMs": 6460,
+  "confidence": 1
+ },
+ {
+  "text": " ein?",
+  "startMs": 6580,
+  "endMs": 6880,
+  "timestampMs": 6730,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 7280,
+  "endMs": 7660,
+  "timestampMs": 7470,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 7660,
+  "endMs": 7940,
+  "timestampMs": 7800,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 7940,
+  "endMs": 8210,
+  "timestampMs": 8075,
+  "confidence": 1
+ },
+ {
+  "text": " Gehäuse.",
+  "startMs": 8210,
+  "endMs": 9000,
+  "timestampMs": 8605,
+  "confidence": 1
+ },
+ {
+  "text": " Wenn",
+  "startMs": 9200,
+  "endMs": 9240,
+  "timestampMs": 9220,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 9240,
+  "endMs": 9360,
+  "timestampMs": 9300,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 9360,
+  "endMs": 9540,
+  "timestampMs": 9450,
+  "confidence": 1
+ },
+ {
+  "text": " Hebel",
+  "startMs": 9540,
+  "endMs": 9840,
+  "timestampMs": 9690,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 9840,
+  "endMs": 9990,
+  "timestampMs": 9915,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 10110,
+  "endMs": 10370,
+  "timestampMs": 10240,
+  "confidence": 1
+ },
+ {
+  "text": " drückst,",
+  "startMs": 10380,
+  "endMs": 11000,
+  "timestampMs": 10690,
+  "confidence": 1
+ },
+ {
+  "text": " spannst",
+  "startMs": 11000,
+  "endMs": 11360,
+  "timestampMs": 11180,
+  "confidence": 0
+ },
+ {
+  "text": " du",
+  "startMs": 11360,
+  "endMs": 11361,
+  "timestampMs": 11360,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 11370,
+  "endMs": 11490,
+  "timestampMs": 11430,
+  "confidence": 1
+ },
+ {
+  "text": " Erstes",
+  "startMs": 11490,
+  "endMs": 11760,
+  "timestampMs": 11625,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 11760,
+  "endMs": 11930,
+  "timestampMs": 11845,
+  "confidence": 1
+ },
+ {
+  "text": " kräftige",
+  "startMs": 11930,
+  "endMs": 12330,
+  "timestampMs": 12130,
+  "confidence": 1
+ },
+ {
+  "text": " Spiralfeder.",
+  "startMs": 12330,
+  "endMs": 12970,
+  "timestampMs": 12650,
+  "confidence": 1
+ },
+ {
+  "text": " Gleichzeitig",
+  "startMs": 13000,
+  "endMs": 13720,
+  "timestampMs": 13360,
+  "confidence": 1
+ },
+ {
+  "text": " schließt",
+  "startMs": 13720,
+  "endMs": 14210,
+  "timestampMs": 13965,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 14260,
+  "endMs": 14370,
+  "timestampMs": 14315,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 14500,
+  "endMs": 14780,
+  "timestampMs": 14640,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 14810,
+  "endMs": 14980,
+  "timestampMs": 14895,
+  "confidence": 1
+ },
+ {
+  "text": " Schaltkontakt.",
+  "startMs": 14980,
+  "endMs": 16000,
+  "timestampMs": 15490,
+  "confidence": 1
+ },
+ {
+  "text": " Sofort",
+  "startMs": 16090,
+  "endMs": 16210,
+  "timestampMs": 16150,
+  "confidence": 1
+ },
+ {
+  "text": " fließt",
+  "startMs": 16310,
+  "endMs": 16670,
+  "timestampMs": 16490,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 16670,
+  "endMs": 16940,
+  "timestampMs": 16805,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 16940,
+  "endMs": 17200,
+  "timestampMs": 17070,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 17210,
+  "endMs": 17370,
+  "timestampMs": 17290,
+  "confidence": 1
+ },
+ {
+  "text": " Heizdrähte",
+  "startMs": 17370,
+  "endMs": 17960,
+  "timestampMs": 17665,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 18130,
+  "endMs": 18131,
+  "timestampMs": 18130,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 18210,
+  "endMs": 18350,
+  "timestampMs": 18280,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 18350,
+  "endMs": 18570,
+  "timestampMs": 18460,
+  "confidence": 1
+ },
+ {
+  "text": " kleinen",
+  "startMs": 18570,
+  "endMs": 18880,
+  "timestampMs": 18725,
+  "confidence": 1
+ },
+ {
+  "text": " Elektromagneten",
+  "startMs": 18880,
+  "endMs": 19530,
+  "timestampMs": 19205,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 19530,
+  "endMs": 19570,
+  "timestampMs": 19550,
+  "confidence": 1
+ },
+ {
+  "text": " Boden.",
+  "startMs": 19650,
+  "endMs": 19990,
+  "timestampMs": 19820,
+  "confidence": 1
+ },
+ {
+  "text": " Dieser",
+  "startMs": 20000,
+  "endMs": 20100,
+  "timestampMs": 20050,
+  "confidence": 1
+ },
+ {
+  "text": " Magnet",
+  "startMs": 20540,
+  "endMs": 20780,
+  "timestampMs": 20660,
+  "confidence": 1
+ },
+ {
+  "text": " zieht",
+  "startMs": 20780,
+  "endMs": 21100,
+  "timestampMs": 20940,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 21100,
+  "endMs": 21260,
+  "timestampMs": 21180,
+  "confidence": 1
+ },
+ {
+  "text": " Metallplatte",
+  "startMs": 21390,
+  "endMs": 22140,
+  "timestampMs": 21765,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 22140,
+  "endMs": 22270,
+  "timestampMs": 22205,
+  "confidence": 1
+ },
+ {
+  "text": " Schlitten",
+  "startMs": 22270,
+  "endMs": 22850,
+  "timestampMs": 22560,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 22850,
+  "endMs": 22910,
+  "timestampMs": 22880,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 23200,
+  "endMs": 23201,
+  "timestampMs": 23200,
+  "confidence": 1
+ },
+ {
+  "text": " hält",
+  "startMs": 23230,
+  "endMs": 23530,
+  "timestampMs": 23380,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 23530,
+  "endMs": 23730,
+  "timestampMs": 23630,
+  "confidence": 1
+ },
+ {
+  "text": " Toast",
+  "startMs": 23730,
+  "endMs": 24010,
+  "timestampMs": 23870,
+  "confidence": 1
+ },
+ {
+  "text": " gegen",
+  "startMs": 24150,
+  "endMs": 24380,
+  "timestampMs": 24265,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 24380,
+  "endMs": 24560,
+  "timestampMs": 24470,
+  "confidence": 1
+ },
+ {
+  "text": " gespannte",
+  "startMs": 24630,
+  "endMs": 25130,
+  "timestampMs": 24880,
+  "confidence": 1
+ },
+ {
+  "text": " Feder",
+  "startMs": 25190,
+  "endMs": 25430,
+  "timestampMs": 25310,
+  "confidence": 1
+ },
+ {
+  "text": " fest.",
+  "startMs": 25750,
+  "endMs": 25940,
+  "timestampMs": 25845,
+  "confidence": 1
+ },
+ {
+  "text": " Während",
+  "startMs": 26080,
+  "endMs": 26360,
+  "timestampMs": 26220,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 26360,
+  "endMs": 26490,
+  "timestampMs": 26425,
+  "confidence": 1
+ },
+ {
+  "text": " Drähte",
+  "startMs": 26500,
+  "endMs": 26810,
+  "timestampMs": 26655,
+  "confidence": 1
+ },
+ {
+  "text": " orange",
+  "startMs": 26810,
+  "endMs": 27060,
+  "timestampMs": 26935,
+  "confidence": 1
+ },
+ {
+  "text": " glühen",
+  "startMs": 27170,
+  "endMs": 27400,
+  "timestampMs": 27285,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 27400,
+  "endMs": 27530,
+  "timestampMs": 27465,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 27530,
+  "endMs": 27680,
+  "timestampMs": 27605,
+  "confidence": 1
+ },
+ {
+  "text": " Toast",
+  "startMs": 27680,
+  "endMs": 27900,
+  "timestampMs": 27790,
+  "confidence": 1
+ },
+ {
+  "text": " bräunen,",
+  "startMs": 27900,
+  "endMs": 28350,
+  "timestampMs": 28125,
+  "confidence": 1
+ },
+ {
+  "text": " zählt",
+  "startMs": 28350,
+  "endMs": 28620,
+  "timestampMs": 28485,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 28620,
+  "endMs": 28700,
+  "timestampMs": 28660,
+  "confidence": 1
+ },
+ {
+  "text": " Drehregler",
+  "startMs": 28710,
+  "endMs": 29140,
+  "timestampMs": 28925,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 29140,
+  "endMs": 29320,
+  "timestampMs": 29230,
+  "confidence": 1
+ },
+ {
+  "text": " kleine",
+  "startMs": 29320,
+  "endMs": 29580,
+  "timestampMs": 29450,
+  "confidence": 1
+ },
+ {
+  "text": " Schaltung",
+  "startMs": 29630,
+  "endMs": 30010,
+  "timestampMs": 29820,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 30010,
+  "endMs": 30120,
+  "timestampMs": 30065,
+  "confidence": 1
+ },
+ {
+  "text": " Zeit",
+  "startMs": 30170,
+  "endMs": 30330,
+  "timestampMs": 30250,
+  "confidence": 1
+ },
+ {
+  "text": " herunter.",
+  "startMs": 30330,
+  "endMs": 30990,
+  "timestampMs": 30660,
+  "confidence": 1
+ },
+ {
+  "text": " Sobald",
+  "startMs": 31000,
+  "endMs": 31300,
+  "timestampMs": 31150,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 31390,
+  "endMs": 31460,
+  "timestampMs": 31425,
+  "confidence": 1
+ },
+ {
+  "text": " eingestellte",
+  "startMs": 31670,
+  "endMs": 32010,
+  "timestampMs": 31840,
+  "confidence": 1
+ },
+ {
+  "text": " Stufe",
+  "startMs": 32070,
+  "endMs": 32330,
+  "timestampMs": 32200,
+  "confidence": 1
+ },
+ {
+  "text": " erreicht",
+  "startMs": 32330,
+  "endMs": 32700,
+  "timestampMs": 32515,
+  "confidence": 1
+ },
+ {
+  "text": " ist,",
+  "startMs": 32770,
+  "endMs": 33010,
+  "timestampMs": 32890,
+  "confidence": 1
+ },
+ {
+  "text": " unterbricht",
+  "startMs": 33010,
+  "endMs": 33560,
+  "timestampMs": 33285,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 33610,
+  "endMs": 33740,
+  "timestampMs": 33675,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 33740,
+  "endMs": 33900,
+  "timestampMs": 33820,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 33900,
+  "endMs": 34160,
+  "timestampMs": 34030,
+  "confidence": 1
+ },
+ {
+  "text": " zum",
+  "startMs": 34160,
+  "endMs": 34320,
+  "timestampMs": 34240,
+  "confidence": 1
+ },
+ {
+  "text": " Magneten.",
+  "startMs": 34320,
+  "endMs": 35000,
+  "timestampMs": 34660,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 35000,
+  "endMs": 35180,
+  "timestampMs": 35090,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfeld",
+  "startMs": 35180,
+  "endMs": 35850,
+  "timestampMs": 35515,
+  "confidence": 1
+ },
+ {
+  "text": " bricht",
+  "startMs": 35850,
+  "endMs": 36240,
+  "timestampMs": 36045,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 36240,
+  "endMs": 36630,
+  "timestampMs": 36435,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen,",
+  "startMs": 36630,
+  "endMs": 37160,
+  "timestampMs": 36895,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 37160,
+  "endMs": 37320,
+  "timestampMs": 37240,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 37560,
+  "endMs": 37561,
+  "timestampMs": 37560,
+  "confidence": 1
+ },
+ {
+  "text": " Feder",
+  "startMs": 37610,
+  "endMs": 37790,
+  "timestampMs": 37700,
+  "confidence": 1
+ },
+ {
+  "text": " katapultiert",
+  "startMs": 37920,
+  "endMs": 38590,
+  "timestampMs": 38255,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 38690,
+  "endMs": 38870,
+  "timestampMs": 38780,
+  "confidence": 1
+ },
+ {
+  "text": " Toast",
+  "startMs": 38870,
+  "endMs": 39140,
+  "timestampMs": 39005,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 39240,
+  "endMs": 39450,
+  "timestampMs": 39345,
+  "confidence": 1
+ },
+ {
+  "text": " oben.",
+  "startMs": 39450,
+  "endMs": 40000,
+  "timestampMs": 39725,
+  "confidence": 1
+ },
+ {
+  "text": " Genau",
+  "startMs": 40140,
+  "endMs": 40300,
+  "timestampMs": 40220,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 40300,
+  "endMs": 40710,
+  "timestampMs": 40505,
+  "confidence": 1
+ },
+ {
+  "text": " hält",
+  "startMs": 40710,
+  "endMs": 40880,
+  "timestampMs": 40795,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 41160,
+  "endMs": 41200,
+  "timestampMs": 41180,
+  "confidence": 1
+ },
+ {
+  "text": " Hebel",
+  "startMs": 41200,
+  "endMs": 41500,
+  "timestampMs": 41350,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 41500,
+  "endMs": 41710,
+  "timestampMs": 41605,
+  "confidence": 1
+ },
+ {
+  "text": " Stecker",
+  "startMs": 41790,
+  "endMs": 42160,
+  "timestampMs": 41975,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 42160,
+  "endMs": 42280,
+  "timestampMs": 42220,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 42280,
+  "endMs": 42460,
+  "timestampMs": 42370,
+  "confidence": 1
+ },
+ {
+  "text": " Steckdose",
+  "startMs": 42460,
+  "endMs": 42990,
+  "timestampMs": 42725,
+  "confidence": 1
+ },
+ {
+  "text": " gar",
+  "startMs": 43000,
+  "endMs": 43170,
+  "timestampMs": 43085,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 43180,
+  "endMs": 43480,
+  "timestampMs": 43330,
+  "confidence": 1
+ },
+ {
+  "text": " unten.",
+  "startMs": 43480,
+  "endMs": 43860,
+  "timestampMs": 43670,
+  "confidence": 1
+ }
+]

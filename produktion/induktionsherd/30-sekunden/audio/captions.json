@@ -1,0 +1,562 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 150,
+  "endMs": 310,
+  "timestampMs": 230,
+  "confidence": 1
+ },
+ {
+  "text": " kocht",
+  "startMs": 390,
+  "endMs": 600,
+  "timestampMs": 495,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 610,
+  "endMs": 770,
+  "timestampMs": 690,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 820,
+  "endMs": 1110,
+  "timestampMs": 965,
+  "confidence": 1
+ },
+ {
+  "text": " Induktionsherd",
+  "startMs": 1110,
+  "endMs": 1950,
+  "timestampMs": 1530,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 2030,
+  "endMs": 2120,
+  "timestampMs": 2075,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 2200,
+  "endMs": 2600,
+  "timestampMs": 2400,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 2600,
+  "endMs": 2710,
+  "timestampMs": 2655,
+  "confidence": 1
+ },
+ {
+  "text": " Topf,",
+  "startMs": 2760,
+  "endMs": 3080,
+  "timestampMs": 2920,
+  "confidence": 1
+ },
+ {
+  "text": " obwohl",
+  "startMs": 3270,
+  "endMs": 3470,
+  "timestampMs": 3370,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 3470,
+  "endMs": 3660,
+  "timestampMs": 3565,
+  "confidence": 1
+ },
+ {
+  "text": " Glasplatte",
+  "startMs": 3660,
+  "endMs": 4320,
+  "timestampMs": 3990,
+  "confidence": 1
+ },
+ {
+  "text": " selbst",
+  "startMs": 4320,
+  "endMs": 4640,
+  "timestampMs": 4480,
+  "confidence": 1
+ },
+ {
+  "text": " kühl",
+  "startMs": 4710,
+  "endMs": 4920,
+  "timestampMs": 4815,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt?",
+  "startMs": 4920,
+  "endMs": 6000,
+  "timestampMs": 5460,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 6000,
+  "endMs": 6380,
+  "timestampMs": 6190,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 6380,
+  "endMs": 6560,
+  "timestampMs": 6470,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 6560,
+  "endMs": 6840,
+  "timestampMs": 6700,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 6840,
+  "endMs": 6990,
+  "timestampMs": 6915,
+  "confidence": 1
+ },
+ {
+  "text": " dunkle",
+  "startMs": 7020,
+  "endMs": 7340,
+  "timestampMs": 7180,
+  "confidence": 1
+ },
+ {
+  "text": " Kochfeld.",
+  "startMs": 7340,
+  "endMs": 8000,
+  "timestampMs": 7670,
+  "confidence": 1
+ },
+ {
+  "text": " Dort",
+  "startMs": 8000,
+  "endMs": 8170,
+  "timestampMs": 8085,
+  "confidence": 1
+ },
+ {
+  "text": " sitzt",
+  "startMs": 8300,
+  "endMs": 8450,
+  "timestampMs": 8375,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 8550,
+  "endMs": 8730,
+  "timestampMs": 8640,
+  "confidence": 1
+ },
+ {
+  "text": " flache",
+  "startMs": 8780,
+  "endMs": 9070,
+  "timestampMs": 8925,
+  "confidence": 1
+ },
+ {
+  "text": " Kupferspule.",
+  "startMs": 9150,
+  "endMs": 10000,
+  "timestampMs": 9575,
+  "confidence": 1
+ },
+ {
+  "text": " Sobald",
+  "startMs": 10000,
+  "endMs": 10390,
+  "timestampMs": 10195,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 10390,
+  "endMs": 10520,
+  "timestampMs": 10455,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 10520,
+  "endMs": 10680,
+  "timestampMs": 10600,
+  "confidence": 1
+ },
+ {
+  "text": " Herd",
+  "startMs": 10720,
+  "endMs": 10980,
+  "timestampMs": 10850,
+  "confidence": 1
+ },
+ {
+  "text": " einschaltest,",
+  "startMs": 10980,
+  "endMs": 12000,
+  "timestampMs": 11490,
+  "confidence": 1
+ },
+ {
+  "text": " fließt",
+  "startMs": 12000,
+  "endMs": 12270,
+  "timestampMs": 12135,
+  "confidence": 1
+ },
+ {
+  "text": " schneller",
+  "startMs": 12330,
+  "endMs": 12680,
+  "timestampMs": 12505,
+  "confidence": 1
+ },
+ {
+  "text": " Wechselstrom",
+  "startMs": 12680,
+  "endMs": 13200,
+  "timestampMs": 12940,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 13200,
+  "endMs": 13380,
+  "timestampMs": 13290,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 13550,
+  "endMs": 13551,
+  "timestampMs": 13550,
+  "confidence": 1
+ },
+ {
+  "text": " Windungen",
+  "startMs": 13630,
+  "endMs": 14000,
+  "timestampMs": 13815,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 14000,
+  "endMs": 14150,
+  "timestampMs": 14075,
+  "confidence": 1
+ },
+ {
+  "text": " erzeugt",
+  "startMs": 14160,
+  "endMs": 14520,
+  "timestampMs": 14340,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 14520,
+  "endMs": 14680,
+  "timestampMs": 14600,
+  "confidence": 1
+ },
+ {
+  "text": " wechselndes",
+  "startMs": 14680,
+  "endMs": 15240,
+  "timestampMs": 14960,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfeld.",
+  "startMs": 15240,
+  "endMs": 16000,
+  "timestampMs": 15620,
+  "confidence": 1
+ },
+ {
+  "text": " Es",
+  "startMs": 16000,
+  "endMs": 16050,
+  "timestampMs": 16025,
+  "confidence": 1
+ },
+ {
+  "text": " durchdringt",
+  "startMs": 16140,
+  "endMs": 16750,
+  "timestampMs": 16445,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 16750,
+  "endMs": 16900,
+  "timestampMs": 16825,
+  "confidence": 1
+ },
+ {
+  "text": " Glas",
+  "startMs": 16980,
+  "endMs": 17170,
+  "timestampMs": 17075,
+  "confidence": 1
+ },
+ {
+  "text": " mühelos,",
+  "startMs": 17170,
+  "endMs": 17740,
+  "timestampMs": 17455,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 17780,
+  "endMs": 17980,
+  "timestampMs": 17880,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 17980,
+  "endMs": 18070,
+  "timestampMs": 18025,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 18210,
+  "endMs": 18220,
+  "timestampMs": 18215,
+  "confidence": 1
+ },
+ {
+  "text": " erwärmen.",
+  "startMs": 18220,
+  "endMs": 19000,
+  "timestampMs": 18610,
+  "confidence": 1
+ },
+ {
+  "text": " Erst",
+  "startMs": 19180,
+  "endMs": 19270,
+  "timestampMs": 19225,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 19270,
+  "endMs": 19300,
+  "timestampMs": 19285,
+  "confidence": 1
+ },
+ {
+  "text": " Metallboden",
+  "startMs": 19400,
+  "endMs": 20140,
+  "timestampMs": 19770,
+  "confidence": 1
+ },
+ {
+  "text": " des",
+  "startMs": 20140,
+  "endMs": 20330,
+  "timestampMs": 20235,
+  "confidence": 1
+ },
+ {
+  "text": " Topfes",
+  "startMs": 20340,
+  "endMs": 20620,
+  "timestampMs": 20480,
+  "confidence": 1
+ },
+ {
+  "text": " löst",
+  "startMs": 20870,
+  "endMs": 21040,
+  "timestampMs": 20955,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 21130,
+  "endMs": 21180,
+  "timestampMs": 21155,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfeld",
+  "startMs": 21260,
+  "endMs": 21930,
+  "timestampMs": 21595,
+  "confidence": 1
+ },
+ {
+  "text": " kreisende",
+  "startMs": 21930,
+  "endMs": 22530,
+  "timestampMs": 22230,
+  "confidence": 1
+ },
+ {
+  "text": " Wirbelströme",
+  "startMs": 22530,
+  "endMs": 23390,
+  "timestampMs": 22960,
+  "confidence": 1
+ },
+ {
+  "text": " aus.",
+  "startMs": 23490,
+  "endMs": 24000,
+  "timestampMs": 23745,
+  "confidence": 1
+ },
+ {
+  "text": " Durch",
+  "startMs": 24000,
+  "endMs": 24265,
+  "timestampMs": 24133,
+  "confidence": 0
+ },
+ {
+  "text": " den",
+  "startMs": 24265,
+  "endMs": 24530,
+  "timestampMs": 24398,
+  "confidence": 0
+ },
+ {
+  "text": " elektrischen",
+  "startMs": 24530,
+  "endMs": 25330,
+  "timestampMs": 24930,
+  "confidence": 1
+ },
+ {
+  "text": " Widerstand",
+  "startMs": 25330,
+  "endMs": 25990,
+  "timestampMs": 25660,
+  "confidence": 1
+ },
+ {
+  "text": " erhitzt",
+  "startMs": 25990,
+  "endMs": 26390,
+  "timestampMs": 26190,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 26720,
+  "endMs": 26721,
+  "timestampMs": 26720,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 26810,
+  "endMs": 26920,
+  "timestampMs": 26865,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 26930,
+  "endMs": 27120,
+  "timestampMs": 27025,
+  "confidence": 1
+ },
+ {
+  "text": " Topfboden",
+  "startMs": 27120,
+  "endMs": 27900,
+  "timestampMs": 27510,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 27900,
+  "endMs": 27990,
+  "timestampMs": 27945,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 27990,
+  "endMs": 28050,
+  "timestampMs": 28020,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 28160,
+  "endMs": 28440,
+  "timestampMs": 28300,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 28440,
+  "endMs": 28910,
+  "timestampMs": 28675,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 28910,
+  "endMs": 28930,
+  "timestampMs": 28920,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 29180,
+  "endMs": 29181,
+  "timestampMs": 29180,
+  "confidence": 1
+ },
+ {
+  "text": " Glas",
+  "startMs": 29180,
+  "endMs": 29181,
+  "timestampMs": 29180,
+  "confidence": 1
+ },
+ {
+  "text": " darunter",
+  "startMs": 29180,
+  "endMs": 29181,
+  "timestampMs": 29180,
+  "confidence": 1
+ },
+ {
+  "text": " kühl.",
+  "startMs": 29180,
+  "endMs": 29181,
+  "timestampMs": 29180,
+  "confidence": 1
+ }
+]

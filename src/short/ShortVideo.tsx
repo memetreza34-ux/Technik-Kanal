@@ -8,6 +8,11 @@ import {WaterNightScene} from './scenes/WaterNight';
 import {WendeschuetzScene} from './scenes/WendeschuetzScene';
 import {WechselrichterScene} from './scenes/Wechselrichter';
 import {WaermepumpeScene} from './scenes/Waermepumpe';
+import {AufzugFangbremseScene} from './scenes/AufzugFangbremse';
+import {HeizkoerperFensterScene} from './scenes/HeizkoerperFenster';
+import {SteckdoseDauerlastScene} from './scenes/SteckdoseDauerlast';
+import {HeizkoerperEntlueftenScene} from './scenes/HeizkoerperEntlueften';
+import {WirbelstrombremseScene} from './scenes/Wirbelstrombremse';
 import {FrameSceneOverlay} from '../frame/FrameOverlay';
 import {Shade, Z} from '../frame/Frame';
 import {DipToDark, NightRace, NightSceneOverlay, NightShade, NightTop, XrayTag} from './overlay/Night';
@@ -29,51 +34,89 @@ const SCENES: Record<string, SceneComp> = {
   wendeschuetz: WendeschuetzScene,
   wechselrichter: WechselrichterScene,
   waermepumpe: WaermepumpeScene,
+  'aufzug-fangbremse': AufzugFangbremseScene,
+  'heizkoerper-fenster': HeizkoerperFensterScene,
+  'steckdose-dauerlast': SteckdoseDauerlastScene,
+  'heizkoerper-entlueften': HeizkoerperEntlueftenScene,
+  wirbelstrombremse: WirbelstrombremseScene,
 };
 
-// Dezente Geräusche an Schlüsselmomenten (Beat-ID, Versatz in s, Datei, Lautstärke).
+// Dezente Geräusche an Schlüsselmomenten (Beat-ID, Versatz in s, Datei unter public/sfx/, Lautstärke).
 const SFX: Record<string, [string, number, string, number][]> = {
   'wireless-charging': [
-    ['hook', 0.25, 'https://remotion.media/switch.wav', 0.25],
-    ['reveal-coil', 0.0, 'https://remotion.media/whoosh.wav', 0.3],
-    ['phone-coil', 0.0, 'https://remotion.media/whoosh.wav', 0.2],
-    ['misalign', 0.3, 'https://remotion.media/whoosh.wav', 0.2],
-    ['qi2', 1.5, 'https://remotion.media/mouse-click.wav', 0.5],
+    ['hook', 0.25, staticFile('sfx/click-mech.wav'), 0.25],
+    ['reveal-coil', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.3],
+    ['phone-coil', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.2],
+    ['misalign', 0.3, staticFile('sfx/whoosh-soft.wav'), 0.2],
+    ['qi2', 1.5, staticFile('sfx/click-mech.wav'), 0.5],
   ],
   'water-boiling': [
-    ['race:start', 0.2, 'https://remotion.media/switch.wav', 0.35],
-    ['done:Wasserkocher', 0.0, 'https://remotion.media/switch.wav', 0.4],
-    ['herd', 0.0, 'https://remotion.media/whoosh.wav', 0.2],
-    ['mikro', 0.0, 'https://remotion.media/whoosh.wav', 0.2],
-    ['done:Mikrowelle', 0.0, 'https://remotion.media/ding.wav', 0.45],
-    ['ergebnis', 0.0, 'https://remotion.media/whoosh.wav', 0.25],
+    ['race:start', 0.2, staticFile('sfx/click-mech.wav'), 0.35],
+    ['done:Wasserkocher', 0.0, staticFile('sfx/click-mech.wav'), 0.4],
+    ['herd', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.2],
+    ['mikro', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.2],
+    ['done:Mikrowelle', 0.0, staticFile('sfx/chime-clear.wav'), 0.45],
+    ['ergebnis', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.25],
   ],
   wendeschuetz: [
-    ['rechts@s1', 0, 'https://remotion.media/mouse-click.wav', 0.5],
-    ['rechts@k1', 0, 'https://remotion.media/switch.wav', 0.35],
-    ['links@s0', 0, 'https://remotion.media/mouse-click.wav', 0.5],
-    ['links@s0', 0.07, 'https://remotion.media/switch.wav', 0.3],
-    ['links@s2', 0, 'https://remotion.media/mouse-click.wav', 0.5],
-    ['links@k2', 0, 'https://remotion.media/switch.wav', 0.35],
-    ['sicher@gleichzeitig', 0, 'https://remotion.media/whoosh.wav', 0.3],
+    ['rechts@s1', 0, staticFile('sfx/click-mech.wav'), 0.5],
+    ['rechts@k1', 0, staticFile('sfx/click-mech.wav'), 0.35],
+    ['links@s0', 0, staticFile('sfx/click-mech.wav'), 0.5],
+    ['links@s0', 0.07, staticFile('sfx/click-mech.wav'), 0.3],
+    ['links@s2', 0, staticFile('sfx/click-mech.wav'), 0.5],
+    ['links@k2', 0, staticFile('sfx/click-mech.wav'), 0.35],
+    ['sicher@gleichzeitig', 0, staticFile('sfx/whoosh-soft.wav'), 0.3],
   ],
   wechselrichter: [
-    ['frage@steckdose', 0, 'https://remotion.media/whoosh.wav', 0.2],
-    ['bruecke@vier', 0, 'https://remotion.media/whoosh.wav', 0.3],
-    ['kreuz', 0.05, 'https://remotion.media/switch.wav', 0.35],
-    ['kreuz@zurück', 0, 'https://remotion.media/switch.wav', 0.35],
-    ['filter@steckdose', 0, 'https://remotion.media/ding.wav', 0.35],
+    ['frage@steckdose', 0, staticFile('sfx/whoosh-soft.wav'), 0.2],
+    ['bruecke@vier', 0, staticFile('sfx/whoosh-soft.wav'), 0.3],
+    ['kreuz', 0.05, staticFile('sfx/click-mech.wav'), 0.35],
+    ['kreuz@zurück', 0, staticFile('sfx/click-mech.wav'), 0.35],
+    ['filter@steckdose', 0, staticFile('sfx/chime-clear.wav'), 0.35],
   ],
   'water-night': [
-    ['race:start', 0.1, 'https://remotion.media/switch.wav', 0.35],
-    ['kettle', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
-    ['done:Wasserkocher', 0.0, 'https://remotion.media/switch.wav', 0.4],
-    ['kettle@blick', 0.0, 'https://remotion.media/whoosh.wav', 0.35],
-    ['herd', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
-    ['mikro', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
-    ['done:Mikrowelle', 0.0, 'https://remotion.media/ding.wav', 0.35],
-    ['jahr', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
-    ['tipp', -0.15, 'https://remotion.media/whoosh.wav', 0.18],
+    ['race:start', 0.1, staticFile('sfx/click-mech.wav'), 0.35],
+    ['kettle', -0.15, staticFile('sfx/whoosh-soft.wav'), 0.18],
+    ['done:Wasserkocher', 0.0, staticFile('sfx/click-mech.wav'), 0.4],
+    ['kettle@blick', 0.0, staticFile('sfx/whoosh-soft.wav'), 0.35],
+    ['herd', -0.15, staticFile('sfx/whoosh-soft.wav'), 0.18],
+    ['mikro', -0.15, staticFile('sfx/whoosh-soft.wav'), 0.18],
+    ['done:Mikrowelle', 0.0, staticFile('sfx/chime-clear.wav'), 0.35],
+    ['jahr', -0.15, staticFile('sfx/whoosh-soft.wav'), 0.18],
+    ['tipp', -0.15, staticFile('sfx/whoosh-soft.wav'), 0.18],
+  ],
+  'aufzug-fangbremse': [
+    ['frage@reißt', 0, staticFile('sfx/click-mech.wav'), 0.45],
+    ['regler', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+    ['regler@schlägt', 0, staticFile('sfx/click-mech.wav'), 0.45],
+    ['keile', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+    ['keile@fest', 0, staticFile('sfx/click-mech.wav'), 0.5],
+  ],
+  'heizkoerper-fenster': [
+    ['kalt', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+    ['walze', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+  ],
+  'steckdose-dauerlast': [
+    ['vergleich', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['kontakt', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+    ['teufelskreis', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.25],
+    ['loesung', -0.1, staticFile('sfx/chime-clear.wav'), 0.35],
+  ],
+  'heizkoerper-entlueften': [
+    ['luft', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['sperre', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['entlueften', -0.1, staticFile('sfx/click-mech.wav'), 0.3],
+    ['druck', -0.1, staticFile('sfx/click-mech.wav'), 0.35],
+    ['tipp', -0.1, staticFile('sfx/chime-clear.wav'), 0.35],
+  ],
+  wirbelstrombremse: [
+    ['scheibe', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.24],
+    ['magnet', -0.1, staticFile('sfx/click-mech.wav'), 0.35],
+    ['pole', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['wirbel', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['gegenfeld', -0.1, staticFile('sfx/click-mech.wav'), 0.35],
+    ['waerme', -0.1, staticFile('sfx/whoosh-soft.wav'), 0.22],
+    ['fazit', -0.1, staticFile('sfx/chime-clear.wav'), 0.35],
   ],
 };
 

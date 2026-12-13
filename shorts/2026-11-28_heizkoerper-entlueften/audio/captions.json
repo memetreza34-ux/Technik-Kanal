@@ -1,0 +1,1311 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 360,
+  "endMs": 361,
+  "timestampMs": 360,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 360,
+  "endMs": 790,
+  "timestampMs": 575,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 790,
+  "endMs": 1070,
+  "timestampMs": 930,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 1070,
+  "endMs": 1850,
+  "timestampMs": 1460,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 1850,
+  "endMs": 2060,
+  "timestampMs": 1955,
+  "confidence": 1
+ },
+ {
+  "text": " eiskalt",
+  "startMs": 2200,
+  "endMs": 2650,
+  "timestampMs": 2425,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 2740,
+  "endMs": 2830,
+  "timestampMs": 2785,
+  "confidence": 1
+ },
+ {
+  "text": " gluckert",
+  "startMs": 2890,
+  "endMs": 3340,
+  "timestampMs": 3115,
+  "confidence": 1
+ },
+ {
+  "text": " laut,",
+  "startMs": 3340,
+  "endMs": 3680,
+  "timestampMs": 3510,
+  "confidence": 1
+ },
+ {
+  "text": " obwohl",
+  "startMs": 3820,
+  "endMs": 3960,
+  "timestampMs": 3890,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 3960,
+  "endMs": 4160,
+  "timestampMs": 4060,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 4160,
+  "endMs": 4260,
+  "timestampMs": 4210,
+  "confidence": 1
+ },
+ {
+  "text": " Heizung",
+  "startMs": 4260,
+  "endMs": 4640,
+  "timestampMs": 4450,
+  "confidence": 1
+ },
+ {
+  "text": " voll",
+  "startMs": 4640,
+  "endMs": 4840,
+  "timestampMs": 4740,
+  "confidence": 1
+ },
+ {
+  "text": " aufgedreht",
+  "startMs": 4840,
+  "endMs": 5310,
+  "timestampMs": 5075,
+  "confidence": 1
+ },
+ {
+  "text": " hast?",
+  "startMs": 5340,
+  "endMs": 6000,
+  "timestampMs": 5670,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 6160,
+  "endMs": 6161,
+  "timestampMs": 6160,
+  "confidence": 1
+ },
+ {
+  "text": " passiert",
+  "startMs": 6250,
+  "endMs": 6600,
+  "timestampMs": 6425,
+  "confidence": 1
+ },
+ {
+  "text": " jeden",
+  "startMs": 6600,
+  "endMs": 6870,
+  "timestampMs": 6735,
+  "confidence": 1
+ },
+ {
+  "text": " Winter",
+  "startMs": 6870,
+  "endMs": 7200,
+  "timestampMs": 7035,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 7200,
+  "endMs": 7310,
+  "timestampMs": 7255,
+  "confidence": 1
+ },
+ {
+  "text": " Millionen",
+  "startMs": 7310,
+  "endMs": 7800,
+  "timestampMs": 7555,
+  "confidence": 1
+ },
+ {
+  "text": " Wohnungen.",
+  "startMs": 7800,
+  "endMs": 8330,
+  "timestampMs": 8065,
+  "confidence": 1
+ },
+ {
+  "text": " Im",
+  "startMs": 8620,
+  "endMs": 8621,
+  "timestampMs": 8620,
+  "confidence": 1
+ },
+ {
+  "text": " Heizungswasser",
+  "startMs": 8710,
+  "endMs": 9460,
+  "timestampMs": 9085,
+  "confidence": 1
+ },
+ {
+  "text": " sind",
+  "startMs": 9460,
+  "endMs": 9610,
+  "timestampMs": 9535,
+  "confidence": 1
+ },
+ {
+  "text": " oft",
+  "startMs": 9690,
+  "endMs": 9770,
+  "timestampMs": 9730,
+  "confidence": 1
+ },
+ {
+  "text": " winzige",
+  "startMs": 9890,
+  "endMs": 10300,
+  "timestampMs": 10095,
+  "confidence": 1
+ },
+ {
+  "text": " Luftblasen",
+  "startMs": 10300,
+  "endMs": 10880,
+  "timestampMs": 10590,
+  "confidence": 1
+ },
+ {
+  "text": " gelöst,",
+  "startMs": 10910,
+  "endMs": 11480,
+  "timestampMs": 11195,
+  "confidence": 1
+ },
+ {
+  "text": " zum",
+  "startMs": 11610,
+  "endMs": 11640,
+  "timestampMs": 11625,
+  "confidence": 1
+ },
+ {
+  "text": " Beispiel",
+  "startMs": 11640,
+  "endMs": 12010,
+  "timestampMs": 11825,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 12010,
+  "endMs": 12190,
+  "timestampMs": 12100,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 12190,
+  "endMs": 12330,
+  "timestampMs": 12260,
+  "confidence": 1
+ },
+ {
+  "text": " Nachfüllen.",
+  "startMs": 12330,
+  "endMs": 13000,
+  "timestampMs": 12665,
+  "confidence": 1
+ },
+ {
+  "text": " Weil",
+  "startMs": 13030,
+  "endMs": 13230,
+  "timestampMs": 13130,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 13230,
+  "endMs": 13360,
+  "timestampMs": 13295,
+  "confidence": 1
+ },
+ {
+  "text": " viel",
+  "startMs": 13600,
+  "endMs": 13690,
+  "timestampMs": 13645,
+  "confidence": 1
+ },
+ {
+  "text": " leichter",
+  "startMs": 13690,
+  "endMs": 14110,
+  "timestampMs": 13900,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 14190,
+  "endMs": 14300,
+  "timestampMs": 14245,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 14370,
+  "endMs": 14560,
+  "timestampMs": 14465,
+  "confidence": 1
+ },
+ {
+  "text": " ist,",
+  "startMs": 14660,
+  "endMs": 15000,
+  "timestampMs": 14830,
+  "confidence": 1
+ },
+ {
+  "text": " steigen",
+  "startMs": 15000,
+  "endMs": 15340,
+  "timestampMs": 15170,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 15340,
+  "endMs": 15490,
+  "timestampMs": 15415,
+  "confidence": 1
+ },
+ {
+  "text": " Blasen",
+  "startMs": 15490,
+  "endMs": 15770,
+  "timestampMs": 15630,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 15770,
+  "endMs": 15840,
+  "timestampMs": 15805,
+  "confidence": 1
+ },
+ {
+  "text": " Rohr",
+  "startMs": 15870,
+  "endMs": 16060,
+  "timestampMs": 15965,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 16060,
+  "endMs": 16260,
+  "timestampMs": 16160,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 16260,
+  "endMs": 16500,
+  "timestampMs": 16380,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 16500,
+  "endMs": 17000,
+  "timestampMs": 16750,
+  "confidence": 1
+ },
+ {
+  "text": " sammeln",
+  "startMs": 17000,
+  "endMs": 17220,
+  "timestampMs": 17110,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 17220,
+  "endMs": 17370,
+  "timestampMs": 17295,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 17370,
+  "endMs": 17430,
+  "timestampMs": 17400,
+  "confidence": 1
+ },
+ {
+  "text": " dickes",
+  "startMs": 17580,
+  "endMs": 17750,
+  "timestampMs": 17665,
+  "confidence": 1
+ },
+ {
+  "text": " Luftpolster",
+  "startMs": 17840,
+  "endMs": 18390,
+  "timestampMs": 18115,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 18390,
+  "endMs": 18660,
+  "timestampMs": 18525,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 18660,
+  "endMs": 18820,
+  "timestampMs": 18740,
+  "confidence": 1
+ },
+ {
+  "text": " Oberkante.",
+  "startMs": 18820,
+  "endMs": 19500,
+  "timestampMs": 19160,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 19580,
+  "endMs": 19890,
+  "timestampMs": 19735,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 19890,
+  "endMs": 20060,
+  "timestampMs": 19975,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 20060,
+  "endMs": 20170,
+  "timestampMs": 20115,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 20170,
+  "endMs": 20340,
+  "timestampMs": 20255,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 20340,
+  "endMs": 20950,
+  "timestampMs": 20645,
+  "confidence": 1
+ },
+ {
+  "text": " hinein.",
+  "startMs": 20950,
+  "endMs": 21360,
+  "timestampMs": 21155,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 21690,
+  "endMs": 21691,
+  "timestampMs": 21690,
+  "confidence": 1
+ },
+ {
+  "text": " heiße",
+  "startMs": 21740,
+  "endMs": 22020,
+  "timestampMs": 21880,
+  "confidence": 1
+ },
+ {
+  "text": " Vorlaufwasser",
+  "startMs": 22090,
+  "endMs": 22850,
+  "timestampMs": 22470,
+  "confidence": 1
+ },
+ {
+  "text": " strömt",
+  "startMs": 22900,
+  "endMs": 23270,
+  "timestampMs": 23085,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 23330,
+  "endMs": 23630,
+  "timestampMs": 23480,
+  "confidence": 1
+ },
+ {
+  "text": " ein,",
+  "startMs": 23630,
+  "endMs": 23940,
+  "timestampMs": 23785,
+  "confidence": 1
+ },
+ {
+  "text": " will",
+  "startMs": 23980,
+  "endMs": 24160,
+  "timestampMs": 24070,
+  "confidence": 1
+ },
+ {
+  "text": " aufsteigen,",
+  "startMs": 24230,
+  "endMs": 24820,
+  "timestampMs": 24525,
+  "confidence": 1
+ },
+ {
+  "text": " stößt",
+  "startMs": 25050,
+  "endMs": 25320,
+  "timestampMs": 25185,
+  "confidence": 1
+ },
+ {
+  "text": " aber",
+  "startMs": 25320,
+  "endMs": 25510,
+  "timestampMs": 25415,
+  "confidence": 1
+ },
+ {
+  "text": " gegen",
+  "startMs": 25510,
+  "endMs": 25750,
+  "timestampMs": 25630,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 25750,
+  "endMs": 25860,
+  "timestampMs": 25805,
+  "confidence": 1
+ },
+ {
+  "text": " eingeschlossene",
+  "startMs": 25950,
+  "endMs": 26600,
+  "timestampMs": 26275,
+  "confidence": 1
+ },
+ {
+  "text": " Luft.",
+  "startMs": 26600,
+  "endMs": 26840,
+  "timestampMs": 26720,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 27170,
+  "endMs": 27180,
+  "timestampMs": 27175,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 27180,
+  "endMs": 27550,
+  "timestampMs": 27365,
+  "confidence": 1
+ },
+ {
+  "text": " muss",
+  "startMs": 27550,
+  "endMs": 27720,
+  "timestampMs": 27635,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 27810,
+  "endMs": 27980,
+  "timestampMs": 27895,
+  "confidence": 1
+ },
+ {
+  "text": " Umweg",
+  "startMs": 27980,
+  "endMs": 28280,
+  "timestampMs": 28130,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 28280,
+  "endMs": 28530,
+  "timestampMs": 28405,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 28530,
+  "endMs": 28840,
+  "timestampMs": 28685,
+  "confidence": 1
+ },
+ {
+  "text": " nehmen,",
+  "startMs": 28840,
+  "endMs": 28940,
+  "timestampMs": 28890,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 29230,
+  "endMs": 29390,
+  "timestampMs": 29310,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 29390,
+  "endMs": 29570,
+  "timestampMs": 29480,
+  "confidence": 1
+ },
+ {
+  "text": " obere",
+  "startMs": 29570,
+  "endMs": 29770,
+  "timestampMs": 29670,
+  "confidence": 1
+ },
+ {
+  "text": " Teil",
+  "startMs": 29870,
+  "endMs": 30120,
+  "timestampMs": 29995,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 30120,
+  "endMs": 30490,
+  "timestampMs": 30305,
+  "confidence": 1
+ },
+ {
+  "text": " kalt.",
+  "startMs": 30490,
+  "endMs": 31000,
+  "timestampMs": 30745,
+  "confidence": 1
+ },
+ {
+  "text": " Mit",
+  "startMs": 31050,
+  "endMs": 31150,
+  "timestampMs": 31100,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 31250,
+  "endMs": 31300,
+  "timestampMs": 31275,
+  "confidence": 1
+ },
+ {
+  "text": " kleinen",
+  "startMs": 31300,
+  "endMs": 31660,
+  "timestampMs": 31480,
+  "confidence": 1
+ },
+ {
+  "text": " Vierkantschlüssel",
+  "startMs": 31660,
+  "endMs": 32560,
+  "timestampMs": 32110,
+  "confidence": 1
+ },
+ {
+  "text": " drehst",
+  "startMs": 32620,
+  "endMs": 32840,
+  "timestampMs": 32730,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 32970,
+  "endMs": 32971,
+  "timestampMs": 32970,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 32970,
+  "endMs": 33170,
+  "timestampMs": 33070,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 33170,
+  "endMs": 33320,
+  "timestampMs": 33245,
+  "confidence": 1
+ },
+ {
+  "text": " Entlüftungsventil",
+  "startMs": 33320,
+  "endMs": 34150,
+  "timestampMs": 33735,
+  "confidence": 1
+ },
+ {
+  "text": " vorsichtig",
+  "startMs": 34270,
+  "endMs": 34720,
+  "timestampMs": 34495,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 34730,
+  "endMs": 35000,
+  "timestampMs": 34865,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 35000,
+  "endMs": 35120,
+  "timestampMs": 35060,
+  "confidence": 1
+ },
+ {
+  "text": " hältst",
+  "startMs": 35430,
+  "endMs": 35610,
+  "timestampMs": 35520,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 35610,
+  "endMs": 35920,
+  "timestampMs": 35765,
+  "confidence": 1
+ },
+ {
+  "text": " Becher",
+  "startMs": 35920,
+  "endMs": 36280,
+  "timestampMs": 36100,
+  "confidence": 1
+ },
+ {
+  "text": " darunter.",
+  "startMs": 36280,
+  "endMs": 37000,
+  "timestampMs": 36640,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 37160,
+  "endMs": 37161,
+  "timestampMs": 37160,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 37190,
+  "endMs": 37370,
+  "timestampMs": 37280,
+  "confidence": 1
+ },
+ {
+  "text": " zischt",
+  "startMs": 37370,
+  "endMs": 37680,
+  "timestampMs": 37525,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 37680,
+  "endMs": 38000,
+  "timestampMs": 37840,
+  "confidence": 1
+ },
+ {
+  "text": " heraus,",
+  "startMs": 38000,
+  "endMs": 38420,
+  "timestampMs": 38210,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 38420,
+  "endMs": 38550,
+  "timestampMs": 38485,
+  "confidence": 1
+ },
+ {
+  "text": " Polster",
+  "startMs": 38600,
+  "endMs": 38950,
+  "timestampMs": 38775,
+  "confidence": 1
+ },
+ {
+  "text": " schrumpft",
+  "startMs": 38950,
+  "endMs": 39360,
+  "timestampMs": 39155,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 39460,
+  "endMs": 39520,
+  "timestampMs": 39490,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunden,",
+  "startMs": 39520,
+  "endMs": 40000,
+  "timestampMs": 39760,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 40000,
+  "endMs": 40170,
+  "timestampMs": 40085,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 40260,
+  "endMs": 40360,
+  "timestampMs": 40310,
+  "confidence": 1
+ },
+ {
+  "text": " heiße",
+  "startMs": 40360,
+  "endMs": 40730,
+  "timestampMs": 40545,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 40730,
+  "endMs": 41100,
+  "timestampMs": 40915,
+  "confidence": 1
+ },
+ {
+  "text": " schießt",
+  "startMs": 41100,
+  "endMs": 41570,
+  "timestampMs": 41335,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 41580,
+  "endMs": 41760,
+  "timestampMs": 41670,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 41760,
+  "endMs": 41830,
+  "timestampMs": 41795,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 41970,
+  "endMs": 42030,
+  "timestampMs": 42000,
+  "confidence": 1
+ },
+ {
+  "text": " letzte",
+  "startMs": 42050,
+  "endMs": 42280,
+  "timestampMs": 42165,
+  "confidence": 1
+ },
+ {
+  "text": " Rippe.",
+  "startMs": 42410,
+  "endMs": 42990,
+  "timestampMs": 42700,
+  "confidence": 1
+ },
+ {
+  "text": " Sobald",
+  "startMs": 43000,
+  "endMs": 43300,
+  "timestampMs": 43150,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 43300,
+  "endMs": 43430,
+  "timestampMs": 43365,
+  "confidence": 1
+ },
+ {
+  "text": " ruhiger",
+  "startMs": 43470,
+  "endMs": 43720,
+  "timestampMs": 43595,
+  "confidence": 1
+ },
+ {
+  "text": " Tropfen",
+  "startMs": 43810,
+  "endMs": 44150,
+  "timestampMs": 43980,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 44150,
+  "endMs": 44460,
+  "timestampMs": 44305,
+  "confidence": 1
+ },
+ {
+  "text": " austritt,",
+  "startMs": 44460,
+  "endMs": 44950,
+  "timestampMs": 44705,
+  "confidence": 1
+ },
+ {
+  "text": " drehst",
+  "startMs": 44970,
+  "endMs": 45260,
+  "timestampMs": 45115,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 45260,
+  "endMs": 45360,
+  "timestampMs": 45310,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 45360,
+  "endMs": 45670,
+  "timestampMs": 45515,
+  "confidence": 1
+ },
+ {
+  "text": " zu.",
+  "startMs": 45670,
+  "endMs": 46000,
+  "timestampMs": 45835,
+  "confidence": 1
+ },
+ {
+  "text": " Prüfe",
+  "startMs": 46020,
+  "endMs": 46390,
+  "timestampMs": 46205,
+  "confidence": 1
+ },
+ {
+  "text": " danach",
+  "startMs": 46390,
+  "endMs": 46780,
+  "timestampMs": 46585,
+  "confidence": 1
+ },
+ {
+  "text": " kurz",
+  "startMs": 46780,
+  "endMs": 47040,
+  "timestampMs": 46910,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 47040,
+  "endMs": 47240,
+  "timestampMs": 47140,
+  "confidence": 1
+ },
+ {
+  "text": " Manometer",
+  "startMs": 47240,
+  "endMs": 47810,
+  "timestampMs": 47525,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 47840,
+  "endMs": 47960,
+  "timestampMs": 47900,
+  "confidence": 1
+ },
+ {
+  "text": " deiner",
+  "startMs": 47960,
+  "endMs": 48350,
+  "timestampMs": 48155,
+  "confidence": 1
+ },
+ {
+  "text": " Heizung,",
+  "startMs": 48350,
+  "endMs": 48950,
+  "timestampMs": 48650,
+  "confidence": 1
+ },
+ {
+  "text": " damit",
+  "startMs": 49000,
+  "endMs": 49220,
+  "timestampMs": 49110,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 49300,
+  "endMs": 49370,
+  "timestampMs": 49335,
+  "confidence": 1
+ },
+ {
+  "text": " Wasserdruck",
+  "startMs": 49400,
+  "endMs": 49900,
+  "timestampMs": 49650,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 49900,
+  "endMs": 49980,
+  "timestampMs": 49940,
+  "confidence": 1
+ },
+ {
+  "text": " grünen",
+  "startMs": 49990,
+  "endMs": 50290,
+  "timestampMs": 50140,
+  "confidence": 1
+ },
+ {
+  "text": " Bereich",
+  "startMs": 50350,
+  "endMs": 50540,
+  "timestampMs": 50445,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt,",
+  "startMs": 51000,
+  "endMs": 51001,
+  "timestampMs": 51000,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 51020,
+  "endMs": 51180,
+  "timestampMs": 51100,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 51190,
+  "endMs": 51370,
+  "timestampMs": 51280,
+  "confidence": 1
+ },
+ {
+  "text": " ganze",
+  "startMs": 51440,
+  "endMs": 51670,
+  "timestampMs": 51555,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 51780,
+  "endMs": 52370,
+  "timestampMs": 52075,
+  "confidence": 1
+ },
+ {
+  "text": " wird",
+  "startMs": 52370,
+  "endMs": 52620,
+  "timestampMs": 52495,
+  "confidence": 1
+ },
+ {
+  "text": " gleichmäßig",
+  "startMs": 52620,
+  "endMs": 53180,
+  "timestampMs": 52900,
+  "confidence": 1
+ },
+ {
+  "text": " heiß.",
+  "startMs": 53750,
+  "endMs": 53980,
+  "timestampMs": 53865,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 53980,
+  "endMs": 54030,
+  "timestampMs": 54005,
+  "confidence": 0
+ },
+ {
+  "text": " noch",
+  "startMs": 54030,
+  "endMs": 54160,
+  "timestampMs": 54095,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 54270,
+  "endMs": 54350,
+  "timestampMs": 54310,
+  "confidence": 1
+ },
+ {
+  "text": " wichtiger",
+  "startMs": 54350,
+  "endMs": 54700,
+  "timestampMs": 54525,
+  "confidence": 1
+ },
+ {
+  "text": " Tipp:",
+  "startMs": 54790,
+  "endMs": 55100,
+  "timestampMs": 54945,
+  "confidence": 1
+ },
+ {
+  "text": " Wenn",
+  "startMs": 55300,
+  "endMs": 55301,
+  "timestampMs": 55300,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 55340,
+  "endMs": 55500,
+  "timestampMs": 55420,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 55500,
+  "endMs": 56050,
+  "timestampMs": 55775,
+  "confidence": 1
+ },
+ {
+  "text": " danach",
+  "startMs": 56050,
+  "endMs": 56310,
+  "timestampMs": 56180,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 56390,
+  "endMs": 56650,
+  "timestampMs": 56520,
+  "confidence": 1
+ },
+ {
+  "text": " komplett",
+  "startMs": 56650,
+  "endMs": 57020,
+  "timestampMs": 56835,
+  "confidence": 1
+ },
+ {
+  "text": " durchströmt",
+  "startMs": 57040,
+  "endMs": 57620,
+  "timestampMs": 57330,
+  "confidence": 1
+ },
+ {
+  "text": " wird,",
+  "startMs": 57670,
+  "endMs": 58000,
+  "timestampMs": 57835,
+  "confidence": 1
+ },
+ {
+  "text": " sparst",
+  "startMs": 58000,
+  "endMs": 58450,
+  "timestampMs": 58225,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 58450,
+  "endMs": 58600,
+  "timestampMs": 58525,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 58600,
+  "endMs": 59060,
+  "timestampMs": 58830,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkosten,",
+  "startMs": 59060,
+  "endMs": 59980,
+  "timestampMs": 59520,
+  "confidence": 1
+ },
+ {
+  "text": " weil",
+  "startMs": 60240,
+  "endMs": 60241,
+  "timestampMs": 60240,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 60310,
+  "endMs": 60420,
+  "timestampMs": 60365,
+  "confidence": 1
+ },
+ {
+  "text": " Wärmeabgabe",
+  "startMs": 60420,
+  "endMs": 61140,
+  "timestampMs": 60780,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 61140,
+  "endMs": 61440,
+  "timestampMs": 61290,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 61440,
+  "endMs": 61620,
+  "timestampMs": 61530,
+  "confidence": 1
+ },
+ {
+  "text": " gesamte",
+  "startMs": 61620,
+  "endMs": 62040,
+  "timestampMs": 61830,
+  "confidence": 1
+ },
+ {
+  "text": " Fläche",
+  "startMs": 62040,
+  "endMs": 62440,
+  "timestampMs": 62240,
+  "confidence": 1
+ },
+ {
+  "text": " wieder",
+  "startMs": 62480,
+  "endMs": 62820,
+  "timestampMs": 62650,
+  "confidence": 1
+ },
+ {
+  "text": " voll",
+  "startMs": 62820,
+  "endMs": 63030,
+  "timestampMs": 62925,
+  "confidence": 1
+ },
+ {
+  "text": " funktioniert.",
+  "startMs": 63080,
+  "endMs": 63660,
+  "timestampMs": 63370,
+  "confidence": 1
+ }
+]

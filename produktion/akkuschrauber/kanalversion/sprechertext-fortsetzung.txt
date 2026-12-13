@@ -1,0 +1,1 @@
+Drei versetzte Ströme erzeugen ein Magnetfeld, das im Kreis wandert. Der Rotor folgt diesem Feld und gibt die Bewegung weiter. Das Getriebe macht aus vier Umdrehungen am Rotor eine am Bit.

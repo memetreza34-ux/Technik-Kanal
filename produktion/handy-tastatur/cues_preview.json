@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "total_frames": 1080,
+  "grid_start": 5.5,
+  "type_start": 12.5,
+  "prob_start": 15.8,
+  "grow_start": 20.5,
+  "miss_tap": 26.8,
+  "outro_start": 31.5
+}

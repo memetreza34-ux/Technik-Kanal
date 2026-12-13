@@ -1,0 +1,29 @@
+{
+  "fps": 30,
+  "total_frames": 1395,
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/thermostatventil/55-sekunden/script-fliesstext.txt",
+  "captions": "/Volumes/Mac-Projekte/Home/Technik/produktion/thermostatventil/55-sekunden/audio/captions.json",
+  "voice": "/Volumes/Mac-Projekte/Home/Technik/produktion/thermostatventil/55-sekunden/audio/voiceover.wav",
+  "highlights": {
+    "orange": ["wachs", "wärmer", "dehnt", "heißes", "fünf", "weiterheizt"],
+    "cyan": ["spiralfeder", "kühlt", "abstand", "ventil", "ventilteller"]
+  },
+  "headings": [
+    {"start": 0.3, "end": 4.8, "text": "Heizung ohne Strom?", "color": "orange"},
+    {"start": 9.2, "end": 16.5, "text": "Wachsdehnstoffelement", "color": "orange"},
+    {"start": 31.2, "end": 44.5, "text": "Stufe 3 vs. Stufe 5", "color": "cyan"}
+  ],
+  "markers": [
+    {"start": 7.8, "end": 12.6, "label": "Wachs-Zylinder", "sub": "dehnt sich bei Wärme aus", "ax": 0.44, "ay": 0.34, "dx": 0.68, "dy": 0.50, "color": "orange"},
+    {"start": 16.5, "end": 19.0, "label": "Stahlstift", "sub": "überträgt den Druck", "ax": 0.54, "ay": 0.31, "dx": 0.48, "dy": 0.50, "color": "steel"},
+    {"start": 20.6, "end": 24.8, "label": "Ventilteller", "sub": "drosselt das Heizwasser", "ax": 0.48, "ay": 0.59, "dx": 0.28, "dy": 0.50, "color": "orange"},
+    {"start": 28.4, "end": 31.0, "label": "Spiralfeder", "sub": "drückt Ventil wieder auf", "ax": 0.36, "ay": 0.34, "dx": 0.14, "dy": 0.50, "color": "cyan"},
+    {"start": 35.6, "end": 39.5, "label": "Sollwert-Abstand", "sub": "Stufe 5 = größerer Weg", "ax": 0.54, "ay": 0.31, "dx": 0.35, "dy": 0.48, "color": "cyan"}
+  ],
+  "sfx": [
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5000, "vol": 0.22},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 21200, "vol": 0.35},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 33200, "vol": 0.42},
+    {"path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 43800, "vol": 0.16}
+  ]
+}

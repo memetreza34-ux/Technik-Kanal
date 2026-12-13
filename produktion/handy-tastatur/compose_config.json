@@ -1,0 +1,79 @@
+{
+  "fps": 30,
+  "total_frames": 1100,
+  "style": "default",
+  "script": "/Volumes/T7/Technik-Ausgaben/handy-tastatur-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/handy-tastatur-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/handy-tastatur-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/handy-tastatur-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · SOFTWARE-TRICK",
+    "title": "Handy-Tastatur",
+    "sub": "Warum du dich so selten vertippst",
+    "end": 2.3,
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    {
+      "start": 6.5,
+      "end": 10.8,
+      "label": "Gleiche Tasten",
+      "sub": "Winzige Standard-Hitbox",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.48,
+      "dy": 0.56,
+      "track": "o_hitbox",
+      "color": "gold"
+    },
+    {
+      "start": 17.0,
+      "end": 23.2,
+      "label": "94 % Chance auf O",
+      "sub": "Berechnet in Millisekunden",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.30,
+      "dy": 0.42,
+      "track": "prob_bar",
+      "color": "gold"
+    },
+    {
+      "start": 24.0,
+      "end": 29.6,
+      "label": "Hitbox +260 %",
+      "sub": "Überlagert I, P, K und L",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.68,
+      "dy": 0.50,
+      "track": "o_hitbox",
+      "color": "gold"
+    },
+    {
+      "start": 29.9,
+      "end": 33.2,
+      "label": "Fast auf P getippt",
+      "sub": "Zählt trotzdem als O!",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.72,
+      "dy": 0.50,
+      "track": "tap_ring",
+      "color": "gold"
+    }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5400, "vol": 0.32 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 13550, "vol": 0.45 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 14100, "vol": 0.45 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 14650, "vol": 0.45 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 15200, "vol": 0.45 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 16650, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 23600, "vol": 0.38 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 30420, "vol": 0.55 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 30520, "vol": 0.35 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 33950, "vol": 0.32 }
+  ]
+}

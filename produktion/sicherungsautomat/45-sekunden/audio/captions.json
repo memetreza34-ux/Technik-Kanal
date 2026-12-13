@@ -1,0 +1,968 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 270,
+  "endMs": 271,
+  "timestampMs": 270,
+  "confidence": 1
+ },
+ {
+  "text": " fliegt",
+  "startMs": 290,
+  "endMs": 520,
+  "timestampMs": 405,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 630,
+  "endMs": 690,
+  "timestampMs": 660,
+  "confidence": 1
+ },
+ {
+  "text": " Sicherungskasten",
+  "startMs": 690,
+  "endMs": 1530,
+  "timestampMs": 1110,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 1640,
+  "endMs": 1760,
+  "timestampMs": 1700,
+  "confidence": 1
+ },
+ {
+  "text": " Sicherung",
+  "startMs": 1760,
+  "endMs": 2240,
+  "timestampMs": 2000,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 2240,
+  "endMs": 2330,
+  "timestampMs": 2285,
+  "confidence": 1
+ },
+ {
+  "text": " wenigen",
+  "startMs": 2330,
+  "endMs": 2640,
+  "timestampMs": 2485,
+  "confidence": 1
+ },
+ {
+  "text": " Millisekunden",
+  "startMs": 2640,
+  "endMs": 3170,
+  "timestampMs": 2905,
+  "confidence": 1
+ },
+ {
+  "text": " raus,",
+  "startMs": 3230,
+  "endMs": 3900,
+  "timestampMs": 3565,
+  "confidence": 1
+ },
+ {
+  "text": " sobald",
+  "startMs": 4070,
+  "endMs": 4330,
+  "timestampMs": 4200,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 4370,
+  "endMs": 4520,
+  "timestampMs": 4445,
+  "confidence": 1
+ },
+ {
+  "text": " Kurzschluss",
+  "startMs": 4600,
+  "endMs": 4990,
+  "timestampMs": 4795,
+  "confidence": 1
+ },
+ {
+  "text": " passiert?",
+  "startMs": 5110,
+  "endMs": 5680,
+  "timestampMs": 5395,
+  "confidence": 1
+ },
+ {
+  "text": " Eben",
+  "startMs": 5720,
+  "endMs": 5880,
+  "timestampMs": 5800,
+  "confidence": 1
+ },
+ {
+  "text": " fließt",
+  "startMs": 5880,
+  "endMs": 6230,
+  "timestampMs": 6055,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 6230,
+  "endMs": 6430,
+  "timestampMs": 6330,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 6430,
+  "endMs": 6630,
+  "timestampMs": 6530,
+  "confidence": 1
+ },
+ {
+  "text": " normal",
+  "startMs": 6630,
+  "endMs": 6930,
+  "timestampMs": 6780,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 6930,
+  "endMs": 7130,
+  "timestampMs": 7030,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 7190,
+  "endMs": 7430,
+  "timestampMs": 7310,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 7430,
+  "endMs": 7560,
+  "timestampMs": 7495,
+  "confidence": 1
+ },
+ {
+  "text": " Leitungsschutzschalter.",
+  "startMs": 7580,
+  "endMs": 8840,
+  "timestampMs": 8210,
+  "confidence": 1
+ },
+ {
+  "text": " Doch",
+  "startMs": 8900,
+  "endMs": 8970,
+  "timestampMs": 8935,
+  "confidence": 1
+ },
+ {
+  "text": " plötzlich",
+  "startMs": 9070,
+  "endMs": 9580,
+  "timestampMs": 9325,
+  "confidence": 1
+ },
+ {
+  "text": " schnappt",
+  "startMs": 9610,
+  "endMs": 10040,
+  "timestampMs": 9825,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 10040,
+  "endMs": 10200,
+  "timestampMs": 10120,
+  "confidence": 1
+ },
+ {
+  "text": " kleine",
+  "startMs": 10200,
+  "endMs": 10530,
+  "timestampMs": 10365,
+  "confidence": 1
+ },
+ {
+  "text": " Hebel",
+  "startMs": 10530,
+  "endMs": 10800,
+  "timestampMs": 10665,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 10800,
+  "endMs": 11020,
+  "timestampMs": 10910,
+  "confidence": 1
+ },
+ {
+  "text": " unten,",
+  "startMs": 11020,
+  "endMs": 11130,
+  "timestampMs": 11075,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 11320,
+  "endMs": 11450,
+  "timestampMs": 11385,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 11450,
+  "endMs": 11520,
+  "timestampMs": 11485,
+  "confidence": 1
+ },
+ {
+  "text": " Fenster",
+  "startMs": 11610,
+  "endMs": 11990,
+  "timestampMs": 11800,
+  "confidence": 1
+ },
+ {
+  "text": " springt",
+  "startMs": 11990,
+  "endMs": 12370,
+  "timestampMs": 12180,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 12370,
+  "endMs": 12530,
+  "timestampMs": 12450,
+  "confidence": 1
+ },
+ {
+  "text": " Rot",
+  "startMs": 12530,
+  "endMs": 12740,
+  "timestampMs": 12635,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 12780,
+  "endMs": 12930,
+  "timestampMs": 12855,
+  "confidence": 1
+ },
+ {
+  "text": " Grün.",
+  "startMs": 13030,
+  "endMs": 13760,
+  "timestampMs": 13395,
+  "confidence": 1
+ },
+ {
+  "text": " Dahinter",
+  "startMs": 13760,
+  "endMs": 14050,
+  "timestampMs": 13905,
+  "confidence": 1
+ },
+ {
+  "text": " steckt",
+  "startMs": 14180,
+  "endMs": 14500,
+  "timestampMs": 14340,
+  "confidence": 1
+ },
+ {
+  "text": " kein",
+  "startMs": 14500,
+  "endMs": 14710,
+  "timestampMs": 14605,
+  "confidence": 1
+ },
+ {
+  "text": " Computer,",
+  "startMs": 14710,
+  "endMs": 15220,
+  "timestampMs": 14965,
+  "confidence": 1
+ },
+ {
+  "text": " sondern",
+  "startMs": 15230,
+  "endMs": 15550,
+  "timestampMs": 15390,
+  "confidence": 1
+ },
+ {
+  "text": " clevere",
+  "startMs": 15600,
+  "endMs": 15970,
+  "timestampMs": 15785,
+  "confidence": 1
+ },
+ {
+  "text": " Mechanik.",
+  "startMs": 15970,
+  "endMs": 16400,
+  "timestampMs": 16185,
+  "confidence": 1
+ },
+ {
+  "text": " Schauen",
+  "startMs": 16650,
+  "endMs": 16910,
+  "timestampMs": 16780,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 16910,
+  "endMs": 17040,
+  "timestampMs": 16975,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 17040,
+  "endMs": 17090,
+  "timestampMs": 17065,
+  "confidence": 1
+ },
+ {
+  "text": " Innere:",
+  "startMs": 17200,
+  "endMs": 17520,
+  "timestampMs": 17360,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 17780,
+  "endMs": 17781,
+  "timestampMs": 17780,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 17800,
+  "endMs": 18080,
+  "timestampMs": 17940,
+  "confidence": 1
+ },
+ {
+  "text": " fließt",
+  "startMs": 18080,
+  "endMs": 18500,
+  "timestampMs": 18290,
+  "confidence": 1
+ },
+ {
+  "text": " hier",
+  "startMs": 18500,
+  "endMs": 18690,
+  "timestampMs": 18595,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 18750,
+  "endMs": 19040,
+  "timestampMs": 18895,
+  "confidence": 1
+ },
+ {
+  "text": " hinein,",
+  "startMs": 19040,
+  "endMs": 19480,
+  "timestampMs": 19260,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 19790,
+  "endMs": 19820,
+  "timestampMs": 19805,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 19820,
+  "endMs": 19990,
+  "timestampMs": 19905,
+  "confidence": 1
+ },
+ {
+  "text": " Schaltkontakt",
+  "startMs": 20000,
+  "endMs": 20740,
+  "timestampMs": 20370,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 20960,
+  "endMs": 20961,
+  "timestampMs": 20960,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 21050,
+  "endMs": 21320,
+  "timestampMs": 21185,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 21320,
+  "endMs": 21620,
+  "timestampMs": 21470,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 21620,
+  "endMs": 21860,
+  "timestampMs": 21740,
+  "confidence": 1
+ },
+ {
+  "text": " dicke",
+  "startMs": 21860,
+  "endMs": 22160,
+  "timestampMs": 22010,
+  "confidence": 1
+ },
+ {
+  "text": " Kupferspule.",
+  "startMs": 22210,
+  "endMs": 23190,
+  "timestampMs": 22700,
+  "confidence": 1
+ },
+ {
+  "text": " Bei",
+  "startMs": 23200,
+  "endMs": 23360,
+  "timestampMs": 23280,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 23360,
+  "endMs": 23600,
+  "timestampMs": 23480,
+  "confidence": 1
+ },
+ {
+  "text": " Kurzschluss",
+  "startMs": 23660,
+  "endMs": 24210,
+  "timestampMs": 23935,
+  "confidence": 1
+ },
+ {
+  "text": " schießt",
+  "startMs": 24230,
+  "endMs": 24630,
+  "timestampMs": 24430,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 24630,
+  "endMs": 24760,
+  "timestampMs": 24695,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 24840,
+  "endMs": 25060,
+  "timestampMs": 24950,
+  "confidence": 1
+ },
+ {
+  "text": " schlagartig",
+  "startMs": 25060,
+  "endMs": 25620,
+  "timestampMs": 25340,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 25660,
+  "endMs": 25800,
+  "timestampMs": 25730,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 25800,
+  "endMs": 25960,
+  "timestampMs": 25880,
+  "confidence": 1
+ },
+ {
+  "text": " Vielfaches",
+  "startMs": 25960,
+  "endMs": 26480,
+  "timestampMs": 26220,
+  "confidence": 1
+ },
+ {
+  "text": " hoch.",
+  "startMs": 26480,
+  "endMs": 26960,
+  "timestampMs": 26720,
+  "confidence": 1
+ },
+ {
+  "text": " Dadurch",
+  "startMs": 26980,
+  "endMs": 27360,
+  "timestampMs": 27170,
+  "confidence": 1
+ },
+ {
+  "text": " baut",
+  "startMs": 27360,
+  "endMs": 27570,
+  "timestampMs": 27465,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 27570,
+  "endMs": 27750,
+  "timestampMs": 27660,
+  "confidence": 1
+ },
+ {
+  "text": " Kupferspule",
+  "startMs": 27750,
+  "endMs": 28350,
+  "timestampMs": 28050,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 28350,
+  "endMs": 28660,
+  "timestampMs": 28505,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 28710,
+  "endMs": 28860,
+  "timestampMs": 28785,
+  "confidence": 1
+ },
+ {
+  "text": " starkes",
+  "startMs": 28860,
+  "endMs": 29240,
+  "timestampMs": 29050,
+  "confidence": 1
+ },
+ {
+  "text": " Magnetfeld",
+  "startMs": 29260,
+  "endMs": 29820,
+  "timestampMs": 29540,
+  "confidence": 1
+ },
+ {
+  "text": " auf.",
+  "startMs": 29820,
+  "endMs": 30180,
+  "timestampMs": 30000,
+  "confidence": 1
+ },
+ {
+  "text": " Es",
+  "startMs": 30310,
+  "endMs": 30380,
+  "timestampMs": 30345,
+  "confidence": 1
+ },
+ {
+  "text": " zieht",
+  "startMs": 30380,
+  "endMs": 30640,
+  "timestampMs": 30510,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 30640,
+  "endMs": 30870,
+  "timestampMs": 30755,
+  "confidence": 1
+ },
+ {
+  "text": " kleinen",
+  "startMs": 30950,
+  "endMs": 31270,
+  "timestampMs": 31110,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlbolzen",
+  "startMs": 31270,
+  "endMs": 31820,
+  "timestampMs": 31545,
+  "confidence": 1
+ },
+ {
+  "text": " blitzschnell",
+  "startMs": 31820,
+  "endMs": 32430,
+  "timestampMs": 32125,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 32430,
+  "endMs": 32620,
+  "timestampMs": 32525,
+  "confidence": 1
+ },
+ {
+  "text": " vorn.",
+  "startMs": 32620,
+  "endMs": 33210,
+  "timestampMs": 32915,
+  "confidence": 0
+ },
+ {
+  "text": " Dieser",
+  "startMs": 33210,
+  "endMs": 33500,
+  "timestampMs": 33355,
+  "confidence": 1
+ },
+ {
+  "text": " Schlaganker",
+  "startMs": 33500,
+  "endMs": 34120,
+  "timestampMs": 33810,
+  "confidence": 1
+ },
+ {
+  "text": " stößt",
+  "startMs": 34120,
+  "endMs": 34500,
+  "timestampMs": 34310,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 34500,
+  "endMs": 34670,
+  "timestampMs": 34585,
+  "confidence": 1
+ },
+ {
+  "text": " Klinke",
+  "startMs": 34670,
+  "endMs": 35000,
+  "timestampMs": 34835,
+  "confidence": 1
+ },
+ {
+  "text": " auf,",
+  "startMs": 35000,
+  "endMs": 35280,
+  "timestampMs": 35140,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 35420,
+  "endMs": 35450,
+  "timestampMs": 35435,
+  "confidence": 1
+ },
+ {
+  "text": " Hebel",
+  "startMs": 35450,
+  "endMs": 35730,
+  "timestampMs": 35590,
+  "confidence": 1
+ },
+ {
+  "text": " fällt",
+  "startMs": 35730,
+  "endMs": 36070,
+  "timestampMs": 35900,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 36070,
+  "endMs": 36240,
+  "timestampMs": 36155,
+  "confidence": 1
+ },
+ {
+  "text": " reißt",
+  "startMs": 36240,
+  "endMs": 36570,
+  "timestampMs": 36405,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 36570,
+  "endMs": 36740,
+  "timestampMs": 36655,
+  "confidence": 1
+ },
+ {
+  "text": " Kontakt",
+  "startMs": 36740,
+  "endMs": 37120,
+  "timestampMs": 36930,
+  "confidence": 1
+ },
+ {
+  "text": " weit",
+  "startMs": 37260,
+  "endMs": 37480,
+  "timestampMs": 37370,
+  "confidence": 1
+ },
+ {
+  "text": " auseinander.",
+  "startMs": 37480,
+  "endMs": 38480,
+  "timestampMs": 37980,
+  "confidence": 1
+ },
+ {
+  "text": " Weil",
+  "startMs": 38480,
+  "endMs": 38690,
+  "timestampMs": 38585,
+  "confidence": 1
+ },
+ {
+  "text": " dabei",
+  "startMs": 38690,
+  "endMs": 38950,
+  "timestampMs": 38820,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 38950,
+  "endMs": 39110,
+  "timestampMs": 39030,
+  "confidence": 1
+ },
+ {
+  "text": " heißer",
+  "startMs": 39110,
+  "endMs": 39470,
+  "timestampMs": 39290,
+  "confidence": 1
+ },
+ {
+  "text": " Lichtbogen",
+  "startMs": 39470,
+  "endMs": 39990,
+  "timestampMs": 39730,
+  "confidence": 1
+ },
+ {
+  "text": " entsteht,",
+  "startMs": 39990,
+  "endMs": 40510,
+  "timestampMs": 40250,
+  "confidence": 1
+ },
+ {
+  "text": " wandert",
+  "startMs": 40530,
+  "endMs": 40850,
+  "timestampMs": 40690,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 40930,
+  "endMs": 41000,
+  "timestampMs": 40965,
+  "confidence": 1
+ },
+ {
+  "text": " Funke",
+  "startMs": 41120,
+  "endMs": 41300,
+  "timestampMs": 41210,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 41300,
+  "endMs": 41620,
+  "timestampMs": 41460,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 41620,
+  "endMs": 41640,
+  "timestampMs": 41630,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 41740,
+  "endMs": 41880,
+  "timestampMs": 41810,
+  "confidence": 1
+ },
+ {
+  "text": " gestapelten",
+  "startMs": 41880,
+  "endMs": 42560,
+  "timestampMs": 42220,
+  "confidence": 1
+ },
+ {
+  "text": " Löschbleche.",
+  "startMs": 42560,
+  "endMs": 43510,
+  "timestampMs": 43035,
+  "confidence": 1
+ },
+ {
+  "text": " Dort",
+  "startMs": 43620,
+  "endMs": 43760,
+  "timestampMs": 43690,
+  "confidence": 1
+ },
+ {
+  "text": " zerteilt",
+  "startMs": 43760,
+  "endMs": 44160,
+  "timestampMs": 43960,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 44160,
+  "endMs": 44200,
+  "timestampMs": 44180,
+  "confidence": 1
+ },
+ {
+  "text": " sich,",
+  "startMs": 44300,
+  "endMs": 44460,
+  "timestampMs": 44380,
+  "confidence": 1
+ },
+ {
+  "text": " kühlt",
+  "startMs": 44460,
+  "endMs": 44730,
+  "timestampMs": 44595,
+  "confidence": 1
+ },
+ {
+  "text": " ab",
+  "startMs": 44860,
+  "endMs": 44861,
+  "timestampMs": 44860,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 44860,
+  "endMs": 45010,
+  "timestampMs": 44935,
+  "confidence": 1
+ },
+ {
+  "text": " erlischt.",
+  "startMs": 45010,
+  "endMs": 45640,
+  "timestampMs": 45325,
+  "confidence": 1
+ },
+ {
+  "text": " So",
+  "startMs": 45700,
+  "endMs": 45730,
+  "timestampMs": 45715,
+  "confidence": 1
+ },
+ {
+  "text": " schützt",
+  "startMs": 45730,
+  "endMs": 46080,
+  "timestampMs": 45905,
+  "confidence": 1
+ },
+ {
+  "text": " reine",
+  "startMs": 46190,
+  "endMs": 46330,
+  "timestampMs": 46260,
+  "confidence": 1
+ },
+ {
+  "text": " Physik",
+  "startMs": 46330,
+  "endMs": 46600,
+  "timestampMs": 46465,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 46600,
+  "endMs": 46850,
+  "timestampMs": 46725,
+  "confidence": 1
+ },
+ {
+  "text": " Leitungen",
+  "startMs": 46850,
+  "endMs": 47270,
+  "timestampMs": 47060,
+  "confidence": 1
+ },
+ {
+  "text": " vor",
+  "startMs": 47270,
+  "endMs": 47400,
+  "timestampMs": 47335,
+  "confidence": 1
+ },
+ {
+  "text": " Überhitzung.",
+  "startMs": 47500,
+  "endMs": 48120,
+  "timestampMs": 47810,
+  "confidence": 1
+ }
+]

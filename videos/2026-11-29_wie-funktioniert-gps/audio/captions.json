@@ -1,0 +1,6729 @@
+[
+ {
+  "text": "Du",
+  "startMs": 0,
+  "endMs": 120,
+  "timestampMs": 60,
+  "confidence": 1
+ },
+ {
+  "text": " stehst",
+  "startMs": 300,
+  "endMs": 470,
+  "timestampMs": 385,
+  "confidence": 1
+ },
+ {
+  "text": " mitten",
+  "startMs": 470,
+  "endMs": 820,
+  "timestampMs": 645,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 820,
+  "endMs": 920,
+  "timestampMs": 870,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 1050,
+  "endMs": 1160,
+  "timestampMs": 1105,
+  "confidence": 1
+ },
+ {
+  "text": " fremden",
+  "startMs": 1260,
+  "endMs": 1600,
+  "timestampMs": 1430,
+  "confidence": 1
+ },
+ {
+  "text": " Stadt,",
+  "startMs": 1690,
+  "endMs": 2050,
+  "timestampMs": 1870,
+  "confidence": 1
+ },
+ {
+  "text": " tippst",
+  "startMs": 2050,
+  "endMs": 2390,
+  "timestampMs": 2220,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 2560,
+  "endMs": 2570,
+  "timestampMs": 2565,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 2570,
+  "endMs": 2720,
+  "timestampMs": 2645,
+  "confidence": 1
+ },
+ {
+  "text": " Karte",
+  "startMs": 2790,
+  "endMs": 3020,
+  "timestampMs": 2905,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 3050,
+  "endMs": 3160,
+  "timestampMs": 3105,
+  "confidence": 1
+ },
+ {
+  "text": " deinem",
+  "startMs": 3160,
+  "endMs": 3510,
+  "timestampMs": 3335,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone,",
+  "startMs": 3510,
+  "endMs": 4140,
+  "timestampMs": 3825,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 4440,
+  "endMs": 4510,
+  "timestampMs": 4475,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 4520,
+  "endMs": 4640,
+  "timestampMs": 4580,
+  "confidence": 1
+ },
+ {
+  "text": " kleiner",
+  "startMs": 4640,
+  "endMs": 5060,
+  "timestampMs": 4850,
+  "confidence": 1
+ },
+ {
+  "text": " blauer",
+  "startMs": 5060,
+  "endMs": 5400,
+  "timestampMs": 5230,
+  "confidence": 1
+ },
+ {
+  "text": " Punkt",
+  "startMs": 5520,
+  "endMs": 5640,
+  "timestampMs": 5580,
+  "confidence": 1
+ },
+ {
+  "text": " zeigt",
+  "startMs": 5730,
+  "endMs": 6020,
+  "timestampMs": 5875,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 6020,
+  "endMs": 6200,
+  "timestampMs": 6110,
+  "confidence": 1
+ },
+ {
+  "text": " wenige",
+  "startMs": 6200,
+  "endMs": 6550,
+  "timestampMs": 6375,
+  "confidence": 1
+ },
+ {
+  "text": " Meter",
+  "startMs": 6560,
+  "endMs": 6860,
+  "timestampMs": 6710,
+  "confidence": 1
+ },
+ {
+  "text": " genau,",
+  "startMs": 6860,
+  "endMs": 7280,
+  "timestampMs": 7070,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 7330,
+  "endMs": 7400,
+  "timestampMs": 7365,
+  "confidence": 1
+ },
+ {
+  "text": " welcher",
+  "startMs": 7400,
+  "endMs": 7810,
+  "timestampMs": 7605,
+  "confidence": 1
+ },
+ {
+  "text": " Straßenecke",
+  "startMs": 7810,
+  "endMs": 8540,
+  "timestampMs": 8175,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 8540,
+  "endMs": 8660,
+  "timestampMs": 8600,
+  "confidence": 1
+ },
+ {
+  "text": " stehst.",
+  "startMs": 8660,
+  "endMs": 9150,
+  "timestampMs": 8905,
+  "confidence": 1
+ },
+ {
+  "text": " Sogar",
+  "startMs": 9340,
+  "endMs": 9560,
+  "timestampMs": 9450,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 9570,
+  "endMs": 9660,
+  "timestampMs": 9615,
+  "confidence": 1
+ },
+ {
+  "text": " Flugmodus,",
+  "startMs": 9780,
+  "endMs": 10360,
+  "timestampMs": 10070,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 10540,
+  "endMs": 10620,
+  "timestampMs": 10580,
+  "confidence": 1
+ },
+ {
+  "text": " mobiles",
+  "startMs": 10620,
+  "endMs": 11060,
+  "timestampMs": 10840,
+  "confidence": 1
+ },
+ {
+  "text": " Internet",
+  "startMs": 11060,
+  "endMs": 11560,
+  "timestampMs": 11310,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 11560,
+  "endMs": 11750,
+  "timestampMs": 11655,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 11750,
+  "endMs": 12000,
+  "timestampMs": 11875,
+  "confidence": 1
+ },
+ {
+  "text": " WLAN",
+  "startMs": 12000,
+  "endMs": 12210,
+  "timestampMs": 12105,
+  "confidence": 1
+ },
+ {
+  "text": " funktioniert",
+  "startMs": 12250,
+  "endMs": 13010,
+  "timestampMs": 12630,
+  "confidence": 1
+ },
+ {
+  "text": " diese",
+  "startMs": 13010,
+  "endMs": 13310,
+  "timestampMs": 13160,
+  "confidence": 1
+ },
+ {
+  "text": " Ortung",
+  "startMs": 13330,
+  "endMs": 13620,
+  "timestampMs": 13475,
+  "confidence": 1
+ },
+ {
+  "text": " zuverlässig.",
+  "startMs": 13720,
+  "endMs": 14740,
+  "timestampMs": 14230,
+  "confidence": 1
+ },
+ {
+  "text": " Möglich",
+  "startMs": 14750,
+  "endMs": 15120,
+  "timestampMs": 14935,
+  "confidence": 1
+ },
+ {
+  "text": " machen",
+  "startMs": 15120,
+  "endMs": 15380,
+  "timestampMs": 15250,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 15450,
+  "endMs": 15451,
+  "timestampMs": 15450,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 15550,
+  "endMs": 15760,
+  "timestampMs": 15655,
+  "confidence": 1
+ },
+ {
+  "text": " dreißig",
+  "startMs": 15760,
+  "endMs": 16080,
+  "timestampMs": 15920,
+  "confidence": 0
+ },
+ {
+  "text": " Satelliten,",
+  "startMs": 16080,
+  "endMs": 16540,
+  "timestampMs": 16310,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 16620,
+  "endMs": 16700,
+  "timestampMs": 16660,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 16750,
+  "endMs": 16840,
+  "timestampMs": 16795,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 16840,
+  "endMs": 17080,
+  "timestampMs": 16960,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzigtausend",
+  "startMs": 17080,
+  "endMs": 17930,
+  "timestampMs": 17505,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 17930,
+  "endMs": 18400,
+  "timestampMs": 18165,
+  "confidence": 1
+ },
+ {
+  "text": " Höhe",
+  "startMs": 18400,
+  "endMs": 18630,
+  "timestampMs": 18515,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 18630,
+  "endMs": 18770,
+  "timestampMs": 18700,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 18770,
+  "endMs": 19020,
+  "timestampMs": 18895,
+  "confidence": 1
+ },
+ {
+  "text": " vierzehntausend",
+  "startMs": 19020,
+  "endMs": 20040,
+  "timestampMs": 19530,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 20040,
+  "endMs": 20520,
+  "timestampMs": 20280,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 20590,
+  "endMs": 20740,
+  "timestampMs": 20665,
+  "confidence": 1
+ },
+ {
+  "text": " Stunde",
+  "startMs": 20740,
+  "endMs": 21040,
+  "timestampMs": 20890,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 21060,
+  "endMs": 21180,
+  "timestampMs": 21120,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 21180,
+  "endMs": 21340,
+  "timestampMs": 21260,
+  "confidence": 1
+ },
+ {
+  "text": " Erde",
+  "startMs": 21340,
+  "endMs": 21560,
+  "timestampMs": 21450,
+  "confidence": 1
+ },
+ {
+  "text": " rasen.",
+  "startMs": 21560,
+  "endMs": 21950,
+  "timestampMs": 21755,
+  "confidence": 1
+ },
+ {
+  "text": " Doch",
+  "startMs": 22100,
+  "endMs": 22280,
+  "timestampMs": 22190,
+  "confidence": 1
+ },
+ {
+  "text": " woher",
+  "startMs": 22280,
+  "endMs": 22550,
+  "timestampMs": 22415,
+  "confidence": 1
+ },
+ {
+  "text": " weiß",
+  "startMs": 22550,
+  "endMs": 22790,
+  "timestampMs": 22670,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 22890,
+  "endMs": 23050,
+  "timestampMs": 22970,
+  "confidence": 1
+ },
+ {
+  "text": " winziger",
+  "startMs": 23050,
+  "endMs": 23430,
+  "timestampMs": 23240,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone-Chip",
+  "startMs": 23550,
+  "endMs": 24280,
+  "timestampMs": 23915,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 24300,
+  "endMs": 24410,
+  "timestampMs": 24355,
+  "confidence": 1
+ },
+ {
+  "text": " exakt,",
+  "startMs": 24410,
+  "endMs": 24710,
+  "timestampMs": 24560,
+  "confidence": 1
+ },
+ {
+  "text": " wo",
+  "startMs": 24840,
+  "endMs": 24900,
+  "timestampMs": 24870,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 24900,
+  "endMs": 25000,
+  "timestampMs": 24950,
+  "confidence": 1
+ },
+ {
+  "text": " bist,",
+  "startMs": 25000,
+  "endMs": 25250,
+  "timestampMs": 25125,
+  "confidence": 1
+ },
+ {
+  "text": " wenn",
+  "startMs": 25560,
+  "endMs": 25561,
+  "timestampMs": 25560,
+  "confidence": 1
+ },
+ {
+  "text": " schon",
+  "startMs": 25650,
+  "endMs": 25840,
+  "timestampMs": 25745,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 25840,
+  "endMs": 26060,
+  "timestampMs": 25950,
+  "confidence": 1
+ },
+ {
+  "text": " einzige",
+  "startMs": 26060,
+  "endMs": 26580,
+  "timestampMs": 26320,
+  "confidence": 1
+ },
+ {
+  "text": " millionstel",
+  "startMs": 26580,
+  "endMs": 27140,
+  "timestampMs": 26860,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 27140,
+  "endMs": 27490,
+  "timestampMs": 27315,
+  "confidence": 1
+ },
+ {
+  "text": " Zeitfehler",
+  "startMs": 27490,
+  "endMs": 28000,
+  "timestampMs": 27745,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 28000,
+  "endMs": 28250,
+  "timestampMs": 28125,
+  "confidence": 1
+ },
+ {
+  "text": " Position",
+  "startMs": 28250,
+  "endMs": 28670,
+  "timestampMs": 28460,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 28670,
+  "endMs": 28770,
+  "timestampMs": 28720,
+  "confidence": 1
+ },
+ {
+  "text": " dreihundert",
+  "startMs": 28770,
+  "endMs": 29240,
+  "timestampMs": 29005,
+  "confidence": 0
+ },
+ {
+  "text": " Meter",
+  "startMs": 29240,
+  "endMs": 29500,
+  "timestampMs": 29370,
+  "confidence": 1
+ },
+ {
+  "text": " verschieben",
+  "startMs": 29500,
+  "endMs": 30070,
+  "timestampMs": 29785,
+  "confidence": 1
+ },
+ {
+  "text": " würde?",
+  "startMs": 30070,
+  "endMs": 30620,
+  "timestampMs": 30345,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 30720,
+  "endMs": 30780,
+  "timestampMs": 30750,
+  "confidence": 1
+ },
+ {
+  "text": " Antwort",
+  "startMs": 31040,
+  "endMs": 31120,
+  "timestampMs": 31080,
+  "confidence": 1
+ },
+ {
+  "text": " verbindet",
+  "startMs": 31160,
+  "endMs": 31640,
+  "timestampMs": 31400,
+  "confidence": 1
+ },
+ {
+  "text": " Atomuhren",
+  "startMs": 31640,
+  "endMs": 32050,
+  "timestampMs": 31845,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 32130,
+  "endMs": 32200,
+  "timestampMs": 32165,
+  "confidence": 1
+ },
+ {
+  "text": " Weltraum",
+  "startMs": 32200,
+  "endMs": 32610,
+  "timestampMs": 32405,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 32620,
+  "endMs": 32780,
+  "timestampMs": 32700,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 32780,
+  "endMs": 33050,
+  "timestampMs": 32915,
+  "confidence": 1
+ },
+ {
+  "text": " überraschenden",
+  "startMs": 33050,
+  "endMs": 33940,
+  "timestampMs": 33495,
+  "confidence": 1
+ },
+ {
+  "text": " Trick",
+  "startMs": 33940,
+  "endMs": 34330,
+  "timestampMs": 34135,
+  "confidence": 1
+ },
+ {
+  "text": " bei",
+  "startMs": 34390,
+  "endMs": 34460,
+  "timestampMs": 34425,
+  "confidence": 1
+ },
+ {
+  "text": " deinem",
+  "startMs": 34460,
+  "endMs": 34680,
+  "timestampMs": 34570,
+  "confidence": 1
+ },
+ {
+  "text": " Handy",
+  "startMs": 34680,
+  "endMs": 34920,
+  "timestampMs": 34800,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 34920,
+  "endMs": 35050,
+  "timestampMs": 34985,
+  "confidence": 1
+ },
+ {
+  "text": " sogar",
+  "startMs": 35060,
+  "endMs": 35300,
+  "timestampMs": 35180,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 35300,
+  "endMs": 35440,
+  "timestampMs": 35370,
+  "confidence": 1
+ },
+ {
+  "text": " Einsteins",
+  "startMs": 35440,
+  "endMs": 35860,
+  "timestampMs": 35650,
+  "confidence": 1
+ },
+ {
+  "text": " Relativitätstheorie.",
+  "startMs": 35860,
+  "endMs": 36950,
+  "timestampMs": 36405,
+  "confidence": 1
+ },
+ {
+  "text": " Bevor",
+  "startMs": 37190,
+  "endMs": 37390,
+  "timestampMs": 37290,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 37390,
+  "endMs": 37590,
+  "timestampMs": 37490,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 37590,
+  "endMs": 37790,
+  "timestampMs": 37690,
+  "confidence": 1
+ },
+ {
+  "text": " All",
+  "startMs": 37980,
+  "endMs": 37990,
+  "timestampMs": 37985,
+  "confidence": 1
+ },
+ {
+  "text": " fliegen,",
+  "startMs": 37990,
+  "endMs": 38590,
+  "timestampMs": 38290,
+  "confidence": 1
+ },
+ {
+  "text": " räumen",
+  "startMs": 38590,
+  "endMs": 39050,
+  "timestampMs": 38820,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 39050,
+  "endMs": 39060,
+  "timestampMs": 39055,
+  "confidence": 1
+ },
+ {
+  "text": " zuerst",
+  "startMs": 39310,
+  "endMs": 39660,
+  "timestampMs": 39485,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 39660,
+  "endMs": 39850,
+  "timestampMs": 39755,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 39850,
+  "endMs": 40030,
+  "timestampMs": 39940,
+  "confidence": 1
+ },
+ {
+  "text": " größten",
+  "startMs": 40120,
+  "endMs": 40550,
+  "timestampMs": 40335,
+  "confidence": 1
+ },
+ {
+  "text": " Irrtum",
+  "startMs": 40660,
+  "endMs": 41060,
+  "timestampMs": 40860,
+  "confidence": 1
+ },
+ {
+  "text": " auf:",
+  "startMs": 41060,
+  "endMs": 41660,
+  "timestampMs": 41360,
+  "confidence": 1
+ },
+ {
+  "text": " Dein",
+  "startMs": 41680,
+  "endMs": 41800,
+  "timestampMs": 41740,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone",
+  "startMs": 41890,
+  "endMs": 42480,
+  "timestampMs": 42185,
+  "confidence": 1
+ },
+ {
+  "text": " funkt",
+  "startMs": 42480,
+  "endMs": 42770,
+  "timestampMs": 42625,
+  "confidence": 1
+ },
+ {
+  "text": " beim",
+  "startMs": 42770,
+  "endMs": 43010,
+  "timestampMs": 42890,
+  "confidence": 1
+ },
+ {
+  "text": " GPS",
+  "startMs": 43010,
+  "endMs": 43180,
+  "timestampMs": 43095,
+  "confidence": 1
+ },
+ {
+  "text": " niemals",
+  "startMs": 43300,
+  "endMs": 43600,
+  "timestampMs": 43450,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 43600,
+  "endMs": 43660,
+  "timestampMs": 43630,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 43830,
+  "endMs": 43900,
+  "timestampMs": 43865,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 43900,
+  "endMs": 44480,
+  "timestampMs": 44190,
+  "confidence": 1
+ },
+ {
+  "text": " hinauf.",
+  "startMs": 44480,
+  "endMs": 45070,
+  "timestampMs": 44775,
+  "confidence": 1
+ },
+ {
+  "text": " Es",
+  "startMs": 45120,
+  "endMs": 45180,
+  "timestampMs": 45150,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 45260,
+  "endMs": 45410,
+  "timestampMs": 45335,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 45410,
+  "endMs": 45610,
+  "timestampMs": 45510,
+  "confidence": 1
+ },
+ {
+  "text": " reiner",
+  "startMs": 45610,
+  "endMs": 45920,
+  "timestampMs": 45765,
+  "confidence": 1
+ },
+ {
+  "text": " Empfänger,",
+  "startMs": 46010,
+  "endMs": 46800,
+  "timestampMs": 46405,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 46800,
+  "endMs": 47130,
+  "timestampMs": 46965,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 47130,
+  "endMs": 47310,
+  "timestampMs": 47220,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 47330,
+  "endMs": 47510,
+  "timestampMs": 47420,
+  "confidence": 1
+ },
+ {
+  "text": " klassisches",
+  "startMs": 47530,
+  "endMs": 48250,
+  "timestampMs": 47890,
+  "confidence": 1
+ },
+ {
+  "text": " Autoradio.",
+  "startMs": 48250,
+  "endMs": 49140,
+  "timestampMs": 48695,
+  "confidence": 1
+ },
+ {
+  "text": " Genau",
+  "startMs": 49140,
+  "endMs": 49380,
+  "timestampMs": 49260,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 49420,
+  "endMs": 49710,
+  "timestampMs": 49565,
+  "confidence": 1
+ },
+ {
+  "text": " funktioniert",
+  "startMs": 49830,
+  "endMs": 50480,
+  "timestampMs": 50155,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 50560,
+  "endMs": 50660,
+  "timestampMs": 50610,
+  "confidence": 1
+ },
+ {
+  "text": " Ortung",
+  "startMs": 50690,
+  "endMs": 51010,
+  "timestampMs": 50850,
+  "confidence": 1
+ },
+ {
+  "text": " auch",
+  "startMs": 51080,
+  "endMs": 51240,
+  "timestampMs": 51160,
+  "confidence": 1
+ },
+ {
+  "text": " mitten",
+  "startMs": 51310,
+  "endMs": 51590,
+  "timestampMs": 51450,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 51590,
+  "endMs": 51760,
+  "timestampMs": 51675,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 51760,
+  "endMs": 51910,
+  "timestampMs": 51835,
+  "confidence": 1
+ },
+ {
+  "text": " Ozean",
+  "startMs": 51980,
+  "endMs": 52200,
+  "timestampMs": 52090,
+  "confidence": 1
+ },
+ {
+  "text": " oder",
+  "startMs": 52200,
+  "endMs": 52330,
+  "timestampMs": 52265,
+  "confidence": 1
+ },
+ {
+  "text": " tief",
+  "startMs": 52450,
+  "endMs": 52610,
+  "timestampMs": 52530,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 52680,
+  "endMs": 52770,
+  "timestampMs": 52725,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 52770,
+  "endMs": 52930,
+  "timestampMs": 52850,
+  "confidence": 1
+ },
+ {
+  "text": " Bergen",
+  "startMs": 52940,
+  "endMs": 53210,
+  "timestampMs": 53075,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 53400,
+  "endMs": 53670,
+  "timestampMs": 53535,
+  "confidence": 1
+ },
+ {
+  "text": " jedes",
+  "startMs": 53720,
+  "endMs": 54070,
+  "timestampMs": 53895,
+  "confidence": 1
+ },
+ {
+  "text": " Mobilfunknetz.",
+  "startMs": 54070,
+  "endMs": 55300,
+  "timestampMs": 54685,
+  "confidence": 1
+ },
+ {
+  "text": " Stattdessen",
+  "startMs": 55350,
+  "endMs": 55990,
+  "timestampMs": 55670,
+  "confidence": 1
+ },
+ {
+  "text": " senden",
+  "startMs": 56030,
+  "endMs": 56400,
+  "timestampMs": 56215,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 56400,
+  "endMs": 56580,
+  "timestampMs": 56490,
+  "confidence": 1
+ },
+ {
+  "text": " GPS-Satelliten",
+  "startMs": 56620,
+  "endMs": 57470,
+  "timestampMs": 57045,
+  "confidence": 1
+ },
+ {
+  "text": " ununterbrochen",
+  "startMs": 57470,
+  "endMs": 58350,
+  "timestampMs": 57910,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 58350,
+  "endMs": 58600,
+  "timestampMs": 58475,
+  "confidence": 1
+ },
+ {
+  "text": " einfache",
+  "startMs": 58600,
+  "endMs": 59050,
+  "timestampMs": 58825,
+  "confidence": 1
+ },
+ {
+  "text": " Informationen",
+  "startMs": 59120,
+  "endMs": 59930,
+  "timestampMs": 59525,
+  "confidence": 1
+ },
+ {
+  "text": " Richtung",
+  "startMs": 59930,
+  "endMs": 60400,
+  "timestampMs": 60165,
+  "confidence": 1
+ },
+ {
+  "text": " Erde:",
+  "startMs": 60400,
+  "endMs": 61000,
+  "timestampMs": 60700,
+  "confidence": 1
+ },
+ {
+  "text": " „Wo",
+  "startMs": 61000,
+  "endMs": 61060,
+  "timestampMs": 61030,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 61190,
+  "endMs": 61350,
+  "timestampMs": 61270,
+  "confidence": 1
+ },
+ {
+  "text": " befinde",
+  "startMs": 61350,
+  "endMs": 61700,
+  "timestampMs": 61525,
+  "confidence": 1
+ },
+ {
+  "text": " ich",
+  "startMs": 61700,
+  "endMs": 61770,
+  "timestampMs": 61735,
+  "confidence": 1
+ },
+ {
+  "text": " mich",
+  "startMs": 61870,
+  "endMs": 62050,
+  "timestampMs": 61960,
+  "confidence": 1
+ },
+ {
+  "text": " gerade",
+  "startMs": 62050,
+  "endMs": 62350,
+  "timestampMs": 62200,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 62350,
+  "endMs": 62500,
+  "timestampMs": 62425,
+  "confidence": 1
+ },
+ {
+  "text": " meiner",
+  "startMs": 62500,
+  "endMs": 62800,
+  "timestampMs": 62650,
+  "confidence": 1
+ },
+ {
+  "text": " Bahn?“",
+  "startMs": 62800,
+  "endMs": 63220,
+  "timestampMs": 63010,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 63220,
+  "endMs": 63221,
+  "timestampMs": 63220,
+  "confidence": 0
+ },
+ {
+  "text": " und:",
+  "startMs": 63220,
+  "endMs": 64040,
+  "timestampMs": 63630,
+  "confidence": 1
+ },
+ {
+  "text": " „Wie",
+  "startMs": 64370,
+  "endMs": 64430,
+  "timestampMs": 64400,
+  "confidence": 1
+ },
+ {
+  "text": " spät",
+  "startMs": 64570,
+  "endMs": 64780,
+  "timestampMs": 64675,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 64780,
+  "endMs": 64990,
+  "timestampMs": 64885,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 64990,
+  "endMs": 65120,
+  "timestampMs": 65055,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 65130,
+  "endMs": 65330,
+  "timestampMs": 65230,
+  "confidence": 1
+ },
+ {
+  "text": " meiner",
+  "startMs": 65370,
+  "endMs": 65750,
+  "timestampMs": 65560,
+  "confidence": 1
+ },
+ {
+  "text": " Atomuhr",
+  "startMs": 65760,
+  "endMs": 66250,
+  "timestampMs": 66005,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 66450,
+  "endMs": 66600,
+  "timestampMs": 66525,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 66600,
+  "endMs": 66810,
+  "timestampMs": 66705,
+  "confidence": 1
+ },
+ {
+  "text": " Nanosekunde",
+  "startMs": 66810,
+  "endMs": 67580,
+  "timestampMs": 67195,
+  "confidence": 1
+ },
+ {
+  "text": " genau?“",
+  "startMs": 67580,
+  "endMs": 68160,
+  "timestampMs": 67870,
+  "confidence": 1
+ },
+ {
+  "text": " Dieses",
+  "startMs": 68230,
+  "endMs": 68440,
+  "timestampMs": 68335,
+  "confidence": 1
+ },
+ {
+  "text": " Funksignal",
+  "startMs": 68580,
+  "endMs": 69070,
+  "timestampMs": 68825,
+  "confidence": 1
+ },
+ {
+  "text": " reist",
+  "startMs": 69070,
+  "endMs": 69410,
+  "timestampMs": 69240,
+  "confidence": 0
+ },
+ {
+  "text": " auf",
+  "startMs": 69410,
+  "endMs": 69560,
+  "timestampMs": 69485,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 69630,
+  "endMs": 69700,
+  "timestampMs": 69665,
+  "confidence": 1
+ },
+ {
+  "text": " festen",
+  "startMs": 69780,
+  "endMs": 70030,
+  "timestampMs": 69905,
+  "confidence": 1
+ },
+ {
+  "text": " Frequenz",
+  "startMs": 70140,
+  "endMs": 70540,
+  "timestampMs": 70340,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 70540,
+  "endMs": 70580,
+  "timestampMs": 70560,
+  "confidence": 1
+ },
+ {
+  "text": " 1.575,42",
+  "startMs": 70580,
+  "endMs": 72850,
+  "timestampMs": 71715,
+  "confidence": 0
+ },
+ {
+  "text": " Megahertz",
+  "startMs": 72850,
+  "endMs": 75120,
+  "timestampMs": 73985,
+  "confidence": 0
+ },
+ {
+  "text": " mit",
+  "startMs": 75120,
+  "endMs": 75180,
+  "timestampMs": 75150,
+  "confidence": 1
+ },
+ {
+  "text": " Lichtgeschwindigkeit",
+  "startMs": 75180,
+  "endMs": 76120,
+  "timestampMs": 75650,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 76200,
+  "endMs": 76390,
+  "timestampMs": 76295,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 76390,
+  "endMs": 76540,
+  "timestampMs": 76465,
+  "confidence": 1
+ },
+ {
+  "text": " Vakuum",
+  "startMs": 76540,
+  "endMs": 76940,
+  "timestampMs": 76740,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 76940,
+  "endMs": 76941,
+  "timestampMs": 76940,
+  "confidence": 0
+ },
+ {
+  "text": " also",
+  "startMs": 76940,
+  "endMs": 76941,
+  "timestampMs": 76940,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 77270,
+  "endMs": 77290,
+  "timestampMs": 77280,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 77290,
+  "endMs": 77490,
+  "timestampMs": 77390,
+  "confidence": 1
+ },
+ {
+  "text": " dreihunderttausend",
+  "startMs": 77490,
+  "endMs": 78540,
+  "timestampMs": 78015,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 78540,
+  "endMs": 79030,
+  "timestampMs": 78785,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 79040,
+  "endMs": 79190,
+  "timestampMs": 79115,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde.",
+  "startMs": 79190,
+  "endMs": 79620,
+  "timestampMs": 79405,
+  "confidence": 1
+ },
+ {
+  "text": " Aber",
+  "startMs": 79970,
+  "endMs": 79971,
+  "timestampMs": 79970,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 79970,
+  "endMs": 80170,
+  "timestampMs": 80070,
+  "confidence": 1
+ },
+ {
+  "text": " wird",
+  "startMs": 80440,
+  "endMs": 80441,
+  "timestampMs": 80440,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 80640,
+  "endMs": 80641,
+  "timestampMs": 80640,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 80820,
+  "endMs": 80970,
+  "timestampMs": 80895,
+  "confidence": 1
+ },
+ {
+  "text": " gesendeten",
+  "startMs": 80970,
+  "endMs": 81620,
+  "timestampMs": 81295,
+  "confidence": 1
+ },
+ {
+  "text": " Uhrzeit",
+  "startMs": 81660,
+  "endMs": 82110,
+  "timestampMs": 81885,
+  "confidence": 1
+ },
+ {
+  "text": " bitte",
+  "startMs": 82110,
+  "endMs": 82440,
+  "timestampMs": 82275,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 82440,
+  "endMs": 82710,
+  "timestampMs": 82575,
+  "confidence": 1
+ },
+ {
+  "text": " präzise",
+  "startMs": 82710,
+  "endMs": 83200,
+  "timestampMs": 82955,
+  "confidence": 1
+ },
+ {
+  "text": " Entfernung?",
+  "startMs": 83250,
+  "endMs": 84170,
+  "timestampMs": 83710,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 84180,
+  "endMs": 84181,
+  "timestampMs": 84180,
+  "confidence": 1
+ },
+ {
+  "text": " Prinzip",
+  "startMs": 84650,
+  "endMs": 84760,
+  "timestampMs": 84705,
+  "confidence": 1
+ },
+ {
+  "text": " kennst",
+  "startMs": 84840,
+  "endMs": 85100,
+  "timestampMs": 84970,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 85100,
+  "endMs": 85170,
+  "timestampMs": 85135,
+  "confidence": 1
+ },
+ {
+  "text": " bereits",
+  "startMs": 85290,
+  "endMs": 85620,
+  "timestampMs": 85455,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 85620,
+  "endMs": 85790,
+  "timestampMs": 85705,
+  "confidence": 1
+ },
+ {
+  "text": " jedem",
+  "startMs": 85790,
+  "endMs": 86080,
+  "timestampMs": 85935,
+  "confidence": 1
+ },
+ {
+  "text": " Sommergewitter:",
+  "startMs": 86080,
+  "endMs": 87090,
+  "timestampMs": 86585,
+  "confidence": 1
+ },
+ {
+  "text": " Siehst",
+  "startMs": 87340,
+  "endMs": 87540,
+  "timestampMs": 87440,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 87540,
+  "endMs": 87620,
+  "timestampMs": 87580,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 87780,
+  "endMs": 87870,
+  "timestampMs": 87825,
+  "confidence": 1
+ },
+ {
+  "text": " Blitz",
+  "startMs": 87870,
+  "endMs": 88200,
+  "timestampMs": 88035,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 88200,
+  "endMs": 88400,
+  "timestampMs": 88300,
+  "confidence": 1
+ },
+ {
+  "text": " zählst",
+  "startMs": 88400,
+  "endMs": 88780,
+  "timestampMs": 88590,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 88910,
+  "endMs": 89040,
+  "timestampMs": 88975,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunden",
+  "startMs": 89180,
+  "endMs": 89580,
+  "timestampMs": 89380,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 89630,
+  "endMs": 89790,
+  "timestampMs": 89710,
+  "confidence": 1
+ },
+ {
+  "text": " zum",
+  "startMs": 89790,
+  "endMs": 89990,
+  "timestampMs": 89890,
+  "confidence": 1
+ },
+ {
+  "text": " Donner,",
+  "startMs": 89990,
+  "endMs": 90620,
+  "timestampMs": 90305,
+  "confidence": 1
+ },
+ {
+  "text": " weißt",
+  "startMs": 90670,
+  "endMs": 90980,
+  "timestampMs": 90825,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 90980,
+  "endMs": 91050,
+  "timestampMs": 91015,
+  "confidence": 1
+ },
+ {
+  "text": " sofort,",
+  "startMs": 91170,
+  "endMs": 91620,
+  "timestampMs": 91395,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 91620,
+  "endMs": 91730,
+  "timestampMs": 91675,
+  "confidence": 1
+ },
+ {
+  "text": " weit",
+  "startMs": 91770,
+  "endMs": 91900,
+  "timestampMs": 91835,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 91900,
+  "endMs": 92040,
+  "timestampMs": 91970,
+  "confidence": 1
+ },
+ {
+  "text": " Gewitter",
+  "startMs": 92050,
+  "endMs": 92460,
+  "timestampMs": 92255,
+  "confidence": 1
+ },
+ {
+  "text": " entfernt",
+  "startMs": 92460,
+  "endMs": 92870,
+  "timestampMs": 92665,
+  "confidence": 1
+ },
+ {
+  "text": " ist.",
+  "startMs": 92870,
+  "endMs": 93220,
+  "timestampMs": 93045,
+  "confidence": 1
+ },
+ {
+  "text": " Bei",
+  "startMs": 93220,
+  "endMs": 93380,
+  "timestampMs": 93300,
+  "confidence": 1
+ },
+ {
+  "text": " GPS",
+  "startMs": 93380,
+  "endMs": 93540,
+  "timestampMs": 93460,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 93540,
+  "endMs": 93660,
+  "timestampMs": 93600,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 93740,
+  "endMs": 93790,
+  "timestampMs": 93765,
+  "confidence": 1
+ },
+ {
+  "text": " Funksignal",
+  "startMs": 93880,
+  "endMs": 94360,
+  "timestampMs": 94120,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 94410,
+  "endMs": 94680,
+  "timestampMs": 94545,
+  "confidence": 1
+ },
+ {
+  "text": " dieser",
+  "startMs": 94680,
+  "endMs": 95000,
+  "timestampMs": 94840,
+  "confidence": 1
+ },
+ {
+  "text": " Blitz,",
+  "startMs": 95000,
+  "endMs": 95380,
+  "timestampMs": 95190,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 95380,
+  "endMs": 95550,
+  "timestampMs": 95465,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 95550,
+  "endMs": 95650,
+  "timestampMs": 95600,
+  "confidence": 1
+ },
+ {
+  "text": " viel",
+  "startMs": 95890,
+  "endMs": 95990,
+  "timestampMs": 95940,
+  "confidence": 1
+ },
+ {
+  "text": " schneller.",
+  "startMs": 95990,
+  "endMs": 96740,
+  "timestampMs": 96365,
+  "confidence": 1
+ },
+ {
+  "text": " Dein",
+  "startMs": 96930,
+  "endMs": 97080,
+  "timestampMs": 97005,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone",
+  "startMs": 97410,
+  "endMs": 97790,
+  "timestampMs": 97600,
+  "confidence": 1
+ },
+ {
+  "text": " liest",
+  "startMs": 97860,
+  "endMs": 98210,
+  "timestampMs": 98035,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 98210,
+  "endMs": 98430,
+  "timestampMs": 98320,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 98430,
+  "endMs": 98560,
+  "timestampMs": 98495,
+  "confidence": 1
+ },
+ {
+  "text": " empfangenen",
+  "startMs": 98560,
+  "endMs": 99390,
+  "timestampMs": 98975,
+  "confidence": 0
+ },
+ {
+  "text": " Datenpaket,",
+  "startMs": 99390,
+  "endMs": 100240,
+  "timestampMs": 99815,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 100310,
+  "endMs": 100390,
+  "timestampMs": 100350,
+  "confidence": 1
+ },
+ {
+  "text": " welcher",
+  "startMs": 100570,
+  "endMs": 100960,
+  "timestampMs": 100765,
+  "confidence": 1
+ },
+ {
+  "text": " exakten",
+  "startMs": 100960,
+  "endMs": 101480,
+  "timestampMs": 101220,
+  "confidence": 1
+ },
+ {
+  "text": " Uhrzeit",
+  "startMs": 101480,
+  "endMs": 102000,
+  "timestampMs": 101740,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 102000,
+  "endMs": 102340,
+  "timestampMs": 102170,
+  "confidence": 1
+ },
+ {
+  "text": " Satellit",
+  "startMs": 102340,
+  "endMs": 102620,
+  "timestampMs": 102480,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 102620,
+  "endMs": 102730,
+  "timestampMs": 102675,
+  "confidence": 1
+ },
+ {
+  "text": " Signal",
+  "startMs": 102740,
+  "endMs": 103000,
+  "timestampMs": 102870,
+  "confidence": 1
+ },
+ {
+  "text": " abgeschickt",
+  "startMs": 103000,
+  "endMs": 103350,
+  "timestampMs": 103175,
+  "confidence": 1
+ },
+ {
+  "text": " hat,",
+  "startMs": 103490,
+  "endMs": 103610,
+  "timestampMs": 103550,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 103700,
+  "endMs": 103740,
+  "timestampMs": 103720,
+  "confidence": 1
+ },
+ {
+  "text": " vergleicht",
+  "startMs": 103740,
+  "endMs": 104130,
+  "timestampMs": 103935,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 104260,
+  "endMs": 104290,
+  "timestampMs": 104275,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 104290,
+  "endMs": 104390,
+  "timestampMs": 104340,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 104440,
+  "endMs": 104550,
+  "timestampMs": 104495,
+  "confidence": 1
+ },
+ {
+  "text": " Ankunftszeit.",
+  "startMs": 104550,
+  "endMs": 105060,
+  "timestampMs": 104805,
+  "confidence": 1
+ },
+ {
+  "text": " Braucht",
+  "startMs": 105350,
+  "endMs": 105700,
+  "timestampMs": 105525,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 105700,
+  "endMs": 105870,
+  "timestampMs": 105785,
+  "confidence": 1
+ },
+ {
+  "text": " Signal",
+  "startMs": 105870,
+  "endMs": 106220,
+  "timestampMs": 106045,
+  "confidence": 1
+ },
+ {
+  "text": " beispielsweise",
+  "startMs": 106220,
+  "endMs": 107040,
+  "timestampMs": 106630,
+  "confidence": 1
+ },
+ {
+  "text": " siebenundsechzig",
+  "startMs": 107040,
+  "endMs": 107430,
+  "timestampMs": 107235,
+  "confidence": 0
+ },
+ {
+  "text": " Millisekunden",
+  "startMs": 107430,
+  "endMs": 108080,
+  "timestampMs": 107755,
+  "confidence": 1
+ },
+ {
+  "text": " vom",
+  "startMs": 108190,
+  "endMs": 108300,
+  "timestampMs": 108245,
+  "confidence": 1
+ },
+ {
+  "text": " Orbit",
+  "startMs": 108370,
+  "endMs": 108580,
+  "timestampMs": 108475,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 108580,
+  "endMs": 108750,
+  "timestampMs": 108665,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 108750,
+  "endMs": 108810,
+  "timestampMs": 108780,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 108870,
+  "endMs": 109150,
+  "timestampMs": 109010,
+  "confidence": 1
+ },
+ {
+  "text": " Hand,",
+  "startMs": 109150,
+  "endMs": 109490,
+  "timestampMs": 109320,
+  "confidence": 1
+ },
+ {
+  "text": " multipliziert",
+  "startMs": 109770,
+  "endMs": 110350,
+  "timestampMs": 110060,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 110430,
+  "endMs": 110500,
+  "timestampMs": 110465,
+  "confidence": 1
+ },
+ {
+  "text": " Chip",
+  "startMs": 110550,
+  "endMs": 110680,
+  "timestampMs": 110615,
+  "confidence": 1
+ },
+ {
+  "text": " diese",
+  "startMs": 110810,
+  "endMs": 111020,
+  "timestampMs": 110915,
+  "confidence": 1
+ },
+ {
+  "text": " Laufzeit",
+  "startMs": 111020,
+  "endMs": 111440,
+  "timestampMs": 111230,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 111440,
+  "endMs": 111600,
+  "timestampMs": 111520,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 111600,
+  "endMs": 111760,
+  "timestampMs": 111680,
+  "confidence": 1
+ },
+ {
+  "text": " Lichtgeschwindigkeit",
+  "startMs": 111760,
+  "endMs": 112830,
+  "timestampMs": 112295,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 112830,
+  "endMs": 112831,
+  "timestampMs": 112830,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 112830,
+  "endMs": 112990,
+  "timestampMs": 112910,
+  "confidence": 1
+ },
+ {
+  "text": " kennt",
+  "startMs": 112990,
+  "endMs": 113250,
+  "timestampMs": 113120,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 113260,
+  "endMs": 113540,
+  "timestampMs": 113400,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 113610,
+  "endMs": 113740,
+  "timestampMs": 113675,
+  "confidence": 1
+ },
+ {
+  "text": " exakte",
+  "startMs": 113740,
+  "endMs": 113950,
+  "timestampMs": 113845,
+  "confidence": 1
+ },
+ {
+  "text": " Distanz",
+  "startMs": 114060,
+  "endMs": 114430,
+  "timestampMs": 114245,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 114430,
+  "endMs": 114480,
+  "timestampMs": 114455,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 114600,
+  "endMs": 114880,
+  "timestampMs": 114740,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzigtausendzweihundert",
+  "startMs": 114880,
+  "endMs": 115850,
+  "timestampMs": 115365,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern.",
+  "startMs": 115850,
+  "endMs": 116470,
+  "timestampMs": 116160,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 116730,
+  "endMs": 116731,
+  "timestampMs": 116730,
+  "confidence": 1
+ },
+ {
+  "text": " klingt",
+  "startMs": 116750,
+  "endMs": 117110,
+  "timestampMs": 116930,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 117170,
+  "endMs": 117300,
+  "timestampMs": 117235,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 117300,
+  "endMs": 117450,
+  "timestampMs": 117375,
+  "confidence": 1
+ },
+ {
+  "text": " Papier",
+  "startMs": 117540,
+  "endMs": 117820,
+  "timestampMs": 117680,
+  "confidence": 1
+ },
+ {
+  "text": " simpel",
+  "startMs": 117890,
+  "endMs": 118360,
+  "timestampMs": 118125,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 118360,
+  "endMs": 118380,
+  "timestampMs": 118370,
+  "confidence": 0
+ },
+ {
+  "text": " bis",
+  "startMs": 118380,
+  "endMs": 118480,
+  "timestampMs": 118430,
+  "confidence": 1
+ },
+ {
+  "text": " man",
+  "startMs": 118760,
+  "endMs": 118761,
+  "timestampMs": 118760,
+  "confidence": 1
+ },
+ {
+  "text": " nachrechnet,",
+  "startMs": 118770,
+  "endMs": 119550,
+  "timestampMs": 119160,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 119660,
+  "endMs": 119790,
+  "timestampMs": 119725,
+  "confidence": 1
+ },
+ {
+  "text": " gnadenlos",
+  "startMs": 119790,
+  "endMs": 120360,
+  "timestampMs": 120075,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 120360,
+  "endMs": 120560,
+  "timestampMs": 120460,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 120680,
+  "endMs": 120870,
+  "timestampMs": 120775,
+  "confidence": 1
+ },
+ {
+  "text": " Uhren",
+  "startMs": 120870,
+  "endMs": 121300,
+  "timestampMs": 121085,
+  "confidence": 1
+ },
+ {
+  "text": " dafür",
+  "startMs": 121300,
+  "endMs": 121910,
+  "timestampMs": 121605,
+  "confidence": 1
+ },
+ {
+  "text": " laufen",
+  "startMs": 121910,
+  "endMs": 122090,
+  "timestampMs": 122000,
+  "confidence": 1
+ },
+ {
+  "text": " müssen.",
+  "startMs": 123130,
+  "endMs": 123520,
+  "timestampMs": 123325,
+  "confidence": 1
+ },
+ {
+  "text": " Licht",
+  "startMs": 123640,
+  "endMs": 123750,
+  "timestampMs": 123695,
+  "confidence": 1
+ },
+ {
+  "text": " legt",
+  "startMs": 123830,
+  "endMs": 123990,
+  "timestampMs": 123910,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 123990,
+  "endMs": 124080,
+  "timestampMs": 124035,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 124080,
+  "endMs": 124310,
+  "timestampMs": 124195,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 124310,
+  "endMs": 124660,
+  "timestampMs": 124485,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 124700,
+  "endMs": 124940,
+  "timestampMs": 124820,
+  "confidence": 1
+ },
+ {
+  "text": " fast",
+  "startMs": 125020,
+  "endMs": 125140,
+  "timestampMs": 125080,
+  "confidence": 1
+ },
+ {
+  "text": " dreihunderttausend",
+  "startMs": 125140,
+  "endMs": 126200,
+  "timestampMs": 125670,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometer",
+  "startMs": 126200,
+  "endMs": 126520,
+  "timestampMs": 126360,
+  "confidence": 1
+ },
+ {
+  "text": " zurück.",
+  "startMs": 126570,
+  "endMs": 126890,
+  "timestampMs": 126730,
+  "confidence": 1
+ },
+ {
+  "text": " In",
+  "startMs": 127160,
+  "endMs": 127220,
+  "timestampMs": 127190,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 127410,
+  "endMs": 127520,
+  "timestampMs": 127465,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 127520,
+  "endMs": 128000,
+  "timestampMs": 127760,
+  "confidence": 1
+ },
+ {
+  "text": " millionstel",
+  "startMs": 128000,
+  "endMs": 128820,
+  "timestampMs": 128410,
+  "confidence": 0
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 128820,
+  "endMs": 129330,
+  "timestampMs": 129075,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 129330,
+  "endMs": 129331,
+  "timestampMs": 129330,
+  "confidence": 0
+ },
+ {
+  "text": " einer",
+  "startMs": 129330,
+  "endMs": 129430,
+  "timestampMs": 129380,
+  "confidence": 1
+ },
+ {
+  "text": " Mikrosekunde",
+  "startMs": 129680,
+  "endMs": 130470,
+  "timestampMs": 130075,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 130470,
+  "endMs": 130471,
+  "timestampMs": 130470,
+  "confidence": 0
+ },
+ {
+  "text": " fliegt",
+  "startMs": 130470,
+  "endMs": 130770,
+  "timestampMs": 130620,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 130930,
+  "endMs": 131010,
+  "timestampMs": 130970,
+  "confidence": 1
+ },
+ {
+  "text": " Signal",
+  "startMs": 131010,
+  "endMs": 131360,
+  "timestampMs": 131185,
+  "confidence": 1
+ },
+ {
+  "text": " immerhin",
+  "startMs": 131380,
+  "endMs": 131980,
+  "timestampMs": 131680,
+  "confidence": 1
+ },
+ {
+  "text": " dreihundert",
+  "startMs": 131980,
+  "endMs": 132520,
+  "timestampMs": 132250,
+  "confidence": 0
+ },
+ {
+  "text": " Meter",
+  "startMs": 132520,
+  "endMs": 132900,
+  "timestampMs": 132710,
+  "confidence": 1
+ },
+ {
+  "text": " weit.",
+  "startMs": 132900,
+  "endMs": 133500,
+  "timestampMs": 133200,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 133500,
+  "endMs": 133650,
+  "timestampMs": 133575,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 133650,
+  "endMs": 133690,
+  "timestampMs": 133670,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 133840,
+  "endMs": 133900,
+  "timestampMs": 133870,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 133900,
+  "endMs": 134160,
+  "timestampMs": 134030,
+  "confidence": 1
+ },
+ {
+  "text": " milliardstel",
+  "startMs": 134160,
+  "endMs": 134900,
+  "timestampMs": 134530,
+  "confidence": 0
+ },
+ {
+  "text": " Sekunde,",
+  "startMs": 134900,
+  "endMs": 135340,
+  "timestampMs": 135120,
+  "confidence": 1
+ },
+ {
+  "text": " also",
+  "startMs": 135340,
+  "endMs": 135550,
+  "timestampMs": 135445,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 135550,
+  "endMs": 135810,
+  "timestampMs": 135680,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 135810,
+  "endMs": 136230,
+  "timestampMs": 136020,
+  "confidence": 1
+ },
+ {
+  "text": " Nanosekunde,",
+  "startMs": 136230,
+  "endMs": 136830,
+  "timestampMs": 136530,
+  "confidence": 1
+ },
+ {
+  "text": " bewegt",
+  "startMs": 137100,
+  "endMs": 137200,
+  "timestampMs": 137150,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 137200,
+  "endMs": 137490,
+  "timestampMs": 137345,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 137560,
+  "endMs": 137610,
+  "timestampMs": 137585,
+  "confidence": 1
+ },
+ {
+  "text": " Funkwelle",
+  "startMs": 137710,
+  "endMs": 138220,
+  "timestampMs": 137965,
+  "confidence": 1
+ },
+ {
+  "text": " immer",
+  "startMs": 138220,
+  "endMs": 138500,
+  "timestampMs": 138360,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 138550,
+  "endMs": 138700,
+  "timestampMs": 138625,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 138760,
+  "endMs": 138940,
+  "timestampMs": 138850,
+  "confidence": 1
+ },
+ {
+  "text": " dreißig",
+  "startMs": 138940,
+  "endMs": 139360,
+  "timestampMs": 139150,
+  "confidence": 0
+ },
+ {
+  "text": " Zentimeter!",
+  "startMs": 139360,
+  "endMs": 140180,
+  "timestampMs": 139770,
+  "confidence": 1
+ },
+ {
+  "text": " Deshalb",
+  "startMs": 140180,
+  "endMs": 140620,
+  "timestampMs": 140400,
+  "confidence": 1
+ },
+ {
+  "text": " trägt",
+  "startMs": 140620,
+  "endMs": 140990,
+  "timestampMs": 140805,
+  "confidence": 1
+ },
+ {
+  "text": " jeder",
+  "startMs": 140990,
+  "endMs": 141300,
+  "timestampMs": 141145,
+  "confidence": 1
+ },
+ {
+  "text": " GPS-Satellit",
+  "startMs": 141300,
+  "endMs": 142040,
+  "timestampMs": 141670,
+  "confidence": 1
+ },
+ {
+  "text": " gleich",
+  "startMs": 142040,
+  "endMs": 142420,
+  "timestampMs": 142230,
+  "confidence": 1
+ },
+ {
+  "text": " mehrere",
+  "startMs": 142420,
+  "endMs": 142860,
+  "timestampMs": 142640,
+  "confidence": 1
+ },
+ {
+  "text": " extrem",
+  "startMs": 142860,
+  "endMs": 143240,
+  "timestampMs": 143050,
+  "confidence": 1
+ },
+ {
+  "text": " stabile",
+  "startMs": 143240,
+  "endMs": 143680,
+  "timestampMs": 143460,
+  "confidence": 1
+ },
+ {
+  "text": " Rubidium-",
+  "startMs": 143680,
+  "endMs": 144240,
+  "timestampMs": 143960,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 144240,
+  "endMs": 144410,
+  "timestampMs": 144325,
+  "confidence": 1
+ },
+ {
+  "text": " Cäsium-Atomuhren",
+  "startMs": 144410,
+  "endMs": 145460,
+  "timestampMs": 144935,
+  "confidence": 0
+ },
+ {
+  "text": " an",
+  "startMs": 145460,
+  "endMs": 145580,
+  "timestampMs": 145520,
+  "confidence": 1
+ },
+ {
+  "text": " Bord,",
+  "startMs": 145580,
+  "endMs": 145840,
+  "timestampMs": 145710,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 145960,
+  "endMs": 145980,
+  "timestampMs": 145970,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 146200,
+  "endMs": 146240,
+  "timestampMs": 146220,
+  "confidence": 1
+ },
+ {
+  "text": " Millionen",
+  "startMs": 146240,
+  "endMs": 146790,
+  "timestampMs": 146515,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 146790,
+  "endMs": 146970,
+  "timestampMs": 146880,
+  "confidence": 1
+ },
+ {
+  "text": " Jahren",
+  "startMs": 146970,
+  "endMs": 147330,
+  "timestampMs": 147150,
+  "confidence": 1
+ },
+ {
+  "text": " kaum",
+  "startMs": 147330,
+  "endMs": 147570,
+  "timestampMs": 147450,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 147570,
+  "endMs": 147740,
+  "timestampMs": 147655,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 147910,
+  "endMs": 148230,
+  "timestampMs": 148070,
+  "confidence": 1
+ },
+ {
+  "text": " abweichen.",
+  "startMs": 148230,
+  "endMs": 148960,
+  "timestampMs": 148595,
+  "confidence": 1
+ },
+ {
+  "text": " In",
+  "startMs": 149140,
+  "endMs": 149141,
+  "timestampMs": 149140,
+  "confidence": 1
+ },
+ {
+  "text": " deinem",
+  "startMs": 149330,
+  "endMs": 149500,
+  "timestampMs": 149415,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone",
+  "startMs": 149610,
+  "endMs": 150100,
+  "timestampMs": 149855,
+  "confidence": 1
+ },
+ {
+  "text": " dagegen",
+  "startMs": 150100,
+  "endMs": 150500,
+  "timestampMs": 150300,
+  "confidence": 1
+ },
+ {
+  "text": " steckt",
+  "startMs": 150560,
+  "endMs": 150760,
+  "timestampMs": 150660,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 150930,
+  "endMs": 151070,
+  "timestampMs": 151000,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 151070,
+  "endMs": 151250,
+  "timestampMs": 151160,
+  "confidence": 1
+ },
+ {
+  "text": " winziger,",
+  "startMs": 151250,
+  "endMs": 151850,
+  "timestampMs": 151550,
+  "confidence": 1
+ },
+ {
+  "text": " günstiger",
+  "startMs": 151850,
+  "endMs": 152440,
+  "timestampMs": 152145,
+  "confidence": 1
+ },
+ {
+  "text": " Quarzkristall",
+  "startMs": 152440,
+  "endMs": 153230,
+  "timestampMs": 152835,
+  "confidence": 1
+ },
+ {
+  "text": " für",
+  "startMs": 153230,
+  "endMs": 153580,
+  "timestampMs": 153405,
+  "confidence": 1
+ },
+ {
+  "text": " wenige",
+  "startMs": 153580,
+  "endMs": 153890,
+  "timestampMs": 153735,
+  "confidence": 1
+ },
+ {
+  "text": " Cent,",
+  "startMs": 153980,
+  "endMs": 154340,
+  "timestampMs": 154160,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 154520,
+  "endMs": 154521,
+  "timestampMs": 154520,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 154560,
+  "endMs": 154650,
+  "timestampMs": 154605,
+  "confidence": 1
+ },
+ {
+  "text": " Tag",
+  "startMs": 154700,
+  "endMs": 154860,
+  "timestampMs": 154780,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 154940,
+  "endMs": 155000,
+  "timestampMs": 154970,
+  "confidence": 1
+ },
+ {
+  "text": " mehrere",
+  "startMs": 155000,
+  "endMs": 155430,
+  "timestampMs": 155215,
+  "confidence": 1
+ },
+ {
+  "text": " Millisekunden",
+  "startMs": 155430,
+  "endMs": 156210,
+  "timestampMs": 155820,
+  "confidence": 1
+ },
+ {
+  "text": " falsch",
+  "startMs": 156210,
+  "endMs": 156570,
+  "timestampMs": 156390,
+  "confidence": 1
+ },
+ {
+  "text": " geht.",
+  "startMs": 156570,
+  "endMs": 157060,
+  "timestampMs": 156815,
+  "confidence": 1
+ },
+ {
+  "text": " Würde",
+  "startMs": 157060,
+  "endMs": 157330,
+  "timestampMs": 157195,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 157330,
+  "endMs": 157510,
+  "timestampMs": 157420,
+  "confidence": 1
+ },
+ {
+  "text": " Chip",
+  "startMs": 157560,
+  "endMs": 157680,
+  "timestampMs": 157620,
+  "confidence": 1
+ },
+ {
+  "text": " dieser",
+  "startMs": 157830,
+  "endMs": 158000,
+  "timestampMs": 157915,
+  "confidence": 1
+ },
+ {
+  "text": " billigen",
+  "startMs": 158000,
+  "endMs": 158380,
+  "timestampMs": 158190,
+  "confidence": 1
+ },
+ {
+  "text": " Handyuhr",
+  "startMs": 158380,
+  "endMs": 158820,
+  "timestampMs": 158600,
+  "confidence": 0
+ },
+ {
+  "text": " blind",
+  "startMs": 158820,
+  "endMs": 158980,
+  "timestampMs": 158900,
+  "confidence": 1
+ },
+ {
+  "text": " vertrauen,",
+  "startMs": 159070,
+  "endMs": 159460,
+  "timestampMs": 159265,
+  "confidence": 1
+ },
+ {
+  "text": " wärst",
+  "startMs": 159560,
+  "endMs": 159740,
+  "timestampMs": 159650,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 159850,
+  "endMs": 159900,
+  "timestampMs": 159875,
+  "confidence": 1
+ },
+ {
+  "text": " innerhalb",
+  "startMs": 159960,
+  "endMs": 160290,
+  "timestampMs": 160125,
+  "confidence": 1
+ },
+ {
+  "text": " weniger",
+  "startMs": 160360,
+  "endMs": 160740,
+  "timestampMs": 160550,
+  "confidence": 1
+ },
+ {
+  "text": " Augenblicke",
+  "startMs": 160740,
+  "endMs": 161270,
+  "timestampMs": 161005,
+  "confidence": 1
+ },
+ {
+  "text": " angeblich",
+  "startMs": 161380,
+  "endMs": 161780,
+  "timestampMs": 161580,
+  "confidence": 1
+ },
+ {
+  "text": " hunderte",
+  "startMs": 161780,
+  "endMs": 162180,
+  "timestampMs": 161980,
+  "confidence": 1
+ },
+ {
+  "text": " Kilometer",
+  "startMs": 162260,
+  "endMs": 162670,
+  "timestampMs": 162465,
+  "confidence": 1
+ },
+ {
+  "text": " weit",
+  "startMs": 162730,
+  "endMs": 162890,
+  "timestampMs": 162810,
+  "confidence": 1
+ },
+ {
+  "text": " entfernt.",
+  "startMs": 162890,
+  "endMs": 163450,
+  "timestampMs": 163170,
+  "confidence": 1
+ },
+ {
+  "text": " Wie",
+  "startMs": 163700,
+  "endMs": 163701,
+  "timestampMs": 163700,
+  "confidence": 1
+ },
+ {
+  "text": " also",
+  "startMs": 163760,
+  "endMs": 163920,
+  "timestampMs": 163840,
+  "confidence": 1
+ },
+ {
+  "text": " löst",
+  "startMs": 164070,
+  "endMs": 164190,
+  "timestampMs": 164130,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 164190,
+  "endMs": 164350,
+  "timestampMs": 164270,
+  "confidence": 1
+ },
+ {
+  "text": " Technik",
+  "startMs": 164350,
+  "endMs": 164660,
+  "timestampMs": 164505,
+  "confidence": 1
+ },
+ {
+  "text": " dieses",
+  "startMs": 164780,
+  "endMs": 165020,
+  "timestampMs": 164900,
+  "confidence": 1
+ },
+ {
+  "text": " scheinbar",
+  "startMs": 165100,
+  "endMs": 165550,
+  "timestampMs": 165325,
+  "confidence": 1
+ },
+ {
+  "text": " unmögliche",
+  "startMs": 165550,
+  "endMs": 166140,
+  "timestampMs": 165845,
+  "confidence": 1
+ },
+ {
+  "text": " Uhrenproblem?",
+  "startMs": 166140,
+  "endMs": 167020,
+  "timestampMs": 166580,
+  "confidence": 1
+ },
+ {
+  "text": " Mit",
+  "startMs": 167020,
+  "endMs": 167060,
+  "timestampMs": 167040,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 167460,
+  "endMs": 167461,
+  "timestampMs": 167460,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 167830,
+  "endMs": 167831,
+  "timestampMs": 167830,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 167960,
+  "endMs": 168430,
+  "timestampMs": 168195,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 168430,
+  "endMs": 169170,
+  "timestampMs": 168800,
+  "confidence": 1
+ },
+ {
+  "text": " kennst",
+  "startMs": 169170,
+  "endMs": 169610,
+  "timestampMs": 169390,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 169620,
+  "endMs": 169770,
+  "timestampMs": 169695,
+  "confidence": 1
+ },
+ {
+  "text": " lediglich",
+  "startMs": 169770,
+  "endMs": 170390,
+  "timestampMs": 170080,
+  "confidence": 1
+ },
+ {
+  "text": " deinen",
+  "startMs": 170480,
+  "endMs": 170890,
+  "timestampMs": 170685,
+  "confidence": 1
+ },
+ {
+  "text": " genauen",
+  "startMs": 170890,
+  "endMs": 171360,
+  "timestampMs": 171125,
+  "confidence": 1
+ },
+ {
+  "text": " Abstand",
+  "startMs": 171400,
+  "endMs": 171830,
+  "timestampMs": 171615,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 172080,
+  "endMs": 172081,
+  "timestampMs": 172080,
+  "confidence": 1
+ },
+ {
+  "text": " ihm.",
+  "startMs": 172220,
+  "endMs": 172580,
+  "timestampMs": 172400,
+  "confidence": 1
+ },
+ {
+  "text": " Geometrisch",
+  "startMs": 172580,
+  "endMs": 173090,
+  "timestampMs": 172835,
+  "confidence": 1
+ },
+ {
+  "text": " bedeutet",
+  "startMs": 173090,
+  "endMs": 173480,
+  "timestampMs": 173285,
+  "confidence": 1
+ },
+ {
+  "text": " das:",
+  "startMs": 173480,
+  "endMs": 173690,
+  "timestampMs": 173585,
+  "confidence": 1
+ },
+ {
+  "text": " Du",
+  "startMs": 173900,
+  "endMs": 173920,
+  "timestampMs": 173910,
+  "confidence": 1
+ },
+ {
+  "text": " könntest",
+  "startMs": 174100,
+  "endMs": 174350,
+  "timestampMs": 174225,
+  "confidence": 1
+ },
+ {
+  "text": " dich",
+  "startMs": 174390,
+  "endMs": 174570,
+  "timestampMs": 174480,
+  "confidence": 1
+ },
+ {
+  "text": " überall",
+  "startMs": 174570,
+  "endMs": 174970,
+  "timestampMs": 174770,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 174970,
+  "endMs": 175120,
+  "timestampMs": 175045,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 175120,
+  "endMs": 175370,
+  "timestampMs": 175245,
+  "confidence": 1
+ },
+ {
+  "text": " riesigen",
+  "startMs": 175370,
+  "endMs": 175770,
+  "timestampMs": 175570,
+  "confidence": 1
+ },
+ {
+  "text": " Kugel",
+  "startMs": 175770,
+  "endMs": 176020,
+  "timestampMs": 175895,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 176020,
+  "endMs": 176120,
+  "timestampMs": 176070,
+  "confidence": 1
+ },
+ {
+  "text": " diesen",
+  "startMs": 176120,
+  "endMs": 176420,
+  "timestampMs": 176270,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 176420,
+  "endMs": 176890,
+  "timestampMs": 176655,
+  "confidence": 1
+ },
+ {
+  "text": " herum",
+  "startMs": 176960,
+  "endMs": 177140,
+  "timestampMs": 177050,
+  "confidence": 1
+ },
+ {
+  "text": " befinden.",
+  "startMs": 177170,
+  "endMs": 177710,
+  "timestampMs": 177440,
+  "confidence": 1
+ },
+ {
+  "text": " Kommt",
+  "startMs": 177940,
+  "endMs": 178110,
+  "timestampMs": 178025,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 178210,
+  "endMs": 178310,
+  "timestampMs": 178260,
+  "confidence": 1
+ },
+ {
+  "text": " zweiter",
+  "startMs": 178310,
+  "endMs": 178760,
+  "timestampMs": 178535,
+  "confidence": 1
+ },
+ {
+  "text": " Satellit",
+  "startMs": 178800,
+  "endMs": 179210,
+  "timestampMs": 179005,
+  "confidence": 1
+ },
+ {
+  "text": " dazu,",
+  "startMs": 179300,
+  "endMs": 179650,
+  "timestampMs": 179475,
+  "confidence": 1
+ },
+ {
+  "text": " schneiden",
+  "startMs": 179880,
+  "endMs": 180300,
+  "timestampMs": 180090,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 180300,
+  "endMs": 180570,
+  "timestampMs": 180435,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 180570,
+  "endMs": 180840,
+  "timestampMs": 180705,
+  "confidence": 1
+ },
+ {
+  "text": " gewaltige",
+  "startMs": 180840,
+  "endMs": 181440,
+  "timestampMs": 181140,
+  "confidence": 1
+ },
+ {
+  "text": " Kugeln",
+  "startMs": 181440,
+  "endMs": 181830,
+  "timestampMs": 181635,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 181830,
+  "endMs": 181940,
+  "timestampMs": 181885,
+  "confidence": 1
+ },
+ {
+  "text": " Raum",
+  "startMs": 182230,
+  "endMs": 182231,
+  "timestampMs": 182230,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 182230,
+  "endMs": 182250,
+  "timestampMs": 182240,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 182250,
+  "endMs": 182350,
+  "timestampMs": 182300,
+  "confidence": 1
+ },
+ {
+  "text": " übrig",
+  "startMs": 182450,
+  "endMs": 182740,
+  "timestampMs": 182595,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 183040,
+  "endMs": 183160,
+  "timestampMs": 183100,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 183270,
+  "endMs": 183430,
+  "timestampMs": 183350,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 183430,
+  "endMs": 183610,
+  "timestampMs": 183520,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 183750,
+  "endMs": 183810,
+  "timestampMs": 183780,
+  "confidence": 1
+ },
+ {
+  "text": " großer",
+  "startMs": 183810,
+  "endMs": 184200,
+  "timestampMs": 184005,
+  "confidence": 1
+ },
+ {
+  "text": " Schnittkreis",
+  "startMs": 184200,
+  "endMs": 184840,
+  "timestampMs": 184520,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 184930,
+  "endMs": 185010,
+  "timestampMs": 184970,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 185010,
+  "endMs": 185150,
+  "timestampMs": 185080,
+  "confidence": 1
+ },
+ {
+  "text": " Erdoberfläche.",
+  "startMs": 185170,
+  "endMs": 186160,
+  "timestampMs": 185665,
+  "confidence": 1
+ },
+ {
+  "text": " Erst",
+  "startMs": 186180,
+  "endMs": 186370,
+  "timestampMs": 186275,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 186380,
+  "endMs": 186500,
+  "timestampMs": 186440,
+  "confidence": 1
+ },
+ {
+  "text": " dritter",
+  "startMs": 186540,
+  "endMs": 186850,
+  "timestampMs": 186695,
+  "confidence": 1
+ },
+ {
+  "text": " Satellit",
+  "startMs": 186910,
+  "endMs": 187270,
+  "timestampMs": 187090,
+  "confidence": 1
+ },
+ {
+  "text": " schrumpft",
+  "startMs": 187340,
+  "endMs": 187630,
+  "timestampMs": 187485,
+  "confidence": 1
+ },
+ {
+  "text": " diesen",
+  "startMs": 187760,
+  "endMs": 188020,
+  "timestampMs": 187890,
+  "confidence": 1
+ },
+ {
+  "text": " Kreis",
+  "startMs": 188030,
+  "endMs": 188250,
+  "timestampMs": 188140,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 188280,
+  "endMs": 188420,
+  "timestampMs": 188350,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 188460,
+  "endMs": 188630,
+  "timestampMs": 188545,
+  "confidence": 1
+ },
+ {
+  "text": " einzelne",
+  "startMs": 188630,
+  "endMs": 188970,
+  "timestampMs": 188800,
+  "confidence": 1
+ },
+ {
+  "text": " mögliche",
+  "startMs": 189070,
+  "endMs": 189480,
+  "timestampMs": 189275,
+  "confidence": 1
+ },
+ {
+  "text": " Schnittpunkte",
+  "startMs": 189480,
+  "endMs": 190210,
+  "timestampMs": 189845,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen.",
+  "startMs": 190240,
+  "endMs": 191220,
+  "timestampMs": 190730,
+  "confidence": 1
+ },
+ {
+  "text": " Einer",
+  "startMs": 191220,
+  "endMs": 191520,
+  "timestampMs": 191370,
+  "confidence": 1
+ },
+ {
+  "text": " davon",
+  "startMs": 191520,
+  "endMs": 191830,
+  "timestampMs": 191675,
+  "confidence": 1
+ },
+ {
+  "text": " schwebt",
+  "startMs": 191830,
+  "endMs": 192250,
+  "timestampMs": 192040,
+  "confidence": 1
+ },
+ {
+  "text": " meist",
+  "startMs": 192250,
+  "endMs": 192560,
+  "timestampMs": 192405,
+  "confidence": 1
+ },
+ {
+  "text": " unlogisch",
+  "startMs": 192560,
+  "endMs": 193100,
+  "timestampMs": 192830,
+  "confidence": 1
+ },
+ {
+  "text": " weit",
+  "startMs": 193100,
+  "endMs": 193290,
+  "timestampMs": 193195,
+  "confidence": 1
+ },
+ {
+  "text": " draußen",
+  "startMs": 193330,
+  "endMs": 193820,
+  "timestampMs": 193575,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 193900,
+  "endMs": 193950,
+  "timestampMs": 193925,
+  "confidence": 1
+ },
+ {
+  "text": " Weltraum,",
+  "startMs": 193950,
+  "endMs": 194550,
+  "timestampMs": 194250,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 194550,
+  "endMs": 194560,
+  "timestampMs": 194555,
+  "confidence": 1
+ },
+ {
+  "text": " andere",
+  "startMs": 194970,
+  "endMs": 195100,
+  "timestampMs": 195035,
+  "confidence": 1
+ },
+ {
+  "text": " liegt",
+  "startMs": 195100,
+  "endMs": 195410,
+  "timestampMs": 195255,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 195410,
+  "endMs": 195700,
+  "timestampMs": 195555,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 195700,
+  "endMs": 195890,
+  "timestampMs": 195795,
+  "confidence": 1
+ },
+ {
+  "text": " Erdoberfläche",
+  "startMs": 195890,
+  "endMs": 196920,
+  "timestampMs": 196405,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 196920,
+  "endMs": 196990,
+  "timestampMs": 196955,
+  "confidence": 0
+ },
+ {
+  "text": " also",
+  "startMs": 196990,
+  "endMs": 197170,
+  "timestampMs": 197080,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 197180,
+  "endMs": 197470,
+  "timestampMs": 197325,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 197510,
+  "endMs": 197740,
+  "timestampMs": 197625,
+  "confidence": 1
+ },
+ {
+  "text": " Standort",
+  "startMs": 197760,
+  "endMs": 198290,
+  "timestampMs": 198025,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 198290,
+  "endMs": 198420,
+  "timestampMs": 198355,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 198420,
+  "endMs": 198680,
+  "timestampMs": 198550,
+  "confidence": 1
+ },
+ {
+  "text": " Dimensionen.",
+  "startMs": 198680,
+  "endMs": 199660,
+  "timestampMs": 199170,
+  "confidence": 1
+ },
+ {
+  "text": " Theoretisch",
+  "startMs": 199730,
+  "endMs": 200240,
+  "timestampMs": 199985,
+  "confidence": 1
+ },
+ {
+  "text": " wären",
+  "startMs": 200240,
+  "endMs": 200560,
+  "timestampMs": 200400,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 200560,
+  "endMs": 200770,
+  "timestampMs": 200665,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 200770,
+  "endMs": 201290,
+  "timestampMs": 201030,
+  "confidence": 1
+ },
+ {
+  "text": " also",
+  "startMs": 201290,
+  "endMs": 201500,
+  "timestampMs": 201395,
+  "confidence": 1
+ },
+ {
+  "text": " genug",
+  "startMs": 201500,
+  "endMs": 201860,
+  "timestampMs": 201680,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 201860,
+  "endMs": 202110,
+  "timestampMs": 201985,
+  "confidence": 0
+ },
+ {
+  "text": " praktisch",
+  "startMs": 202110,
+  "endMs": 202220,
+  "timestampMs": 202165,
+  "confidence": 1
+ },
+ {
+  "text": " stimmt",
+  "startMs": 202330,
+  "endMs": 202650,
+  "timestampMs": 202490,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 202650,
+  "endMs": 202870,
+  "timestampMs": 202760,
+  "confidence": 1
+ },
+ {
+  "text": " billige",
+  "startMs": 202940,
+  "endMs": 203270,
+  "timestampMs": 203105,
+  "confidence": 1
+ },
+ {
+  "text": " Handyuhr",
+  "startMs": 203270,
+  "endMs": 203690,
+  "timestampMs": 203480,
+  "confidence": 0
+ },
+ {
+  "text": " aber",
+  "startMs": 203690,
+  "endMs": 203980,
+  "timestampMs": 203835,
+  "confidence": 1
+ },
+ {
+  "text": " hinten",
+  "startMs": 203980,
+  "endMs": 204350,
+  "timestampMs": 204165,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 204370,
+  "endMs": 204470,
+  "timestampMs": 204420,
+  "confidence": 1
+ },
+ {
+  "text": " vorne",
+  "startMs": 204590,
+  "endMs": 204850,
+  "timestampMs": 204720,
+  "confidence": 1
+ },
+ {
+  "text": " nicht!",
+  "startMs": 204850,
+  "endMs": 205380,
+  "timestampMs": 205115,
+  "confidence": 1
+ },
+ {
+  "text": " Wenn",
+  "startMs": 205570,
+  "endMs": 205610,
+  "timestampMs": 205590,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 205610,
+  "endMs": 205880,
+  "timestampMs": 205745,
+  "confidence": 1
+ },
+ {
+  "text": " Uhr",
+  "startMs": 205930,
+  "endMs": 206070,
+  "timestampMs": 206000,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 206070,
+  "endMs": 206240,
+  "timestampMs": 206155,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 206240,
+  "endMs": 206350,
+  "timestampMs": 206295,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 206350,
+  "endMs": 206580,
+  "timestampMs": 206465,
+  "confidence": 1
+ },
+ {
+  "text": " hundertstel",
+  "startMs": 206580,
+  "endMs": 207090,
+  "timestampMs": 206835,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 207220,
+  "endMs": 207590,
+  "timestampMs": 207405,
+  "confidence": 1
+ },
+ {
+  "text": " falsch",
+  "startMs": 207590,
+  "endMs": 207930,
+  "timestampMs": 207760,
+  "confidence": 1
+ },
+ {
+  "text": " geht,",
+  "startMs": 207930,
+  "endMs": 208270,
+  "timestampMs": 208100,
+  "confidence": 1
+ },
+ {
+  "text": " treffen",
+  "startMs": 208570,
+  "endMs": 208670,
+  "timestampMs": 208620,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 208670,
+  "endMs": 208900,
+  "timestampMs": 208785,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 208900,
+  "endMs": 209060,
+  "timestampMs": 208980,
+  "confidence": 1
+ },
+ {
+  "text": " drei",
+  "startMs": 209090,
+  "endMs": 209250,
+  "timestampMs": 209170,
+  "confidence": 1
+ },
+ {
+  "text": " Kugeln",
+  "startMs": 209300,
+  "endMs": 209660,
+  "timestampMs": 209480,
+  "confidence": 1
+ },
+ {
+  "text": " gar",
+  "startMs": 209760,
+  "endMs": 209920,
+  "timestampMs": 209840,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 209920,
+  "endMs": 210230,
+  "timestampMs": 210075,
+  "confidence": 1
+ },
+ {
+  "text": " erst",
+  "startMs": 210230,
+  "endMs": 210470,
+  "timestampMs": 210350,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 210470,
+  "endMs": 210590,
+  "timestampMs": 210530,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 210590,
+  "endMs": 210860,
+  "timestampMs": 210725,
+  "confidence": 1
+ },
+ {
+  "text": " Punkt.",
+  "startMs": 211180,
+  "endMs": 211420,
+  "timestampMs": 211300,
+  "confidence": 1
+ },
+ {
+  "text": " Genau",
+  "startMs": 211430,
+  "endMs": 211670,
+  "timestampMs": 211550,
+  "confidence": 1
+ },
+ {
+  "text": " hier",
+  "startMs": 211670,
+  "endMs": 211870,
+  "timestampMs": 211770,
+  "confidence": 1
+ },
+ {
+  "text": " kommt",
+  "startMs": 211870,
+  "endMs": 212060,
+  "timestampMs": 211965,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 212110,
+  "endMs": 212270,
+  "timestampMs": 212190,
+  "confidence": 1
+ },
+ {
+  "text": " entscheidende",
+  "startMs": 212270,
+  "endMs": 212910,
+  "timestampMs": 212590,
+  "confidence": 1
+ },
+ {
+  "text": " Trick:",
+  "startMs": 212910,
+  "endMs": 213380,
+  "timestampMs": 213145,
+  "confidence": 1
+ },
+ {
+  "text": " Dein",
+  "startMs": 213380,
+  "endMs": 213600,
+  "timestampMs": 213490,
+  "confidence": 1
+ },
+ {
+  "text": " Handy",
+  "startMs": 213650,
+  "endMs": 213880,
+  "timestampMs": 213765,
+  "confidence": 1
+ },
+ {
+  "text": " braucht",
+  "startMs": 213880,
+  "endMs": 214270,
+  "timestampMs": 214075,
+  "confidence": 1
+ },
+ {
+  "text": " zwingend",
+  "startMs": 214270,
+  "endMs": 214700,
+  "timestampMs": 214485,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 214700,
+  "endMs": 214980,
+  "timestampMs": 214840,
+  "confidence": 1
+ },
+ {
+  "text": " vierten",
+  "startMs": 214980,
+  "endMs": 215320,
+  "timestampMs": 215150,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten.",
+  "startMs": 215380,
+  "endMs": 215930,
+  "timestampMs": 215655,
+  "confidence": 1
+ },
+ {
+  "text": " Mit",
+  "startMs": 216180,
+  "endMs": 216310,
+  "timestampMs": 216245,
+  "confidence": 1
+ },
+ {
+  "text": " vier",
+  "startMs": 216440,
+  "endMs": 216540,
+  "timestampMs": 216490,
+  "confidence": 1
+ },
+ {
+  "text": " Abstandsgleichungen",
+  "startMs": 216570,
+  "endMs": 217620,
+  "timestampMs": 217095,
+  "confidence": 1
+ },
+ {
+  "text": " löst",
+  "startMs": 217620,
+  "endMs": 217900,
+  "timestampMs": 217760,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 217900,
+  "endMs": 217990,
+  "timestampMs": 217945,
+  "confidence": 1
+ },
+ {
+  "text": " Chip",
+  "startMs": 218110,
+  "endMs": 218250,
+  "timestampMs": 218180,
+  "confidence": 1
+ },
+ {
+  "text": " vier",
+  "startMs": 218300,
+  "endMs": 218400,
+  "timestampMs": 218350,
+  "confidence": 1
+ },
+ {
+  "text": " Unbekannte",
+  "startMs": 218580,
+  "endMs": 219090,
+  "timestampMs": 218835,
+  "confidence": 1
+ },
+ {
+  "text": " gleichzeitig:",
+  "startMs": 219090,
+  "endMs": 219930,
+  "timestampMs": 219510,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 220060,
+  "endMs": 220360,
+  "timestampMs": 220210,
+  "confidence": 1
+ },
+ {
+  "text": " Länge,",
+  "startMs": 220360,
+  "endMs": 220830,
+  "timestampMs": 220595,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 221120,
+  "endMs": 221140,
+  "timestampMs": 221130,
+  "confidence": 1
+ },
+ {
+  "text": " Breite,",
+  "startMs": 221140,
+  "endMs": 221540,
+  "timestampMs": 221340,
+  "confidence": 1
+ },
+ {
+  "text": " deine",
+  "startMs": 221620,
+  "endMs": 221750,
+  "timestampMs": 221685,
+  "confidence": 1
+ },
+ {
+  "text": " Höhe",
+  "startMs": 221980,
+  "endMs": 222220,
+  "timestampMs": 222100,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 222220,
+  "endMs": 222390,
+  "timestampMs": 222305,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 222390,
+  "endMs": 222400,
+  "timestampMs": 222395,
+  "confidence": 1
+ },
+ {
+  "text": " genauen",
+  "startMs": 222640,
+  "endMs": 222990,
+  "timestampMs": 222815,
+  "confidence": 1
+ },
+ {
+  "text": " Fehler",
+  "startMs": 223000,
+  "endMs": 223260,
+  "timestampMs": 223130,
+  "confidence": 1
+ },
+ {
+  "text": " deiner",
+  "startMs": 223390,
+  "endMs": 223720,
+  "timestampMs": 223555,
+  "confidence": 1
+ },
+ {
+  "text": " eigenen",
+  "startMs": 223720,
+  "endMs": 224140,
+  "timestampMs": 223930,
+  "confidence": 1
+ },
+ {
+  "text": " Handyuhr",
+  "startMs": 224140,
+  "endMs": 224460,
+  "timestampMs": 224300,
+  "confidence": 0
+ },
+ {
+  "text": " –",
+  "startMs": 224460,
+  "endMs": 224780,
+  "timestampMs": 224620,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 224780,
+  "endMs": 224810,
+  "timestampMs": 224795,
+  "confidence": 1
+ },
+ {
+  "text": " rechnet",
+  "startMs": 224810,
+  "endMs": 225080,
+  "timestampMs": 224945,
+  "confidence": 1
+ },
+ {
+  "text": " seine",
+  "startMs": 225170,
+  "endMs": 225430,
+  "timestampMs": 225300,
+  "confidence": 1
+ },
+ {
+  "text": " eigene",
+  "startMs": 225430,
+  "endMs": 225740,
+  "timestampMs": 225585,
+  "confidence": 1
+ },
+ {
+  "text": " Ungenauigkeit",
+  "startMs": 225740,
+  "endMs": 226310,
+  "timestampMs": 226025,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 226420,
+  "endMs": 226750,
+  "timestampMs": 226585,
+  "confidence": 1
+ },
+ {
+  "text": " komplett",
+  "startMs": 226820,
+  "endMs": 227170,
+  "timestampMs": 226995,
+  "confidence": 1
+ },
+ {
+  "text": " heraus!",
+  "startMs": 227190,
+  "endMs": 227690,
+  "timestampMs": 227440,
+  "confidence": 1
+ },
+ {
+  "text": " Selbst",
+  "startMs": 228160,
+  "endMs": 228161,
+  "timestampMs": 228160,
+  "confidence": 1
+ },
+ {
+  "text": " wenn",
+  "startMs": 228160,
+  "endMs": 228440,
+  "timestampMs": 228300,
+  "confidence": 1
+ },
+ {
+  "text": " vier",
+  "startMs": 228710,
+  "endMs": 228720,
+  "timestampMs": 228715,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 228730,
+  "endMs": 229420,
+  "timestampMs": 229075,
+  "confidence": 1
+ },
+ {
+  "text": " sichtbar",
+  "startMs": 229420,
+  "endMs": 229980,
+  "timestampMs": 229700,
+  "confidence": 1
+ },
+ {
+  "text": " sind",
+  "startMs": 229980,
+  "endMs": 230250,
+  "timestampMs": 230115,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 230250,
+  "endMs": 230370,
+  "timestampMs": 230310,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 230480,
+  "endMs": 230680,
+  "timestampMs": 230580,
+  "confidence": 1
+ },
+ {
+  "text": " Uhrenfehler",
+  "startMs": 230680,
+  "endMs": 231450,
+  "timestampMs": 231065,
+  "confidence": 1
+ },
+ {
+  "text": " herausgerechnet",
+  "startMs": 231450,
+  "endMs": 232480,
+  "timestampMs": 231965,
+  "confidence": 1
+ },
+ {
+  "text": " ist,",
+  "startMs": 232710,
+  "endMs": 232930,
+  "timestampMs": 232820,
+  "confidence": 1
+ },
+ {
+  "text": " fliegt",
+  "startMs": 232940,
+  "endMs": 233100,
+  "timestampMs": 233020,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 233120,
+  "endMs": 233190,
+  "timestampMs": 233155,
+  "confidence": 1
+ },
+ {
+  "text": " Funksignal",
+  "startMs": 233330,
+  "endMs": 233800,
+  "timestampMs": 233565,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 233800,
+  "endMs": 234080,
+  "timestampMs": 233940,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 234080,
+  "endMs": 234360,
+  "timestampMs": 234220,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 234360,
+  "endMs": 234520,
+  "timestampMs": 234440,
+  "confidence": 1
+ },
+ {
+  "text": " perfektes",
+  "startMs": 234520,
+  "endMs": 234980,
+  "timestampMs": 234750,
+  "confidence": 1
+ },
+ {
+  "text": " Nichts.",
+  "startMs": 235030,
+  "endMs": 235580,
+  "timestampMs": 235305,
+  "confidence": 1
+ },
+ {
+  "text": " Weit",
+  "startMs": 235640,
+  "endMs": 235800,
+  "timestampMs": 235720,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 235800,
+  "endMs": 236030,
+  "timestampMs": 235915,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 236030,
+  "endMs": 236140,
+  "timestampMs": 236085,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 236140,
+  "endMs": 236310,
+  "timestampMs": 236225,
+  "confidence": 1
+ },
+ {
+  "text": " Ionosphäre",
+  "startMs": 236310,
+  "endMs": 236930,
+  "timestampMs": 236620,
+  "confidence": 1
+ },
+ {
+  "text": " bremsen",
+  "startMs": 236930,
+  "endMs": 237310,
+  "timestampMs": 237120,
+  "confidence": 1
+ },
+ {
+  "text": " elektrisch",
+  "startMs": 237320,
+  "endMs": 237890,
+  "timestampMs": 237605,
+  "confidence": 1
+ },
+ {
+  "text": " geladene",
+  "startMs": 237890,
+  "endMs": 238340,
+  "timestampMs": 238115,
+  "confidence": 1
+ },
+ {
+  "text": " Teilchen",
+  "startMs": 238340,
+  "endMs": 238800,
+  "timestampMs": 238570,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 238800,
+  "endMs": 238880,
+  "timestampMs": 238840,
+  "confidence": 1
+ },
+ {
+  "text": " Funkwellen",
+  "startMs": 239000,
+  "endMs": 239540,
+  "timestampMs": 239270,
+  "confidence": 1
+ },
+ {
+  "text": " minimal",
+  "startMs": 239540,
+  "endMs": 239920,
+  "timestampMs": 239730,
+  "confidence": 1
+ },
+ {
+  "text": " ab,",
+  "startMs": 239990,
+  "endMs": 240160,
+  "timestampMs": 240075,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 240320,
+  "endMs": 240330,
+  "timestampMs": 240325,
+  "confidence": 1
+ },
+ {
+  "text": " weiter",
+  "startMs": 240330,
+  "endMs": 240590,
+  "timestampMs": 240460,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 240640,
+  "endMs": 240900,
+  "timestampMs": 240770,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 240900,
+  "endMs": 240920,
+  "timestampMs": 240910,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 241030,
+  "endMs": 241150,
+  "timestampMs": 241090,
+  "confidence": 1
+ },
+ {
+  "text": " Troposphäre",
+  "startMs": 241150,
+  "endMs": 241620,
+  "timestampMs": 241385,
+  "confidence": 1
+ },
+ {
+  "text": " sorgen",
+  "startMs": 241750,
+  "endMs": 242060,
+  "timestampMs": 241905,
+  "confidence": 1
+ },
+ {
+  "text": " Wasserdampf",
+  "startMs": 242060,
+  "endMs": 242610,
+  "timestampMs": 242335,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 242610,
+  "endMs": 242740,
+  "timestampMs": 242675,
+  "confidence": 1
+ },
+ {
+  "text": " dichte",
+  "startMs": 242810,
+  "endMs": 243060,
+  "timestampMs": 242935,
+  "confidence": 1
+ },
+ {
+  "text": " Wolken",
+  "startMs": 243170,
+  "endMs": 243370,
+  "timestampMs": 243270,
+  "confidence": 1
+ },
+ {
+  "text": " für",
+  "startMs": 243370,
+  "endMs": 243550,
+  "timestampMs": 243460,
+  "confidence": 1
+ },
+ {
+  "text": " weitere",
+  "startMs": 243630,
+  "endMs": 244040,
+  "timestampMs": 243835,
+  "confidence": 1
+ },
+ {
+  "text": " winzige",
+  "startMs": 244040,
+  "endMs": 244440,
+  "timestampMs": 244240,
+  "confidence": 1
+ },
+ {
+  "text": " Verzögerungen",
+  "startMs": 244510,
+  "endMs": 245300,
+  "timestampMs": 244905,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 245300,
+  "endMs": 245480,
+  "timestampMs": 245390,
+  "confidence": 1
+ },
+ {
+  "text": " einigen",
+  "startMs": 245480,
+  "endMs": 245890,
+  "timestampMs": 245685,
+  "confidence": 1
+ },
+ {
+  "text": " Nanosekunden.",
+  "startMs": 245900,
+  "endMs": 246820,
+  "timestampMs": 246360,
+  "confidence": 1
+ },
+ {
+  "text": " Noch",
+  "startMs": 246870,
+  "endMs": 247020,
+  "timestampMs": 246945,
+  "confidence": 1
+ },
+ {
+  "text": " schwieriger",
+  "startMs": 247020,
+  "endMs": 247580,
+  "timestampMs": 247300,
+  "confidence": 1
+ },
+ {
+  "text": " wird",
+  "startMs": 247580,
+  "endMs": 247740,
+  "timestampMs": 247660,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 247840,
+  "endMs": 247841,
+  "timestampMs": 247840,
+  "confidence": 1
+ },
+ {
+  "text": " zwischen",
+  "startMs": 247890,
+  "endMs": 248290,
+  "timestampMs": 248090,
+  "confidence": 1
+ },
+ {
+  "text": " hohen",
+  "startMs": 248290,
+  "endMs": 248540,
+  "timestampMs": 248415,
+  "confidence": 1
+ },
+ {
+  "text": " Häuserfassaden",
+  "startMs": 248540,
+  "endMs": 249290,
+  "timestampMs": 248915,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 249290,
+  "endMs": 249390,
+  "timestampMs": 249340,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 249390,
+  "endMs": 249530,
+  "timestampMs": 249460,
+  "confidence": 1
+ },
+ {
+  "text": " Stadt:",
+  "startMs": 249530,
+  "endMs": 249980,
+  "timestampMs": 249755,
+  "confidence": 1
+ },
+ {
+  "text": " Prallt",
+  "startMs": 250050,
+  "endMs": 250350,
+  "timestampMs": 250200,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 250350,
+  "endMs": 250520,
+  "timestampMs": 250435,
+  "confidence": 1
+ },
+ {
+  "text": " GPS-Signal",
+  "startMs": 250520,
+  "endMs": 251070,
+  "timestampMs": 250795,
+  "confidence": 1
+ },
+ {
+  "text": " erst",
+  "startMs": 251070,
+  "endMs": 251250,
+  "timestampMs": 251160,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 251310,
+  "endMs": 251460,
+  "timestampMs": 251385,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 251600,
+  "endMs": 251760,
+  "timestampMs": 251680,
+  "confidence": 1
+ },
+ {
+  "text": " gläsernen",
+  "startMs": 251760,
+  "endMs": 252330,
+  "timestampMs": 252045,
+  "confidence": 1
+ },
+ {
+  "text": " Hauswand",
+  "startMs": 252330,
+  "endMs": 252760,
+  "timestampMs": 252545,
+  "confidence": 1
+ },
+ {
+  "text": " ab,",
+  "startMs": 252790,
+  "endMs": 252990,
+  "timestampMs": 252890,
+  "confidence": 1
+ },
+ {
+  "text": " bevor",
+  "startMs": 253300,
+  "endMs": 253301,
+  "timestampMs": 253300,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 253300,
+  "endMs": 253380,
+  "timestampMs": 253340,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 253500,
+  "endMs": 253640,
+  "timestampMs": 253570,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone",
+  "startMs": 253640,
+  "endMs": 254120,
+  "timestampMs": 253880,
+  "confidence": 1
+ },
+ {
+  "text": " erreicht,",
+  "startMs": 254220,
+  "endMs": 254860,
+  "timestampMs": 254540,
+  "confidence": 1
+ },
+ {
+  "text": " legt",
+  "startMs": 254910,
+  "endMs": 255140,
+  "timestampMs": 255025,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 255170,
+  "endMs": 255220,
+  "timestampMs": 255195,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 255280,
+  "endMs": 255630,
+  "timestampMs": 255455,
+  "confidence": 1
+ },
+ {
+  "text": " Umweg",
+  "startMs": 255630,
+  "endMs": 255970,
+  "timestampMs": 255800,
+  "confidence": 1
+ },
+ {
+  "text": " zurück.",
+  "startMs": 255970,
+  "endMs": 256520,
+  "timestampMs": 256245,
+  "confidence": 1
+ },
+ {
+  "text": " Durch",
+  "startMs": 256770,
+  "endMs": 256910,
+  "timestampMs": 256840,
+  "confidence": 1
+ },
+ {
+  "text": " diesen",
+  "startMs": 257040,
+  "endMs": 257270,
+  "timestampMs": 257155,
+  "confidence": 1
+ },
+ {
+  "text": " sogenannten",
+  "startMs": 257270,
+  "endMs": 257820,
+  "timestampMs": 257545,
+  "confidence": 1
+ },
+ {
+  "text": " Mehrwege-Effekt",
+  "startMs": 257830,
+  "endMs": 258470,
+  "timestampMs": 258150,
+  "confidence": 1
+ },
+ {
+  "text": " springt",
+  "startMs": 258570,
+  "endMs": 258890,
+  "timestampMs": 258730,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 258900,
+  "endMs": 259050,
+  "timestampMs": 258975,
+  "confidence": 1
+ },
+ {
+  "text": " blauer",
+  "startMs": 259110,
+  "endMs": 259390,
+  "timestampMs": 259250,
+  "confidence": 1
+ },
+ {
+  "text": " Punkt",
+  "startMs": 259390,
+  "endMs": 259550,
+  "timestampMs": 259470,
+  "confidence": 1
+ },
+ {
+  "text": " plötzlich",
+  "startMs": 259670,
+  "endMs": 260170,
+  "timestampMs": 259920,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 260170,
+  "endMs": 260320,
+  "timestampMs": 260245,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 260320,
+  "endMs": 260380,
+  "timestampMs": 260350,
+  "confidence": 1
+ },
+ {
+  "text": " falsche",
+  "startMs": 260470,
+  "endMs": 260920,
+  "timestampMs": 260695,
+  "confidence": 1
+ },
+ {
+  "text": " Straßenseite.",
+  "startMs": 260940,
+  "endMs": 261940,
+  "timestampMs": 261440,
+  "confidence": 1
+ },
+ {
+  "text": " Moderne",
+  "startMs": 262210,
+  "endMs": 262340,
+  "timestampMs": 262275,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphones",
+  "startMs": 262340,
+  "endMs": 262910,
+  "timestampMs": 262625,
+  "confidence": 1
+ },
+ {
+  "text": " empfangen",
+  "startMs": 263040,
+  "endMs": 263490,
+  "timestampMs": 263265,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 263490,
+  "endMs": 263900,
+  "timestampMs": 263695,
+  "confidence": 1
+ },
+ {
+  "text": " gleichzeitig",
+  "startMs": 263900,
+  "endMs": 264610,
+  "timestampMs": 264255,
+  "confidence": 1
+ },
+ {
+  "text": " mehrere",
+  "startMs": 264610,
+  "endMs": 264970,
+  "timestampMs": 264790,
+  "confidence": 1
+ },
+ {
+  "text": " Frequenzen",
+  "startMs": 265070,
+  "endMs": 265580,
+  "timestampMs": 265325,
+  "confidence": 1
+ },
+ {
+  "text": " sowie",
+  "startMs": 265580,
+  "endMs": 265600,
+  "timestampMs": 265590,
+  "confidence": 1
+ },
+ {
+  "text": " Signale",
+  "startMs": 265870,
+  "endMs": 266270,
+  "timestampMs": 266070,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 266270,
+  "endMs": 266440,
+  "timestampMs": 266355,
+  "confidence": 1
+ },
+ {
+  "text": " europäischen",
+  "startMs": 266440,
+  "endMs": 267380,
+  "timestampMs": 266910,
+  "confidence": 1
+ },
+ {
+  "text": " Galileo-",
+  "startMs": 267380,
+  "endMs": 267750,
+  "timestampMs": 267565,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 267750,
+  "endMs": 267900,
+  "timestampMs": 267825,
+  "confidence": 1
+ },
+ {
+  "text": " weiteren",
+  "startMs": 267910,
+  "endMs": 268340,
+  "timestampMs": 268125,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten,",
+  "startMs": 268340,
+  "endMs": 268930,
+  "timestampMs": 268635,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 269070,
+  "endMs": 269071,
+  "timestampMs": 269070,
+  "confidence": 1
+ },
+ {
+  "text": " verzögerte",
+  "startMs": 269170,
+  "endMs": 269640,
+  "timestampMs": 269405,
+  "confidence": 1
+ },
+ {
+  "text": " oder",
+  "startMs": 269650,
+  "endMs": 269860,
+  "timestampMs": 269755,
+  "confidence": 1
+ },
+ {
+  "text": " reflektierte",
+  "startMs": 269860,
+  "endMs": 270500,
+  "timestampMs": 270180,
+  "confidence": 1
+ },
+ {
+  "text": " Wellen",
+  "startMs": 270500,
+  "endMs": 270810,
+  "timestampMs": 270655,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 270810,
+  "endMs": 271130,
+  "timestampMs": 270970,
+  "confidence": 1
+ },
+ {
+  "text": " auszusortieren.",
+  "startMs": 271130,
+  "endMs": 272080,
+  "timestampMs": 271605,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 272140,
+  "endMs": 272150,
+  "timestampMs": 272145,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 272340,
+  "endMs": 272540,
+  "timestampMs": 272440,
+  "confidence": 1
+ },
+ {
+  "text": " wäre",
+  "startMs": 272880,
+  "endMs": 272881,
+  "timestampMs": 272880,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 273080,
+  "endMs": 273081,
+  "timestampMs": 273080,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 273180,
+  "endMs": 273350,
+  "timestampMs": 273265,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 273350,
+  "endMs": 273690,
+  "timestampMs": 273520,
+  "confidence": 1
+ },
+ {
+  "text": " genug",
+  "startMs": 273690,
+  "endMs": 274030,
+  "timestampMs": 273860,
+  "confidence": 1
+ },
+ {
+  "text": " Präzision,",
+  "startMs": 274030,
+  "endMs": 274820,
+  "timestampMs": 274425,
+  "confidence": 1
+ },
+ {
+  "text": " spielt",
+  "startMs": 274820,
+  "endMs": 274960,
+  "timestampMs": 274890,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 275260,
+  "endMs": 275500,
+  "timestampMs": 275380,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 275500,
+  "endMs": 275520,
+  "timestampMs": 275510,
+  "confidence": 1
+ },
+ {
+  "text": " Orbit",
+  "startMs": 275680,
+  "endMs": 275920,
+  "timestampMs": 275800,
+  "confidence": 1
+ },
+ {
+  "text": " sogar",
+  "startMs": 275990,
+  "endMs": 276300,
+  "timestampMs": 276145,
+  "confidence": 1
+ },
+ {
+  "text": " Albert",
+  "startMs": 276300,
+  "endMs": 276710,
+  "timestampMs": 276505,
+  "confidence": 1
+ },
+ {
+  "text": " Einstein",
+  "startMs": 276710,
+  "endMs": 277440,
+  "timestampMs": 277075,
+  "confidence": 1
+ },
+ {
+  "text": " persönlich",
+  "startMs": 277440,
+  "endMs": 278040,
+  "timestampMs": 277740,
+  "confidence": 1
+ },
+ {
+  "text": " mit.",
+  "startMs": 278250,
+  "endMs": 278440,
+  "timestampMs": 278345,
+  "confidence": 1
+ },
+ {
+  "text": " Weil",
+  "startMs": 278650,
+  "endMs": 278651,
+  "timestampMs": 278650,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 278660,
+  "endMs": 278860,
+  "timestampMs": 278760,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 278860,
+  "endMs": 279010,
+  "timestampMs": 278935,
+  "confidence": 1
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 279010,
+  "endMs": 279470,
+  "timestampMs": 279240,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 279550,
+  "endMs": 279680,
+  "timestampMs": 279615,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 279680,
+  "endMs": 279870,
+  "timestampMs": 279775,
+  "confidence": 1
+ },
+ {
+  "text": " vierzehntausend",
+  "startMs": 279870,
+  "endMs": 280820,
+  "timestampMs": 280345,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 280820,
+  "endMs": 281330,
+  "timestampMs": 281075,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 281330,
+  "endMs": 281480,
+  "timestampMs": 281405,
+  "confidence": 1
+ },
+ {
+  "text": " Stunde",
+  "startMs": 281480,
+  "endMs": 281780,
+  "timestampMs": 281630,
+  "confidence": 1
+ },
+ {
+  "text": " extrem",
+  "startMs": 281900,
+  "endMs": 282100,
+  "timestampMs": 282000,
+  "confidence": 1
+ },
+ {
+  "text": " schnell",
+  "startMs": 282100,
+  "endMs": 282450,
+  "timestampMs": 282275,
+  "confidence": 1
+ },
+ {
+  "text": " bewegen,",
+  "startMs": 282460,
+  "endMs": 283020,
+  "timestampMs": 282740,
+  "confidence": 1
+ },
+ {
+  "text": " ticken",
+  "startMs": 283060,
+  "endMs": 283260,
+  "timestampMs": 283160,
+  "confidence": 1
+ },
+ {
+  "text": " ihre",
+  "startMs": 283260,
+  "endMs": 283480,
+  "timestampMs": 283370,
+  "confidence": 1
+ },
+ {
+  "text": " Atomuhren",
+  "startMs": 283480,
+  "endMs": 283960,
+  "timestampMs": 283720,
+  "confidence": 1
+ },
+ {
+  "text": " laut",
+  "startMs": 283970,
+  "endMs": 284190,
+  "timestampMs": 284080,
+  "confidence": 1
+ },
+ {
+  "text": " spezieller",
+  "startMs": 284190,
+  "endMs": 284740,
+  "timestampMs": 284465,
+  "confidence": 1
+ },
+ {
+  "text": " Relativitätstheorie",
+  "startMs": 284740,
+  "endMs": 285760,
+  "timestampMs": 285250,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 285830,
+  "endMs": 285950,
+  "timestampMs": 285890,
+  "confidence": 1
+ },
+ {
+  "text": " Tag",
+  "startMs": 286010,
+  "endMs": 286150,
+  "timestampMs": 286080,
+  "confidence": 1
+ },
+ {
+  "text": " etwa",
+  "startMs": 286150,
+  "endMs": 286340,
+  "timestampMs": 286245,
+  "confidence": 1
+ },
+ {
+  "text": " sieben",
+  "startMs": 286420,
+  "endMs": 286690,
+  "timestampMs": 286555,
+  "confidence": 1
+ },
+ {
+  "text": " Mikrosekunden",
+  "startMs": 286690,
+  "endMs": 287390,
+  "timestampMs": 287040,
+  "confidence": 1
+ },
+ {
+  "text": " langsamer",
+  "startMs": 287390,
+  "endMs": 287980,
+  "timestampMs": 287685,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 287980,
+  "endMs": 288170,
+  "timestampMs": 288075,
+  "confidence": 1
+ },
+ {
+  "text": " unsere",
+  "startMs": 288170,
+  "endMs": 288540,
+  "timestampMs": 288355,
+  "confidence": 1
+ },
+ {
+  "text": " Uhren",
+  "startMs": 288540,
+  "endMs": 288830,
+  "timestampMs": 288685,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 288830,
+  "endMs": 288960,
+  "timestampMs": 288895,
+  "confidence": 1
+ },
+ {
+  "text": " Boden.",
+  "startMs": 288960,
+  "endMs": 289500,
+  "timestampMs": 289230,
+  "confidence": 1
+ },
+ {
+  "text": " Gleichzeitig",
+  "startMs": 289530,
+  "endMs": 289990,
+  "timestampMs": 289760,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 289990,
+  "endMs": 290080,
+  "timestampMs": 290035,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 290160,
+  "endMs": 290240,
+  "timestampMs": 290200,
+  "confidence": 1
+ },
+ {
+  "text": " Schwerkraft",
+  "startMs": 290240,
+  "endMs": 290590,
+  "timestampMs": 290415,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 290690,
+  "endMs": 290800,
+  "timestampMs": 290745,
+  "confidence": 1
+ },
+ {
+  "text": " Erde",
+  "startMs": 290800,
+  "endMs": 290960,
+  "timestampMs": 290880,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 290960,
+  "endMs": 291040,
+  "timestampMs": 291000,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzigtausend",
+  "startMs": 291040,
+  "endMs": 291800,
+  "timestampMs": 291420,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 291800,
+  "endMs": 292160,
+  "timestampMs": 291980,
+  "confidence": 1
+ },
+ {
+  "text": " Höhe",
+  "startMs": 292190,
+  "endMs": 292390,
+  "timestampMs": 292290,
+  "confidence": 1
+ },
+ {
+  "text": " aber",
+  "startMs": 292390,
+  "endMs": 292550,
+  "timestampMs": 292470,
+  "confidence": 1
+ },
+ {
+  "text": " deutlich",
+  "startMs": 292550,
+  "endMs": 293000,
+  "timestampMs": 292775,
+  "confidence": 1
+ },
+ {
+  "text": " schwächer",
+  "startMs": 293040,
+  "endMs": 293380,
+  "timestampMs": 293210,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 293380,
+  "endMs": 293520,
+  "timestampMs": 293450,
+  "confidence": 1
+ },
+ {
+  "text": " hier",
+  "startMs": 293630,
+  "endMs": 293870,
+  "timestampMs": 293750,
+  "confidence": 1
+ },
+ {
+  "text": " unten",
+  "startMs": 293870,
+  "endMs": 294220,
+  "timestampMs": 294045,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 294220,
+  "endMs": 294430,
+  "timestampMs": 294325,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 294430,
+  "endMs": 294610,
+  "timestampMs": 294520,
+  "confidence": 1
+ },
+ {
+  "text": " Straße.",
+  "startMs": 295130,
+  "endMs": 295380,
+  "timestampMs": 295255,
+  "confidence": 1
+ },
+ {
+  "text": " Laut",
+  "startMs": 295400,
+  "endMs": 295550,
+  "timestampMs": 295475,
+  "confidence": 1
+ },
+ {
+  "text": " allgemeiner",
+  "startMs": 295680,
+  "endMs": 296130,
+  "timestampMs": 295905,
+  "confidence": 1
+ },
+ {
+  "text": " Relativitätstheorie",
+  "startMs": 296130,
+  "endMs": 297130,
+  "timestampMs": 296630,
+  "confidence": 1
+ },
+ {
+  "text": " laufen",
+  "startMs": 297130,
+  "endMs": 297430,
+  "timestampMs": 297280,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 297430,
+  "endMs": 297580,
+  "timestampMs": 297505,
+  "confidence": 1
+ },
+ {
+  "text": " Atomuhren",
+  "startMs": 297580,
+  "endMs": 298030,
+  "timestampMs": 297805,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 298030,
+  "endMs": 298130,
+  "timestampMs": 298080,
+  "confidence": 1
+ },
+ {
+  "text": " schwächeren",
+  "startMs": 298130,
+  "endMs": 298720,
+  "timestampMs": 298425,
+  "confidence": 1
+ },
+ {
+  "text": " Schwerefeld",
+  "startMs": 298720,
+  "endMs": 299230,
+  "timestampMs": 298975,
+  "confidence": 0
+ },
+ {
+  "text": " deshalb",
+  "startMs": 299230,
+  "endMs": 299630,
+  "timestampMs": 299430,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 299680,
+  "endMs": 299790,
+  "timestampMs": 299735,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 299790,
+  "endMs": 300000,
+  "timestampMs": 299895,
+  "confidence": 1
+ },
+ {
+  "text": " fünfundvierzig",
+  "startMs": 300000,
+  "endMs": 300470,
+  "timestampMs": 300235,
+  "confidence": 0
+ },
+ {
+  "text": " Mikrosekunden",
+  "startMs": 300470,
+  "endMs": 301300,
+  "timestampMs": 300885,
+  "confidence": 1
+ },
+ {
+  "text": " pro",
+  "startMs": 301350,
+  "endMs": 301540,
+  "timestampMs": 301445,
+  "confidence": 1
+ },
+ {
+  "text": " Tag",
+  "startMs": 301540,
+  "endMs": 301740,
+  "timestampMs": 301640,
+  "confidence": 1
+ },
+ {
+  "text": " schneller.",
+  "startMs": 301740,
+  "endMs": 302510,
+  "timestampMs": 302125,
+  "confidence": 1
+ },
+ {
+  "text": " Zählt",
+  "startMs": 302690,
+  "endMs": 302980,
+  "timestampMs": 302835,
+  "confidence": 1
+ },
+ {
+  "text": " man",
+  "startMs": 302980,
+  "endMs": 303150,
+  "timestampMs": 303065,
+  "confidence": 1
+ },
+ {
+  "text": " beide",
+  "startMs": 303150,
+  "endMs": 303440,
+  "timestampMs": 303295,
+  "confidence": 1
+ },
+ {
+  "text": " Effekte",
+  "startMs": 303440,
+  "endMs": 303830,
+  "timestampMs": 303635,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen,",
+  "startMs": 303830,
+  "endMs": 304400,
+  "timestampMs": 304115,
+  "confidence": 1
+ },
+ {
+  "text": " gehen",
+  "startMs": 304430,
+  "endMs": 304680,
+  "timestampMs": 304555,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 304710,
+  "endMs": 304790,
+  "timestampMs": 304750,
+  "confidence": 1
+ },
+ {
+  "text": " Satellitenuhren",
+  "startMs": 304860,
+  "endMs": 305710,
+  "timestampMs": 305285,
+  "confidence": 1
+ },
+ {
+  "text": " jeden",
+  "startMs": 305710,
+  "endMs": 306000,
+  "timestampMs": 305855,
+  "confidence": 1
+ },
+ {
+  "text": " einzelnen",
+  "startMs": 306000,
+  "endMs": 306440,
+  "timestampMs": 306220,
+  "confidence": 1
+ },
+ {
+  "text": " Tag",
+  "startMs": 306520,
+  "endMs": 306680,
+  "timestampMs": 306600,
+  "confidence": 1
+ },
+ {
+  "text": " achtunddreißig",
+  "startMs": 306680,
+  "endMs": 307140,
+  "timestampMs": 306910,
+  "confidence": 0
+ },
+ {
+  "text": " Mikrosekunden",
+  "startMs": 307140,
+  "endMs": 307710,
+  "timestampMs": 307425,
+  "confidence": 1
+ },
+ {
+  "text": " vor.",
+  "startMs": 307720,
+  "endMs": 308720,
+  "timestampMs": 308220,
+  "confidence": 1
+ },
+ {
+  "text": " Ohne",
+  "startMs": 308720,
+  "endMs": 308910,
+  "timestampMs": 308815,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 308920,
+  "endMs": 309130,
+  "timestampMs": 309025,
+  "confidence": 1
+ },
+ {
+  "text": " eingebaute",
+  "startMs": 309130,
+  "endMs": 309650,
+  "timestampMs": 309390,
+  "confidence": 1
+ },
+ {
+  "text": " relativistische",
+  "startMs": 309660,
+  "endMs": 310460,
+  "timestampMs": 310060,
+  "confidence": 1
+ },
+ {
+  "text": " Korrektur",
+  "startMs": 310460,
+  "endMs": 310880,
+  "timestampMs": 310670,
+  "confidence": 1
+ },
+ {
+  "text": " würde",
+  "startMs": 311180,
+  "endMs": 311240,
+  "timestampMs": 311210,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 311240,
+  "endMs": 311440,
+  "timestampMs": 311340,
+  "confidence": 1
+ },
+ {
+  "text": " jeden",
+  "startMs": 311450,
+  "endMs": 311720,
+  "timestampMs": 311585,
+  "confidence": 1
+ },
+ {
+  "text": " Tag",
+  "startMs": 311720,
+  "endMs": 311880,
+  "timestampMs": 311800,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 311880,
+  "endMs": 312030,
+  "timestampMs": 311955,
+  "confidence": 1
+ },
+ {
+  "text": " Positionsfehler",
+  "startMs": 312040,
+  "endMs": 312940,
+  "timestampMs": 312490,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 312940,
+  "endMs": 313100,
+  "timestampMs": 313020,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 313100,
+  "endMs": 313280,
+  "timestampMs": 313190,
+  "confidence": 1
+ },
+ {
+  "text": " elf",
+  "startMs": 313280,
+  "endMs": 313530,
+  "timestampMs": 313405,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometern",
+  "startMs": 313530,
+  "endMs": 313860,
+  "timestampMs": 313695,
+  "confidence": 1
+ },
+ {
+  "text": " aufsummieren",
+  "startMs": 313860,
+  "endMs": 314360,
+  "timestampMs": 314110,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 314360,
+  "endMs": 314600,
+  "timestampMs": 314480,
+  "confidence": 0
+ },
+ {
+  "text": " das",
+  "startMs": 314600,
+  "endMs": 314601,
+  "timestampMs": 314600,
+  "confidence": 1
+ },
+ {
+  "text": " gesamte",
+  "startMs": 314780,
+  "endMs": 314910,
+  "timestampMs": 314845,
+  "confidence": 1
+ },
+ {
+  "text": " System",
+  "startMs": 314990,
+  "endMs": 315260,
+  "timestampMs": 315125,
+  "confidence": 1
+ },
+ {
+  "text": " wäre",
+  "startMs": 315310,
+  "endMs": 315480,
+  "timestampMs": 315395,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 315620,
+  "endMs": 315800,
+  "timestampMs": 315710,
+  "confidence": 1
+ },
+ {
+  "text": " wenigen",
+  "startMs": 315800,
+  "endMs": 316170,
+  "timestampMs": 315985,
+  "confidence": 1
+ },
+ {
+  "text": " Stunden",
+  "startMs": 316180,
+  "endMs": 316560,
+  "timestampMs": 316370,
+  "confidence": 1
+ },
+ {
+  "text": " völlig",
+  "startMs": 316560,
+  "endMs": 316920,
+  "timestampMs": 316740,
+  "confidence": 1
+ },
+ {
+  "text": " unbrauchbar!",
+  "startMs": 317040,
+  "endMs": 317760,
+  "timestampMs": 317400,
+  "confidence": 1
+ },
+ {
+  "text": " Fassen",
+  "startMs": 317840,
+  "endMs": 318160,
+  "timestampMs": 318000,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 318160,
+  "endMs": 318350,
+  "timestampMs": 318255,
+  "confidence": 1
+ },
+ {
+  "text": " also",
+  "startMs": 318610,
+  "endMs": 318611,
+  "timestampMs": 318610,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen,",
+  "startMs": 318900,
+  "endMs": 319260,
+  "timestampMs": 319080,
+  "confidence": 1
+ },
+ {
+  "text": " was",
+  "startMs": 319260,
+  "endMs": 319450,
+  "timestampMs": 319355,
+  "confidence": 1
+ },
+ {
+  "text": " jedes",
+  "startMs": 319450,
+  "endMs": 319770,
+  "timestampMs": 319610,
+  "confidence": 1
+ },
+ {
+  "text": " Mal",
+  "startMs": 319770,
+  "endMs": 319960,
+  "timestampMs": 319865,
+  "confidence": 1
+ },
+ {
+  "text": " passiert,",
+  "startMs": 319960,
+  "endMs": 320550,
+  "timestampMs": 320255,
+  "confidence": 1
+ },
+ {
+  "text": " wenn",
+  "startMs": 320650,
+  "endMs": 320870,
+  "timestampMs": 320760,
+  "confidence": 1
+ },
+ {
+  "text": " du",
+  "startMs": 320870,
+  "endMs": 320940,
+  "timestampMs": 320905,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 321060,
+  "endMs": 321190,
+  "timestampMs": 321125,
+  "confidence": 1
+ },
+ {
+  "text": " kurz",
+  "startMs": 321190,
+  "endMs": 321450,
+  "timestampMs": 321320,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 321450,
+  "endMs": 321630,
+  "timestampMs": 321540,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 321720,
+  "endMs": 321830,
+  "timestampMs": 321775,
+  "confidence": 1
+ },
+ {
+  "text": " Karte",
+  "startMs": 321830,
+  "endMs": 322150,
+  "timestampMs": 321990,
+  "confidence": 1
+ },
+ {
+  "text": " schaust:",
+  "startMs": 322150,
+  "endMs": 322840,
+  "timestampMs": 322495,
+  "confidence": 1
+ },
+ {
+  "text": " Über",
+  "startMs": 323160,
+  "endMs": 323161,
+  "timestampMs": 323160,
+  "confidence": 1
+ },
+ {
+  "text": " zwanzigtausend",
+  "startMs": 323160,
+  "endMs": 324140,
+  "timestampMs": 323650,
+  "confidence": 0
+ },
+ {
+  "text": " Kilometer",
+  "startMs": 324140,
+  "endMs": 324600,
+  "timestampMs": 324370,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 324600,
+  "endMs": 324860,
+  "timestampMs": 324730,
+  "confidence": 1
+ },
+ {
+  "text": " dir",
+  "startMs": 324860,
+  "endMs": 325020,
+  "timestampMs": 324940,
+  "confidence": 1
+ },
+ {
+  "text": " rasen",
+  "startMs": 325020,
+  "endMs": 325260,
+  "timestampMs": 325140,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 325290,
+  "endMs": 325490,
+  "timestampMs": 325390,
+  "confidence": 1
+ },
+ {
+  "text": " dreißig",
+  "startMs": 325490,
+  "endMs": 325800,
+  "timestampMs": 325645,
+  "confidence": 0
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 325800,
+  "endMs": 326320,
+  "timestampMs": 326060,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 326360,
+  "endMs": 326440,
+  "timestampMs": 326400,
+  "confidence": 1
+ },
+ {
+  "text": " Atomuhren,",
+  "startMs": 326490,
+  "endMs": 327050,
+  "timestampMs": 326770,
+  "confidence": 1
+ },
+ {
+  "text": " deren",
+  "startMs": 327180,
+  "endMs": 327310,
+  "timestampMs": 327245,
+  "confidence": 1
+ },
+ {
+  "text": " Takt",
+  "startMs": 327310,
+  "endMs": 327520,
+  "timestampMs": 327415,
+  "confidence": 1
+ },
+ {
+  "text": " sogar",
+  "startMs": 327520,
+  "endMs": 327890,
+  "timestampMs": 327705,
+  "confidence": 1
+ },
+ {
+  "text": " Einsteins",
+  "startMs": 327960,
+  "endMs": 328320,
+  "timestampMs": 328140,
+  "confidence": 1
+ },
+ {
+  "text": " Relativitätstheorie",
+  "startMs": 328320,
+  "endMs": 329250,
+  "timestampMs": 328785,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 329250,
+  "endMs": 329380,
+  "timestampMs": 329315,
+  "confidence": 1
+ },
+ {
+  "text": " einberechnet.",
+  "startMs": 329380,
+  "endMs": 330100,
+  "timestampMs": 329740,
+  "confidence": 1
+ },
+ {
+  "text": " Ihre",
+  "startMs": 330390,
+  "endMs": 330391,
+  "timestampMs": 330390,
+  "confidence": 1
+ },
+ {
+  "text": " Funksignale",
+  "startMs": 330570,
+  "endMs": 331050,
+  "timestampMs": 330810,
+  "confidence": 1
+ },
+ {
+  "text": " rasen",
+  "startMs": 331050,
+  "endMs": 331350,
+  "timestampMs": 331200,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 331350,
+  "endMs": 331530,
+  "timestampMs": 331440,
+  "confidence": 1
+ },
+ {
+  "text": " Lichtgeschwindigkeit",
+  "startMs": 331530,
+  "endMs": 332750,
+  "timestampMs": 332140,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 332860,
+  "endMs": 333070,
+  "timestampMs": 332965,
+  "confidence": 1
+ },
+ {
+  "text": " Ionosphäre",
+  "startMs": 333070,
+  "endMs": 333730,
+  "timestampMs": 333400,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 333730,
+  "endMs": 333910,
+  "timestampMs": 333820,
+  "confidence": 1
+ },
+ {
+  "text": " Atmosphäre",
+  "startMs": 333910,
+  "endMs": 334570,
+  "timestampMs": 334240,
+  "confidence": 1
+ },
+ {
+  "text": " hinab",
+  "startMs": 334570,
+  "endMs": 334870,
+  "timestampMs": 334720,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 334870,
+  "endMs": 335140,
+  "timestampMs": 335005,
+  "confidence": 1
+ },
+ {
+  "text": " deinen",
+  "startMs": 335140,
+  "endMs": 335440,
+  "timestampMs": 335290,
+  "confidence": 1
+ },
+ {
+  "text": " winzigen",
+  "startMs": 335440,
+  "endMs": 335840,
+  "timestampMs": 335640,
+  "confidence": 1
+ },
+ {
+  "text": " Empfänger.",
+  "startMs": 335840,
+  "endMs": 336490,
+  "timestampMs": 336165,
+  "confidence": 1
+ },
+ {
+  "text": " Aus",
+  "startMs": 336640,
+  "endMs": 336641,
+  "timestampMs": 336640,
+  "confidence": 1
+ },
+ {
+  "text": " mindestens",
+  "startMs": 336680,
+  "endMs": 337140,
+  "timestampMs": 336910,
+  "confidence": 1
+ },
+ {
+  "text": " vier",
+  "startMs": 337140,
+  "endMs": 337330,
+  "timestampMs": 337235,
+  "confidence": 0
+ },
+ {
+  "text": " Satelliten",
+  "startMs": 337330,
+  "endMs": 337790,
+  "timestampMs": 337560,
+  "confidence": 1
+ },
+ {
+  "text": " berechnet",
+  "startMs": 337790,
+  "endMs": 338170,
+  "timestampMs": 337980,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 338240,
+  "endMs": 338470,
+  "timestampMs": 338355,
+  "confidence": 1
+ },
+ {
+  "text": " Smartphone",
+  "startMs": 338560,
+  "endMs": 338940,
+  "timestampMs": 338750,
+  "confidence": 1
+ },
+ {
+  "text": " gleichzeitig",
+  "startMs": 338970,
+  "endMs": 339450,
+  "timestampMs": 339210,
+  "confidence": 1
+ },
+ {
+  "text": " seine",
+  "startMs": 339460,
+  "endMs": 339730,
+  "timestampMs": 339595,
+  "confidence": 1
+ },
+ {
+  "text": " genaue",
+  "startMs": 339770,
+  "endMs": 340070,
+  "timestampMs": 339920,
+  "confidence": 1
+ },
+ {
+  "text": " Position",
+  "startMs": 340170,
+  "endMs": 340550,
+  "timestampMs": 340360,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 340550,
+  "endMs": 340660,
+  "timestampMs": 340605,
+  "confidence": 1
+ },
+ {
+  "text": " Raum",
+  "startMs": 340660,
+  "endMs": 340890,
+  "timestampMs": 340775,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 340890,
+  "endMs": 340920,
+  "timestampMs": 340905,
+  "confidence": 1
+ },
+ {
+  "text": " korrigiert",
+  "startMs": 341040,
+  "endMs": 341630,
+  "timestampMs": 341335,
+  "confidence": 1
+ },
+ {
+  "text": " seine",
+  "startMs": 341630,
+  "endMs": 341920,
+  "timestampMs": 341775,
+  "confidence": 1
+ },
+ {
+  "text": " eigene",
+  "startMs": 341920,
+  "endMs": 342270,
+  "timestampMs": 342095,
+  "confidence": 1
+ },
+ {
+  "text": " billige",
+  "startMs": 342270,
+  "endMs": 342640,
+  "timestampMs": 342455,
+  "confidence": 1
+ },
+ {
+  "text": " Quarzuhr",
+  "startMs": 342680,
+  "endMs": 343150,
+  "timestampMs": 342915,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 343330,
+  "endMs": 343331,
+  "timestampMs": 343330,
+  "confidence": 1
+ },
+ {
+  "text": " wenige",
+  "startMs": 343360,
+  "endMs": 343860,
+  "timestampMs": 343610,
+  "confidence": 1
+ },
+ {
+  "text": " Nanosekunden",
+  "startMs": 343860,
+  "endMs": 344500,
+  "timestampMs": 344180,
+  "confidence": 1
+ },
+ {
+  "text": " herunter.",
+  "startMs": 344500,
+  "endMs": 345500,
+  "timestampMs": 345000,
+  "confidence": 1
+ },
+ {
+  "text": " All",
+  "startMs": 345670,
+  "endMs": 345671,
+  "timestampMs": 345670,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 345680,
+  "endMs": 345840,
+  "timestampMs": 345760,
+  "confidence": 1
+ },
+ {
+  "text": " geschieht",
+  "startMs": 345840,
+  "endMs": 346360,
+  "timestampMs": 346100,
+  "confidence": 1
+ },
+ {
+  "text": " völlig",
+  "startMs": 346360,
+  "endMs": 346750,
+  "timestampMs": 346555,
+  "confidence": 1
+ },
+ {
+  "text": " passiv,",
+  "startMs": 346810,
+  "endMs": 347220,
+  "timestampMs": 347015,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 347280,
+  "endMs": 347450,
+  "timestampMs": 347365,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 347450,
+  "endMs": 347680,
+  "timestampMs": 347565,
+  "confidence": 1
+ },
+ {
+  "text": " einzigen",
+  "startMs": 347810,
+  "endMs": 348200,
+  "timestampMs": 348005,
+  "confidence": 1
+ },
+ {
+  "text": " Funkspruch",
+  "startMs": 348200,
+  "endMs": 348770,
+  "timestampMs": 348485,
+  "confidence": 1
+ },
+ {
+  "text": " zurück",
+  "startMs": 348770,
+  "endMs": 349180,
+  "timestampMs": 348975,
+  "confidence": 1
+ },
+ {
+  "text": " ins",
+  "startMs": 349180,
+  "endMs": 349310,
+  "timestampMs": 349245,
+  "confidence": 1
+ },
+ {
+  "text": " All",
+  "startMs": 349520,
+  "endMs": 349780,
+  "timestampMs": 349650,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 349780,
+  "endMs": 349920,
+  "timestampMs": 349850,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 349920,
+  "endMs": 349950,
+  "timestampMs": 349935,
+  "confidence": 1
+ },
+ {
+  "text": " innerhalb",
+  "startMs": 349950,
+  "endMs": 350410,
+  "timestampMs": 350180,
+  "confidence": 1
+ },
+ {
+  "text": " von",
+  "startMs": 350530,
+  "endMs": 350640,
+  "timestampMs": 350585,
+  "confidence": 1
+ },
+ {
+  "text": " Sekundenbruchteilen,",
+  "startMs": 350670,
+  "endMs": 351840,
+  "timestampMs": 351255,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 351840,
+  "endMs": 352130,
+  "timestampMs": 351985,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 352130,
+  "endMs": 352240,
+  "timestampMs": 352185,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 352240,
+  "endMs": 352400,
+  "timestampMs": 352320,
+  "confidence": 1
+ },
+ {
+  "text": " Moment,",
+  "startMs": 352400,
+  "endMs": 352870,
+  "timestampMs": 352635,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 352950,
+  "endMs": 352980,
+  "timestampMs": 352965,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 352980,
+  "endMs": 353150,
+  "timestampMs": 353065,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 353150,
+  "endMs": 353320,
+  "timestampMs": 353235,
+  "confidence": 1
+ },
+ {
+  "text": " kleine",
+  "startMs": 353320,
+  "endMs": 353660,
+  "timestampMs": 353490,
+  "confidence": 1
+ },
+ {
+  "text": " blaue",
+  "startMs": 353670,
+  "endMs": 353950,
+  "timestampMs": 353810,
+  "confidence": 1
+ },
+ {
+  "text": " Punkt",
+  "startMs": 353950,
+  "endMs": 354370,
+  "timestampMs": 354160,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 354420,
+  "endMs": 354530,
+  "timestampMs": 354475,
+  "confidence": 1
+ },
+ {
+  "text": " deinem",
+  "startMs": 354530,
+  "endMs": 354740,
+  "timestampMs": 354635,
+  "confidence": 1
+ },
+ {
+  "text": " Bildschirm",
+  "startMs": 354740,
+  "endMs": 355100,
+  "timestampMs": 354920,
+  "confidence": 1
+ },
+ {
+  "text": " erscheint.",
+  "startMs": 355100,
+  "endMs": 355530,
+  "timestampMs": 355315,
+  "confidence": 1
+ }
+]

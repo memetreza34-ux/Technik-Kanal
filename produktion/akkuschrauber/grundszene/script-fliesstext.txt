@@ -1,0 +1,4 @@
+Der Bit dreht sich. Warum stehen die Spulen still?
+Drei zeitversetzte Ströme lassen ihr Magnetfeld im Kreis wandern.
+Der Rotor ist ein Magnet. Er folgt dem Feld.
+Das Getriebe senkt die Drehzahl am Bit und erhöht das Drehmoment.

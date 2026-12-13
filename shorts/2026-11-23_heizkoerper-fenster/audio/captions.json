@@ -1,0 +1,226 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 280,
+  "endMs": 310,
+  "timestampMs": 295,
+  "confidence": 1
+ },
+ {
+  "text": " hängt",
+  "startMs": 310,
+  "endMs": 680,
+  "timestampMs": 495,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 680,
+  "endMs": 860,
+  "timestampMs": 770,
+  "confidence": 0
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 860,
+  "endMs": 1530,
+  "timestampMs": 1195,
+  "confidence": 1
+ },
+ {
+  "text": " fast",
+  "startMs": 1530,
+  "endMs": 1780,
+  "timestampMs": 1655,
+  "confidence": 1
+ },
+ {
+  "text": " immer",
+  "startMs": 1780,
+  "endMs": 2090,
+  "timestampMs": 1935,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 2090,
+  "endMs": 2460,
+  "timestampMs": 2275,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 2460,
+  "endMs": 2770,
+  "timestampMs": 2615,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 2770,
+  "endMs": 2930,
+  "timestampMs": 2850,
+  "confidence": 1
+ },
+ {
+  "text": " Fenster?",
+  "startMs": 2990,
+  "endMs": 3660,
+  "timestampMs": 3325,
+  "confidence": 1
+ },
+ {
+  "text": " Am",
+  "startMs": 3660,
+  "endMs": 3780,
+  "timestampMs": 3720,
+  "confidence": 1
+ },
+ {
+  "text": " kalten",
+  "startMs": 3780,
+  "endMs": 4140,
+  "timestampMs": 3960,
+  "confidence": 1
+ },
+ {
+  "text": " Glas",
+  "startMs": 4140,
+  "endMs": 4360,
+  "timestampMs": 4250,
+  "confidence": 1
+ },
+ {
+  "text": " fällt",
+  "startMs": 4370,
+  "endMs": 4750,
+  "timestampMs": 4560,
+  "confidence": 1
+ },
+ {
+  "text": " eisige",
+  "startMs": 4750,
+  "endMs": 5110,
+  "timestampMs": 4930,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 5110,
+  "endMs": 5200,
+  "timestampMs": 5155,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 5360,
+  "endMs": 5710,
+  "timestampMs": 5535,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 5770,
+  "endMs": 5960,
+  "timestampMs": 5865,
+  "confidence": 1
+ },
+ {
+  "text": " unten.",
+  "startMs": 5960,
+  "endMs": 6410,
+  "timestampMs": 6185,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 6480,
+  "endMs": 6550,
+  "timestampMs": 6515,
+  "confidence": 1
+ },
+ {
+  "text": " Heizkörper",
+  "startMs": 6550,
+  "endMs": 7010,
+  "timestampMs": 6780,
+  "confidence": 1
+ },
+ {
+  "text": " erwärmt",
+  "startMs": 7070,
+  "endMs": 7460,
+  "timestampMs": 7265,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 7500,
+  "endMs": 7560,
+  "timestampMs": 7530,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 7560,
+  "endMs": 7960,
+  "timestampMs": 7760,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 7960,
+  "endMs": 8110,
+  "timestampMs": 8035,
+  "confidence": 1
+ },
+ {
+  "text": " verteilt",
+  "startMs": 8110,
+  "endMs": 8510,
+  "timestampMs": 8310,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 8510,
+  "endMs": 8660,
+  "timestampMs": 8585,
+  "confidence": 1
+ },
+ {
+  "text": " Wärme",
+  "startMs": 8660,
+  "endMs": 8960,
+  "timestampMs": 8810,
+  "confidence": 1
+ },
+ {
+  "text": " gleichmäßig",
+  "startMs": 8960,
+  "endMs": 9590,
+  "timestampMs": 9275,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 9610,
+  "endMs": 9660,
+  "timestampMs": 9635,
+  "confidence": 1
+ },
+ {
+  "text": " ganzen",
+  "startMs": 9720,
+  "endMs": 10000,
+  "timestampMs": 9860,
+  "confidence": 1
+ },
+ {
+  "text": " Raum.",
+  "startMs": 10020,
+  "endMs": 10370,
+  "timestampMs": 10195,
+  "confidence": 1
+ }
+]

@@ -1,0 +1,16 @@
+{
+  "format": "short-9x16",
+  "title": "Warum wird eine Steckdose beim E-Auto-Laden heiß?",
+  "status": "draft",
+  "scene": "steckdose-dauerlast",
+  "style": "frame",
+  "theme": "light",
+  "overlays": true,
+  "scenes": [
+    {"id": "frage", "text": "Eine normale Steckdose ist für dreitausendsechshundert Watt ausgelegt. Trotzdem kann sie beim E-Auto-Laden glühend heiß werden und schmoren. Warum?"},
+    {"id": "vergleich", "text": "Der Unterschied liegt zwischen kurzer Spitze und stundenlanger Dauerlast. Ein Wasserkocher zieht zwar rund zweitausend Watt, schaltet aber nach zwei Minuten wieder ab. Das Metall hat danach genug Zeit zum Abkühlen. Ein E-Auto dagegen zieht zehn bis sechzehn Ampere, oft acht bis zwölf Stunden am Stück, ohne eine einzige Pause."},
+    {"id": "kontakt", "text": "Schauen wir in die Steckdose hinein. Der komplette Strom fließt über zwei kleine Federkontakte aus Messing, die den Steckerstift nur an einer winzigen Fläche berühren. Genau an dieser schmalen Berührungsfläche entsteht ein Übergangswiderstand. Dort verwandelt sich ein Teil des Stroms direkt in Wärme."},
+    {"id": "teufelskreis", "text": "Durch die stundenlange Hitze dehnt sich das Messing aus und verliert langsam seine Spannkraft. Der Kontakt wird lockerer, der Widerstand steigt weiter, und es entsteht noch mehr Hitze. Ein gefährlicher Teufelskreis, bis das Gehäuse schmilzt."},
+    {"id": "loesung", "text": "Eine blaue Campingdose oder eine Wallbox hat viel größere, geklemmte Kontaktflächen für echten Dauerstrom, so bleibt der Stecker auch nach zehn Stunden kühl."}
+  ]
+}

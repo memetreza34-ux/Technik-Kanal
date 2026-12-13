@@ -1,0 +1,240 @@
+[
+ {
+  "text": "Ein",
+  "startMs": 210,
+  "endMs": 211,
+  "timestampMs": 210,
+  "confidence": 1
+ },
+ {
+  "text": " Aufzugsseil",
+  "startMs": 210,
+  "endMs": 910,
+  "timestampMs": 560,
+  "confidence": 0
+ },
+ {
+  "text": " reißt,",
+  "startMs": 910,
+  "endMs": 1430,
+  "timestampMs": 1170,
+  "confidence": 1
+ },
+ {
+  "text": " warum",
+  "startMs": 1630,
+  "endMs": 1850,
+  "timestampMs": 1740,
+  "confidence": 1
+ },
+ {
+  "text": " stürzt",
+  "startMs": 1850,
+  "endMs": 2110,
+  "timestampMs": 1980,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 2240,
+  "endMs": 2340,
+  "timestampMs": 2290,
+  "confidence": 1
+ },
+ {
+  "text": " Kabine",
+  "startMs": 2360,
+  "endMs": 2650,
+  "timestampMs": 2505,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 2650,
+  "endMs": 2880,
+  "timestampMs": 2765,
+  "confidence": 1
+ },
+ {
+  "text": " ab?",
+  "startMs": 2880,
+  "endMs": 3110,
+  "timestampMs": 2995,
+  "confidence": 1
+ },
+ {
+  "text": " Ein",
+  "startMs": 3190,
+  "endMs": 3320,
+  "timestampMs": 3255,
+  "confidence": 1
+ },
+ {
+  "text": " zweites",
+  "startMs": 3320,
+  "endMs": 3700,
+  "timestampMs": 3510,
+  "confidence": 1
+ },
+ {
+  "text": " Seil",
+  "startMs": 3700,
+  "endMs": 3920,
+  "timestampMs": 3810,
+  "confidence": 1
+ },
+ {
+  "text": " dreht",
+  "startMs": 3920,
+  "endMs": 4180,
+  "timestampMs": 4050,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 4210,
+  "endMs": 4410,
+  "timestampMs": 4310,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 4410,
+  "endMs": 4560,
+  "timestampMs": 4485,
+  "confidence": 1
+ },
+ {
+  "text": " Fliehkraftregler,",
+  "startMs": 4660,
+  "endMs": 5480,
+  "timestampMs": 5070,
+  "confidence": 1
+ },
+ {
+  "text": " bei",
+  "startMs": 5590,
+  "endMs": 5630,
+  "timestampMs": 5610,
+  "confidence": 1
+ },
+ {
+  "text": " Übertempo",
+  "startMs": 5630,
+  "endMs": 6120,
+  "timestampMs": 5875,
+  "confidence": 1
+ },
+ {
+  "text": " schlägt",
+  "startMs": 6160,
+  "endMs": 6530,
+  "timestampMs": 6345,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 6530,
+  "endMs": 6630,
+  "timestampMs": 6580,
+  "confidence": 1
+ },
+ {
+  "text": " aus.",
+  "startMs": 6630,
+  "endMs": 6850,
+  "timestampMs": 6740,
+  "confidence": 1
+ },
+ {
+  "text": " Er",
+  "startMs": 7090,
+  "endMs": 7091,
+  "timestampMs": 7090,
+  "confidence": 1
+ },
+ {
+  "text": " zieht",
+  "startMs": 7160,
+  "endMs": 7420,
+  "timestampMs": 7290,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 7420,
+  "endMs": 7690,
+  "timestampMs": 7555,
+  "confidence": 1
+ },
+ {
+  "text": " Bremskeile",
+  "startMs": 7690,
+  "endMs": 8340,
+  "timestampMs": 8015,
+  "confidence": 1
+ },
+ {
+  "text": " fest",
+  "startMs": 8340,
+  "endMs": 8610,
+  "timestampMs": 8475,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 8610,
+  "endMs": 8740,
+  "timestampMs": 8675,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 8740,
+  "endMs": 8940,
+  "timestampMs": 8840,
+  "confidence": 1
+ },
+ {
+  "text": " Schiene,",
+  "startMs": 8940,
+  "endMs": 9520,
+  "timestampMs": 9230,
+  "confidence": 1
+ },
+ {
+  "text": " rein",
+  "startMs": 9620,
+  "endMs": 9770,
+  "timestampMs": 9695,
+  "confidence": 1
+ },
+ {
+  "text": " mechanisch,",
+  "startMs": 9770,
+  "endMs": 10490,
+  "timestampMs": 10130,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 10490,
+  "endMs": 10500,
+  "timestampMs": 10495,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 10800,
+  "endMs": 10970,
+  "timestampMs": 10885,
+  "confidence": 1
+ },
+ {
+  "text": " Strom.",
+  "startMs": 11020,
+  "endMs": 11510,
+  "timestampMs": 11265,
+  "confidence": 1
+ }
+]

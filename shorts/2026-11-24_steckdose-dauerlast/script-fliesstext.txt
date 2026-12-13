@@ -1,0 +1,5 @@
+Eine normale Steckdose ist für dreitausendsechshundert Watt ausgelegt. Trotzdem kann sie beim E-Auto-Laden glühend heiß werden und schmoren. Warum?
+Der Unterschied liegt zwischen kurzer Spitze und stundenlanger Dauerlast. Ein Wasserkocher zieht zwar rund zweitausend Watt, schaltet aber nach zwei Minuten wieder ab. Das Metall hat danach genug Zeit zum Abkühlen. Ein E-Auto dagegen zieht zehn bis sechzehn Ampere, oft acht bis zwölf Stunden am Stück, ohne eine einzige Pause.
+Schauen wir in die Steckdose hinein. Der komplette Strom fließt über zwei kleine Federkontakte aus Messing, die den Steckerstift nur an einer winzigen Fläche berühren. Genau an dieser schmalen Berührungsfläche entsteht ein Übergangswiderstand. Dort verwandelt sich ein Teil des Stroms direkt in Wärme.
+Durch die stundenlange Hitze dehnt sich das Messing aus und verliert langsam seine Spannkraft. Der Kontakt wird lockerer, der Widerstand steigt weiter, und es entsteht noch mehr Hitze. Ein gefährlicher Teufelskreis, bis das Gehäuse schmilzt.
+Eine blaue Campingdose oder eine Wallbox hat viel größere, geklemmte Kontaktflächen für echten Dauerstrom, so bleibt der Stecker auch nach zehn Stunden kühl.

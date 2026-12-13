@@ -1,0 +1,5 @@
+Warum dreht der Motor?
+Drei zeitversetzte Wechselströme fließen durch die Spulen.
+Ihre Magnetfelder ergeben ein Drehfeld.
+Der Magnetrotor richtet sich danach aus und dreht mit.
+Er sitzt fest auf der Welle und treibt sie an.

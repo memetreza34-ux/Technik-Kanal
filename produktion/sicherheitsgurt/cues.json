@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "total_frames": 1005,
+  "slow_end": 3.3,
+  "jerk_start": 3.6,
+  "black_start": 6.0,
+  "mech1_start": 10.0,
+  "mech2_start": 19.1,
+  "outro_start": 28.9
+}

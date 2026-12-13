@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "total_frames": 1650,
+  "style": "default",
+  "accent_color": "orange",
+  "script": "/Volumes/T7/Technik-Ausgaben/rauchmelder-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/rauchmelder-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/rauchmelder-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/rauchmelder-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ALLTAGSTECHNIK",
+    "title": "Rauchmelder",
+    "sub": "Warum Licht ihn nicht täuscht",
+    "end": 2.4,
+    "accent_color": "orange",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    {
+      "start": 11.1,
+      "end": 15.8,
+      "label": "Messkammer",
+      "sub": "Schwarzes Zickzack-Labyrinth",
+      "ax": 0.14,
+      "ay": 0.25,
+      "dx": 0.50,
+      "dy": 0.50,
+      "track": "chamber",
+      "color": "orange"
+    },
+    {
+      "start": 16.2,
+      "end": 19.7,
+      "label": "Raumlicht blockiert",
+      "sub": "Schwarze Lamellen schlucken Licht",
+      "ax": 0.14,
+      "ay": 0.25,
+      "dx": 0.35,
+      "dy": 0.48,
+      "track": "labyrinth",
+      "color": "orange"
+    },
+    {
+      "start": 20.8,
+      "end": 25.8,
+      "label": "Infrarotdiode",
+      "sub": "Strahlt geradeaus in die Lichtfalle",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.36,
+      "dy": 0.48,
+      "track": "ir_led",
+      "color": "orange"
+    },
+    {
+      "start": 26.2,
+      "end": 32.6,
+      "label": "Lichtsensor (90°)",
+      "sub": "Abgeschirmt von der Trennwand",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.50,
+      "dy": 0.54,
+      "track": "sensor",
+      "color": "orange"
+    },
+    {
+      "start": 38.9,
+      "end": 43.8,
+      "label": "Streulicht-Effekt",
+      "sub": "Rauch lenkt Licht 90° um",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.50,
+      "dy": 0.48,
+      "track": "scatter",
+      "color": "orange"
+    },
+    {
+      "start": 44.6,
+      "end": 49.8,
+      "label": "Alarm-Kette",
+      "sub": "Sensor an Chip & Piezo-Summer",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.72,
+      "dy": 0.44,
+      "track": "piezo",
+      "color": "orange"
+    }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 6100, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 13500, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 16300, "vol": 0.35 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 20200, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 21500, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 38900, "vol": 0.32 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 44600, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav", "ms": 47500, "vol": 0.38 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 47650, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 50300, "vol": 0.28 }
+  ]
+}

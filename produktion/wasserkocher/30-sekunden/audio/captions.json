@@ -1,0 +1,513 @@
+[
+ {
+  "text": "Warum",
+  "startMs": 190,
+  "endMs": 310,
+  "timestampMs": 250,
+  "confidence": 1
+ },
+ {
+  "text": " schaltet",
+  "startMs": 440,
+  "endMs": 730,
+  "timestampMs": 585,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 800,
+  "endMs": 1050,
+  "timestampMs": 925,
+  "confidence": 1
+ },
+ {
+  "text": " Wasserkocher",
+  "startMs": 1050,
+  "endMs": 1770,
+  "timestampMs": 1410,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 1810,
+  "endMs": 2090,
+  "timestampMs": 1950,
+  "confidence": 1
+ },
+ {
+  "text": " dann",
+  "startMs": 2100,
+  "endMs": 2350,
+  "timestampMs": 2225,
+  "confidence": 1
+ },
+ {
+  "text": " ab,",
+  "startMs": 2350,
+  "endMs": 2620,
+  "timestampMs": 2485,
+  "confidence": 1
+ },
+ {
+  "text": " wenn",
+  "startMs": 2810,
+  "endMs": 2811,
+  "timestampMs": 2810,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 2830,
+  "endMs": 2940,
+  "timestampMs": 2885,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 2940,
+  "endMs": 3140,
+  "timestampMs": 3040,
+  "confidence": 1
+ },
+ {
+  "text": " kocht?",
+  "startMs": 3210,
+  "endMs": 3510,
+  "timestampMs": 3360,
+  "confidence": 1
+ },
+ {
+  "text": " Sobald",
+  "startMs": 3560,
+  "endMs": 3830,
+  "timestampMs": 3695,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 3860,
+  "endMs": 3861,
+  "timestampMs": 3860,
+  "confidence": 1
+ },
+ {
+  "text": " kräftig",
+  "startMs": 3960,
+  "endMs": 4290,
+  "timestampMs": 4125,
+  "confidence": 1
+ },
+ {
+  "text": " sprudelt,",
+  "startMs": 4290,
+  "endMs": 4750,
+  "timestampMs": 4520,
+  "confidence": 1
+ },
+ {
+  "text": " springt",
+  "startMs": 4850,
+  "endMs": 5070,
+  "timestampMs": 4960,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 5070,
+  "endMs": 5150,
+  "timestampMs": 5110,
+  "confidence": 1
+ },
+ {
+  "text": " Schalter",
+  "startMs": 5240,
+  "endMs": 5520,
+  "timestampMs": 5380,
+  "confidence": 1
+ },
+ {
+  "text": " plötzlich",
+  "startMs": 5570,
+  "endMs": 6000,
+  "timestampMs": 5785,
+  "confidence": 1
+ },
+ {
+  "text": " hoch.",
+  "startMs": 6110,
+  "endMs": 6370,
+  "timestampMs": 6240,
+  "confidence": 1
+ },
+ {
+  "text": " Im",
+  "startMs": 6480,
+  "endMs": 6500,
+  "timestampMs": 6490,
+  "confidence": 1
+ },
+ {
+  "text": " Griff",
+  "startMs": 6870,
+  "endMs": 6880,
+  "timestampMs": 6875,
+  "confidence": 1
+ },
+ {
+  "text": " führt",
+  "startMs": 7160,
+  "endMs": 7230,
+  "timestampMs": 7195,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 7230,
+  "endMs": 7400,
+  "timestampMs": 7315,
+  "confidence": 1
+ },
+ {
+  "text": " schmaler",
+  "startMs": 7400,
+  "endMs": 7850,
+  "timestampMs": 7625,
+  "confidence": 1
+ },
+ {
+  "text": " Kanal",
+  "startMs": 7850,
+  "endMs": 8140,
+  "timestampMs": 7995,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 8140,
+  "endMs": 8230,
+  "timestampMs": 8185,
+  "confidence": 1
+ },
+ {
+  "text": " heißen",
+  "startMs": 8310,
+  "endMs": 8710,
+  "timestampMs": 8510,
+  "confidence": 1
+ },
+ {
+  "text": " Dampf",
+  "startMs": 8710,
+  "endMs": 8990,
+  "timestampMs": 8850,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 8990,
+  "endMs": 9210,
+  "timestampMs": 9100,
+  "confidence": 1
+ },
+ {
+  "text": " unten.",
+  "startMs": 9320,
+  "endMs": 9780,
+  "timestampMs": 9550,
+  "confidence": 1
+ },
+ {
+  "text": " Dort",
+  "startMs": 9800,
+  "endMs": 10020,
+  "timestampMs": 9910,
+  "confidence": 1
+ },
+ {
+  "text": " trifft",
+  "startMs": 10260,
+  "endMs": 10370,
+  "timestampMs": 10315,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 10370,
+  "endMs": 10410,
+  "timestampMs": 10390,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 10560,
+  "endMs": 10620,
+  "timestampMs": 10590,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 10710,
+  "endMs": 10850,
+  "timestampMs": 10780,
+  "confidence": 1
+ },
+ {
+  "text": " Bimetall-Scheibe",
+  "startMs": 10910,
+  "endMs": 11730,
+  "timestampMs": 11320,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 11730,
+  "endMs": 11900,
+  "timestampMs": 11815,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 11900,
+  "endMs": 12200,
+  "timestampMs": 12050,
+  "confidence": 1
+ },
+ {
+  "text": " fest",
+  "startMs": 12200,
+  "endMs": 12290,
+  "timestampMs": 12245,
+  "confidence": 1
+ },
+ {
+  "text": " verbundenen",
+  "startMs": 12390,
+  "endMs": 12760,
+  "timestampMs": 12575,
+  "confidence": 1
+ },
+ {
+  "text": " Schichten",
+  "startMs": 12760,
+  "endMs": 13090,
+  "timestampMs": 12925,
+  "confidence": 1
+ },
+ {
+  "text": " Metall.",
+  "startMs": 13100,
+  "endMs": 13390,
+  "timestampMs": 13245,
+  "confidence": 1
+ },
+ {
+  "text": " Bei",
+  "startMs": 13480,
+  "endMs": 13640,
+  "timestampMs": 13560,
+  "confidence": 1
+ },
+ {
+  "text": " Hitze",
+  "startMs": 13640,
+  "endMs": 13950,
+  "timestampMs": 13795,
+  "confidence": 1
+ },
+ {
+  "text": " dehnt",
+  "startMs": 14040,
+  "endMs": 14240,
+  "timestampMs": 14140,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 14240,
+  "endMs": 14440,
+  "timestampMs": 14340,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 14580,
+  "endMs": 14660,
+  "timestampMs": 14620,
+  "confidence": 1
+ },
+ {
+  "text": " Schicht",
+  "startMs": 14720,
+  "endMs": 15130,
+  "timestampMs": 14925,
+  "confidence": 1
+ },
+ {
+  "text": " stärker",
+  "startMs": 15130,
+  "endMs": 15590,
+  "timestampMs": 15360,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 15590,
+  "endMs": 15770,
+  "timestampMs": 15680,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 15770,
+  "endMs": 15880,
+  "timestampMs": 15825,
+  "confidence": 1
+ },
+ {
+  "text": " andere.",
+  "startMs": 16000,
+  "endMs": 16350,
+  "timestampMs": 16175,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 16360,
+  "endMs": 16410,
+  "timestampMs": 16385,
+  "confidence": 1
+ },
+ {
+  "text": " Scheibe",
+  "startMs": 16780,
+  "endMs": 16950,
+  "timestampMs": 16865,
+  "confidence": 1
+ },
+ {
+  "text": " wölbt",
+  "startMs": 16950,
+  "endMs": 17290,
+  "timestampMs": 17120,
+  "confidence": 1
+ },
+ {
+  "text": " sich,",
+  "startMs": 17290,
+  "endMs": 17640,
+  "timestampMs": 17465,
+  "confidence": 1
+ },
+ {
+  "text": " schnappt",
+  "startMs": 17850,
+  "endMs": 18100,
+  "timestampMs": 17975,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 18200,
+  "endMs": 18230,
+  "timestampMs": 18215,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 18250,
+  "endMs": 18410,
+  "timestampMs": 18330,
+  "confidence": 1
+ },
+ {
+  "text": " öffnet",
+  "startMs": 18410,
+  "endMs": 18800,
+  "timestampMs": 18605,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 18800,
+  "endMs": 19100,
+  "timestampMs": 18950,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 19180,
+  "endMs": 19240,
+  "timestampMs": 19210,
+  "confidence": 1
+ },
+ {
+  "text": " Stromkontakt.",
+  "startMs": 19340,
+  "endMs": 20250,
+  "timestampMs": 19795,
+  "confidence": 1
+ },
+ {
+  "text": " So",
+  "startMs": 20280,
+  "endMs": 20300,
+  "timestampMs": 20290,
+  "confidence": 1
+ },
+ {
+  "text": " trennt",
+  "startMs": 20520,
+  "endMs": 20730,
+  "timestampMs": 20625,
+  "confidence": 1
+ },
+ {
+  "text": " heißer",
+  "startMs": 20780,
+  "endMs": 21130,
+  "timestampMs": 20955,
+  "confidence": 1
+ },
+ {
+  "text": " Dampf",
+  "startMs": 21130,
+  "endMs": 21360,
+  "timestampMs": 21245,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 21420,
+  "endMs": 21590,
+  "timestampMs": 21505,
+  "confidence": 1
+ },
+ {
+  "text": " Strom",
+  "startMs": 21590,
+  "endMs": 21880,
+  "timestampMs": 21735,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 21880,
+  "endMs": 22110,
+  "timestampMs": 21995,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 22110,
+  "endMs": 22340,
+  "timestampMs": 22225,
+  "confidence": 1
+ },
+ {
+  "text": " Elektronik.",
+  "startMs": 22340,
+  "endMs": 23190,
+  "timestampMs": 22765,
+  "confidence": 1
+ }
+]
