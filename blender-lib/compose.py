@@ -328,7 +328,7 @@ def main():
         if gi >= 0:
             g_start, part = groups[gi]
             g_end = min(part[-1]["endMs"] / 1000.0 + 0.26, marks[gi + 1] if gi + 1 < len(marks) else dur_s)
-            alpha = ease((t - g_start) / 0.09) * ease((g_end - t) / 0.09)
+            alpha = ease((t - g_start) / 0.04) * ease((g_end - t) / 0.04)
             if alpha > 0.02:
                 items = [w_item["text"].strip() for w_item in part]
                 full_line = " ".join(items)

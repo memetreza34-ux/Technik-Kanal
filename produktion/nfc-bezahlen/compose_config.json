@@ -1,0 +1,91 @@
+{
+  "fps": 30,
+  "total_frames": 1665,
+  "style": "default",
+  "accent_color": "cyan",
+  "script": "/Volumes/T7/Technik-Ausgaben/nfc-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/nfc-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/nfc-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/nfc-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ALLTAGSTECHNIK",
+    "title": "NFC-Bezahlen",
+    "sub": "Wie deine Karte ohne Akku sendet",
+    "end": 2.4,
+    "accent_color": "cyan",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    {
+      "start": 7.6,
+      "end": 12.8,
+      "label": "Kupfer-Antenne",
+      "sub": "3 Windungen im Kartenrand",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.72,
+      "dy": 0.42,
+      "track": "card_coil",
+      "color": "cyan"
+    },
+    {
+      "start": 14.0,
+      "end": 18.4,
+      "label": "Lesespule",
+      "sub": "Im Kartenleser verbaut",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.62,
+      "dy": 0.62,
+      "track": "term_coil",
+      "color": "cyan"
+    },
+    {
+      "start": 19.6,
+      "end": 24.5,
+      "label": "13,56-MHz-Feld",
+      "sub": "Wechselt Richtung millionenmal/s",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.50,
+      "dy": 0.50,
+      "track": "field",
+      "color": "cyan"
+    },
+    {
+      "start": 32.0,
+      "end": 37.5,
+      "label": "NFC-Mikrochip",
+      "sub": "Wacht komplett ohne Akku auf",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.34,
+      "dy": 0.44,
+      "track": "card_chip",
+      "color": "cyan"
+    },
+    {
+      "start": 39.2,
+      "end": 46.8,
+      "label": "Lastmodulation",
+      "sub": "Winzige Feldänderungen = Daten",
+      "ax": 0.14,
+      "ay": 0.24,
+      "dx": 0.50,
+      "dy": 0.52,
+      "track": "field",
+      "color": "cyan"
+    }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5170, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 13500, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 19200, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 32200, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 39500, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 40100, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 48200, "vol": 0.42 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 50200, "vol": 0.28 }
+  ]
+}
