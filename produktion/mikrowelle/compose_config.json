@@ -1,0 +1,33 @@
+{
+  "fps": 30,
+  "total_frames": 1506,
+  "style": "default",
+  "accent_color": "red",
+  "script": "/Volumes/T7/Technik-Ausgaben/mikrowelle-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/mikrowelle-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/mikrowelle-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/mikrowelle-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · HAUSHALTSTECHNIK",
+    "title": "Mikrowelle",
+    "sub": "Warum der Teller kalt bleibt",
+    "end": 2.4,
+    "accent_color": "red",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 6.4, "end": 11.2, "label": "Magnetron", "sub": "Erzeugt 2,45-GHz-Wellen", "ax": 0.14, "ay": 0.24, "dx": 0.78, "dy": 0.48, "track": "magnetron", "color": "red" },
+    { "start": 18.9, "end": 24.0, "label": "Wassermoleküle", "sub": "Plus- und Minus-Pol (Dipol)", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.44, "track": "h2o", "color": "red" },
+    { "start": 31.5, "end": 35.6, "label": "Reibungswärme", "sub": "Moleküle kippen blitzschnell", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.52, "track": "food", "color": "red" },
+    { "start": 36.2, "end": 42.6, "label": "Keramik-Gitter", "sub": "Kaum drehbares Wasser", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.62, "track": "lattice", "color": "red" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5800, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 8600, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 18600, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 24500, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 34400, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 44500, "vol": 0.26 }
+  ]
+}

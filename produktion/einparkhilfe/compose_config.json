@@ -1,0 +1,34 @@
+{
+  "fps": 30,
+  "total_frames": 1680,
+  "style": "default",
+  "accent_color": "gold",
+  "script": "/Volumes/T7/Technik-Ausgaben/einparkhilfe-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/einparkhilfe-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/einparkhilfe-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/einparkhilfe-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · AUTOTECHNIK",
+    "title": "Einparkhilfe",
+    "sub": "Wie dein Auto die Wand hört",
+    "end": 2.4,
+    "accent_color": "gold",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 8.5, "end": 14.5, "label": "Piezo-Membran", "sub": "Erzeugt Ultraschall-Impuls", "ax": 0.14, "ay": 0.24, "dx": 0.28, "dy": 0.50, "track": "sensor", "color": "gold" },
+    { "start": 25.0, "end": 30.8, "label": "Echo-Rücklauf", "sub": "Prallt an der Wand ab", "ax": 0.14, "ay": 0.24, "dx": 0.78, "dy": 0.48, "track": "wall", "color": "gold" },
+    { "start": 35.8, "end": 44.0, "label": "Bordcomputer", "sub": "Abstand aus halber Laufzeit", "ax": 0.14, "ay": 0.24, "dx": 0.20, "dy": 0.50, "track": "ecu", "color": "gold" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 11200, "vol": 0.34 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 17400, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 25200, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 35600, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 48400, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 49100, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 49600, "vol": 0.32 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 50000, "vol": 0.34 }
+  ]
+}

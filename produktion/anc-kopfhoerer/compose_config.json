@@ -1,0 +1,32 @@
+{
+  "fps": 30,
+  "total_frames": 1593,
+  "style": "default",
+  "accent_color": "green",
+  "script": "/Volumes/T7/Technik-Ausgaben/anc-short/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/anc-short/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/anc-short/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/anc-short/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · AUDIOTECHNIK",
+    "title": "Noise Cancelling",
+    "sub": "Wie Gegenschall Lärm löscht",
+    "end": 2.4,
+    "accent_color": "green",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 10.0, "end": 15.6, "label": "Außenmikrofon", "sub": "Nimmt Umgebungslärm auf", "ax": 0.14, "ay": 0.24, "dx": 0.38, "dy": 0.42, "track": "mic", "color": "green" },
+    { "start": 16.3, "end": 21.8, "label": "DSP-Chip", "sub": "Dreht Welle in < 1 ms um", "ax": 0.14, "ay": 0.24, "dx": 0.44, "dy": 0.46, "track": "chip", "color": "green" },
+    { "start": 29.8, "end": 37.5, "label": "Auslöschung", "sub": "Wellenberg + Wellental = 0", "ax": 0.14, "ay": 0.24, "dx": 0.66, "dy": 0.50, "track": "cancel", "color": "green" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 4800, "vol": 0.20 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 10300, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 16400, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 22500, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 30000, "vol": 0.34 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 47200, "vol": 0.26 }
+  ]
+}
