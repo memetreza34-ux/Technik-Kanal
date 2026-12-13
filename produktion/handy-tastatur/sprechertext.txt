@@ -1,0 +1,9 @@
+Warum vertippst du dich auf deinem Handy eigentlich viel seltener, als es bei diesen winzigen Tasten sein dürfte?
+
+Auf dem Bildschirm sehen alle Buchstaben exakt gleich groß aus. Eigentlich müsste dein Daumen ständig danebendrücken.
+
+Doch im Hintergrund läuft ein cleverer Trick. Sobald du die ersten vier Buchstaben von Hallo eingibst, berechnet dein Handy in Millisekunden, welcher Buchstabe als Nächstes am wahrscheinlichsten kommt.
+
+Für das O liegt die Chance extrem hoch. Deshalb vergrößert das System heimlich die unsichtbare Trefferfläche dieser Taste weit über ihre Nachbarn hinaus.
+
+Selbst wenn dein Finger fast auf dem P landet, tippt dein Handy sauber das O. Unsichtbare Software-Hilfe bei jedem einzelnen Wort.

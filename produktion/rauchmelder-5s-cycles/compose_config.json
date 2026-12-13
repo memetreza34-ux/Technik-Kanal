@@ -1,0 +1,77 @@
+{
+  "fps": 30,
+  "total_frames": 156,
+  "style": "default",
+  "script": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/audio/voiceover.wav",
+  "headings": [
+    {
+      "start": 0.1,
+      "end": 2.6,
+      "text": "RAUCHMELDER · [STREULICHT-PRINZIP]",
+      "color": "cyan"
+    },
+    {
+      "start": 2.7,
+      "end": 5.1,
+      "text": "RAUCH LENKT [LICHT AUF SENSOR]",
+      "color": "gold"
+    }
+  ],
+  "markers": [
+    {
+      "start": 0.3,
+      "end": 2.6,
+      "label": "Infrarot-LED",
+      "sub": "Strahl geht vorbei",
+      "ax": 0.08,
+      "ay": 0.30,
+      "dx": 0.20,
+      "dy": 0.46,
+      "track": "led",
+      "color": "cyan"
+    },
+    {
+      "start": 1.3,
+      "end": 3.8,
+      "label": "Fotodiode",
+      "sub": "Im 90°-Winkel abgeschirmt",
+      "ax": 0.56,
+      "ay": 0.68,
+      "dx": 0.58,
+      "dy": 0.54,
+      "track": "sensor",
+      "color": "white"
+    },
+    {
+      "start": 2.8,
+      "end": 5.1,
+      "label": "Streulicht",
+      "sub": "Rauch lenkt Strahl um",
+      "ax": 0.08,
+      "ay": 0.30,
+      "dx": 0.50,
+      "dy": 0.46,
+      "track": "smoke",
+      "color": "gold"
+    },
+    {
+      "start": 4.0,
+      "end": 5.1,
+      "label": "ALARM",
+      "sub": "Sensor löst sofort aus",
+      "ax": 0.10,
+      "ay": 0.72,
+      "dx": 0.34,
+      "dy": 0.72,
+      "track": "alarm",
+      "color": "red"
+    }
+  ],
+  "sfx": [
+    { "path": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/audio/sfx/scatter-chime.wav", "ms": 3050, "vol": 0.45 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/rauchmelder-5s-cycles/audio/sfx/alarm-beep.wav", "ms": 4050, "vol": 0.40 }
+  ]
+}

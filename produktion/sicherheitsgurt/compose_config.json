@@ -1,0 +1,140 @@
+{
+  "fps": 30,
+  "total_frames": 1005,
+  "style": "default",
+  "script": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ALLTAGSTECHNIK",
+    "title": "Sicherheitsgurt",
+    "sub": "Warum er beim Unfall sofort blockiert",
+    "end": 2.4,
+    "yellow_dot": true,
+    "still_frame": 15,
+    "export_jpg": "/Volumes/T7/Technik-Ausgaben/Upload-Pakete/Paket-02/01_sicherheitsgurt/cover.jpg"
+  },
+  "headings": [
+    {
+      "start": 6.2,
+      "end": 9.6,
+      "text": "REINE [MECHANIK] · KEIN SENSOR",
+      "color": "cyan"
+    },
+    {
+      "start": 10.2,
+      "end": 18.8,
+      "text": "SICHERUNG 1 · [RUCK AM GURT]",
+      "color": "cyan"
+    },
+    {
+      "start": 19.3,
+      "end": 28.5,
+      "text": "SICHERUNG 2 · [VOLLBREMSUNG]",
+      "color": "gold"
+    }
+  ],
+  "markers": [
+    {
+      "start": 0.4,
+      "end": 3.2,
+      "label": "Langsam ziehen",
+      "sub": "Gurt rollt weich ab",
+      "ax": 0.14,
+      "ay": 0.34,
+      "dx": 0.44,
+      "dy": 0.34,
+      "color": "green"
+    },
+    {
+      "start": 3.7,
+      "end": 5.8,
+      "label": "Ruck-Blockade",
+      "sub": "Gurt stoppt sofort",
+      "ax": 0.14,
+      "ay": 0.34,
+      "dx": 0.44,
+      "dy": 0.34,
+      "color": "red"
+    },
+    {
+      "start": 6.6,
+      "end": 14.0,
+      "label": "Sperr-Zahnrad",
+      "sub": "Zentrale Verriegelung (18 Zähne)",
+      "ax": 0.12,
+      "ay": 0.34,
+      "dx": 0.36,
+      "dy": 0.44,
+      "color": "white"
+    },
+    {
+      "start": 14.2,
+      "end": 18.8,
+      "label": "Schwungscheibe",
+      "sub": "Trägheit drückt Klinke",
+      "ax": 0.08,
+      "ay": 0.36,
+      "dx": 0.16,
+      "dy": 0.48,
+      "track": "flywheel",
+      "color": "cyan"
+    },
+    {
+      "start": 15.6,
+      "end": 18.8,
+      "label": "Sperrklinke",
+      "sub": "Greift ins Zahnrad",
+      "ax": 0.54,
+      "ay": 0.28,
+      "dx": 0.48,
+      "dy": 0.35,
+      "track": "pawl",
+      "color": "gold"
+    },
+    {
+      "start": 22.8,
+      "end": 28.4,
+      "label": "Stahlkugel",
+      "sub": "Rollt durch Trägheit vor",
+      "ax": 0.56,
+      "ay": 0.62,
+      "dx": 0.52,
+      "dy": 0.57,
+      "track": "ball",
+      "color": "gold"
+    },
+    {
+      "start": 25.0,
+      "end": 28.4,
+      "label": "Kipphebel",
+      "sub": "Verriegelt das Zahnrad",
+      "ax": 0.08,
+      "ay": 0.44,
+      "dx": 0.48,
+      "dy": 0.54,
+      "track": "lever",
+      "color": "orange"
+    },
+    {
+      "start": 29.3,
+      "end": 33.3,
+      "label": "< 20 Millisekunden",
+      "sub": "Zwei mechanische Sperren",
+      "ax": 0.12,
+      "ay": 0.34,
+      "dx": 0.44,
+      "dy": 0.34,
+      "color": "gold"
+    }
+  ],
+  "sfx": [
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/click-mech.wav", "ms": 3750, "vol": 0.50 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/whoosh-soft.wav", "ms": 6000, "vol": 0.35 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/click-mech.wav", "ms": 14850, "vol": 0.50 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/impact-sub.wav", "ms": 22500, "vol": 0.40 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/click-mech.wav", "ms": 23450, "vol": 0.50 },
+    { "path": "/Volumes/T7/Technik-Ausgaben/sicherungsgurt-48s/audio/sfx/whoosh-soft.wav", "ms": 28900, "vol": 0.35 }
+  ]
+}

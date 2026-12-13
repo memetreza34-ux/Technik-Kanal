@@ -1,0 +1,9 @@
+Ziehst du langsam am Sicherheitsgurt, rollt er locker ab. Reißt du dagegen ruckartig daran, blockiert er sofort.
+
+Im Inneren steckt keine Elektronik, sondern pure Mechanik mit zwei getrennten Sicherungen.
+
+Die erste reagiert direkt auf deinen Ruck. Dreht sich die Welle zu schnell, bleibt eine kleine Schwungscheibe durch ihre Trägheit kurz zurück und drückt eine Sperrklinke ins Zahnrad.
+
+Die zweite Sicherung greift sogar, bevor du überhaupt am Gurt ziehst. Bremst das Auto stark ab, rollt diese schwere Stahlkugel nach vorn, hebt einen Kipphebel an und verriegelt dasselbe Zahnrad.
+
+Zwei unabhängige Sperren, die in weniger als zwanzig Millisekunden auslösen.
