@@ -156,4 +156,5 @@ Bilder (Nano Banana, **0 Credits**) und Videoclips (Veo/Omni, **kosten Credits**
 - **Text kommt nie aus der KI** – alle Beschriftungen und Untertitel setzt Remotion.
 - Eigener Name „Technik verstehen“, Blitz, Gelb – keine fremden Marken oder Kanäle kopieren.
 - Langvideo-Look: „Technik + Schema“, Geräte in echter Umgebung, Render-Stufe 2+. Verworfen: Fotorealismus, Spielzeug-/Knet-3D, flacher 2D-Cartoon, Neon, graue Isometrie.
+- **Jedes Video individuell & kein Dauer-Schwarz:** Jedes Short- und Langvideo bekommt das **beste eigene Szenario** für sein Thema – bevorzugt **echte, passende Umgebungen** (z. B. Küche, Garage/Parkhaus, Flugzeugkabine/Bahn, Wohnzimmerdecke, Werkstatt, Supermarkt-Kasse) oder einen bewussten **Mix aus echtem Raum → Aufschneiden/Zoom ins Innere → Detail-Physik → zurück in den Raum**. Studio-Schwarz nur gezielt für einzelne Detail-Schnitte, niemals als Einheits-Schablone für ganze Videos oder Serien.
 - Bestehende Videos nur auf ausdrücklichen Wunsch umbauen.
