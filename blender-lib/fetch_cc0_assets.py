@@ -10,8 +10,16 @@ import urllib.request
 from pathlib import Path
 
 BASE = Path("/Volumes/T7/Technik-Ausgaben/blender-lib/assets")
-HDRIS = ("studio_small_09", "brown_photostudio_02")
-PBRS = ("metal_plate", "bi_stretch", "american_walnut_veneer", "brown_leather")
+HDRIS = ("studio_small_09", "brown_photostudio_02", "warm_restaurant_night", "kloppenheim_02")
+PBRS = (
+    "metal_plate",
+    "bi_stretch",
+    "american_walnut_veneer",
+    "brown_leather",
+    "concrete_floor_worn_001",
+    "oak_veneer_01",
+    "plastered_wall_02",
+)
 
 
 def fetch_json(url: str) -> dict:
