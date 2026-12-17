@@ -1,0 +1,5 @@
+Wie rettet ein FI-Schutzschalter innerhalb von 30 Millisekunden dein Leben?
+
+Im Normalbetrieb heben sich die Magnetfelder von Hin- und Rückleiter im Eisenring exakt auf. Fließt bei einem Defekt auch nur 30 Milliampere Strom über deinen Körper ab, entsteht sofort ein Restmagnetfeld – und eine Auslösespule trennt blitzschnell den Stromkreis.
+
+#wisonaut #technik #fischutzschalter #elektrotechnik #sicherheit #physik #alltagstechnik #3danimation

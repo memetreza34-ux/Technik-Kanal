@@ -1,0 +1,5 @@
+Warum wird eine alte Glühbirne brennend heiß, während eine moderne LED nach Stunden kaum warm wird?
+
+Die Glühbirne verliert rund 95 % der elektrischen Energie als Hitze im Wolframdraht. Bei einer LED springen Elektronen direkt über eine Halbleiter-Bandlücke und geben ihre Energie als einzelnes Lichtteilchen ab – fast ohne Abwärme.
+
+#wisonaut #technik #led #gluehbirne #physik #elektronik #alltagstechnik #3danimation

@@ -1,0 +1,29 @@
+{
+  "fps": 30,
+  "total_frames": 1425,
+  "style": "default",
+  "accent_color": "green",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-07-led-vs-gluehbirne/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-07-led-vs-gluehbirne/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-07-led-vs-gluehbirne/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-07-led-vs-gluehbirne/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ELEKTRONIK",
+    "title": "LED vs. Glühbirne",
+    "sub": "Warum LEDs kaum warm werden",
+    "end": 2.4,
+    "accent_color": "green",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 7.6, "end": 15.2, "label": "Wolframdraht", "sub": "95 % Hitze, kaum Licht", "ax": 0.14, "ay": 0.24, "dx": 0.34, "dy": 0.52, "track": "bulb", "color": "green" },
+    { "start": 27.5, "end": 37.5, "label": "Bandlücke (LED)", "sub": "Elektron springt -> Lichtteilchen", "ax": 0.08, "ay": 0.24, "dx": 0.46, "dy": 0.54, "track": "led_gap", "color": "green" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 7400, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 21100, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 30000, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 39800, "vol": 0.30 }
+  ]
+}

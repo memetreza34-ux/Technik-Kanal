@@ -1,0 +1,30 @@
+{
+  "fps": 30,
+  "total_frames": 1581,
+  "style": "default",
+  "accent_color": "gold",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-02-touchscreen/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-02-touchscreen/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-02-touchscreen/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-02-touchscreen/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ELEKTRONIK",
+    "title": "Touchscreen",
+    "sub": "Warum Holz ihn kalt lässt",
+    "end": 2.4,
+    "accent_color": "gold",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 8.4, "end": 18.0, "label": "Kapazitives Gitter", "sub": "Unsichtbare Zeilen & Spalten", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.52, "track": "grid", "color": "gold" },
+    { "start": 20.6, "end": 29.0, "label": "Holz leitet nicht", "sub": "Elektrisches Feld bleibt stabil", "ax": 0.14, "ay": 0.24, "dx": 0.44, "dy": 0.50, "track": "wood", "color": "gold" },
+    { "start": 33.9, "end": 47.8, "label": "Kapazität sinkt", "sub": "Finger zieht kleine Ladung ab", "ax": 0.14, "ay": 0.24, "dx": 0.52, "dy": 0.54, "track": "hit", "color": "gold" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 7800, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 19800, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 33000, "vol": 0.24 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 43400, "vol": 0.30 }
+  ]
+}

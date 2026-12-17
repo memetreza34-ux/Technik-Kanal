@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "total_frames": 1563,
+  "style": "default",
+  "accent_color": "red",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-03-fi-schutzschalter/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-03-fi-schutzschalter/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-03-fi-schutzschalter/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-03-fi-schutzschalter/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · SICHERHEIT",
+    "title": "FI-Schalter",
+    "sub": "Schutz in 30 Millisekunden",
+    "end": 2.4,
+    "accent_color": "red",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 11.8, "end": 25.0, "label": "Summenwandler", "sub": "Hin = Rück -> Magnetfeld = 0", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.50, "track": "core", "color": "red" },
+    { "start": 27.6, "end": 37.5, "label": "Fehlerstrom", "sub": "Strom fließt zur Erde ab", "ax": 0.14, "ay": 0.24, "dx": 0.62, "dy": 0.60, "track": "fault", "color": "red" },
+    { "start": 38.5, "end": 46.5, "label": "Auslöse-Magnetfeld", "sub": "Trennt Hebel ab 30 mA sofort", "ax": 0.14, "ay": 0.24, "dx": 0.58, "dy": 0.46, "track": "trip", "color": "red" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5800, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 27500, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 38500, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav", "ms": 43200, "vol": 0.40 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 43300, "vol": 0.50 }
+  ]
+}

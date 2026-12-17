@@ -45,7 +45,7 @@ def add_kitchen_world(z_counter: float = 0.0, style: str = "modern"):
     root = bpy.data.objects.new("World_Kitchen", None)
     bpy.context.collection.objects.link(root)
 
-    wood_mat = kit.make_pbr_mat("World_Walnut", "american_walnut_veneer", scale=1.4, tint=(0.68, 0.52, 0.40), tint_mix=0.35, roughness_bias=0.04)
+    wood_mat = kit.make_pbr_mat("World_Walnut", "american_walnut_veneer", scale=1.4, tint=(0.68, 0.52, 0.40), roughness_mul=1.05)
     tile_c1 = (0.14, 0.18, 0.22) if style == "modern" else (0.82, 0.80, 0.76)
     tile_c2 = (0.12, 0.16, 0.20) if style == "modern" else (0.78, 0.76, 0.72)
     grout = (0.06, 0.07, 0.09) if style == "modern" else (0.55, 0.54, 0.52)
@@ -83,11 +83,11 @@ def add_bathroom_world(z_floor: float = -0.10):
     root = bpy.data.objects.new("World_Bathroom", None)
     bpy.context.collection.objects.link(root)
 
-    floor_mat = kit.make_pbr_mat("Bath_Concrete", "concrete_floor_worn_001", scale=1.8, tint=(0.62, 0.64, 0.66), tint_mix=0.4)
+    floor_mat = kit.make_pbr_mat("Bath_Concrete", "concrete_floor_worn_001", scale=1.8, tint=(0.62, 0.64, 0.66))
     wall_tile = _procedural_tile_mat("Bath_WallTile", (0.76, 0.78, 0.79), (0.72, 0.74, 0.76), (0.48, 0.50, 0.52), scale=4.2, roughness=0.20)
-    vanity_oak = kit.make_pbr_mat("Bath_VanityOak", "oak_veneer_01", scale=1.6, tint=(0.76, 0.66, 0.54), tint_mix=0.28)
-    mirror_glass = kit.make_mat("Bath_Mirror", (0.72, 0.78, 0.84), metallic=0.92, roughness=0.05)
-    mirror_led = kit.make_mat("Bath_MirrorLED", (0.94, 0.97, 1.0), metallic=0.0, roughness=0.1, emission=3.6)
+    vanity_oak = kit.make_pbr_mat("Bath_VanityOak", "oak_veneer_01", scale=1.6, tint=(0.76, 0.66, 0.54))
+    mirror_glass = kit.make_mat("Bath_Mirror", (0.28, 0.34, 0.40), metallic=0.45, roughness=0.28)
+    mirror_led = kit.make_mat("Bath_MirrorLED", (0.94, 0.97, 1.0), metallic=0.0, roughness=0.1, emission=1.2)
 
     kit.add_box("Bath_Counter", (0.0, 0.45, z_floor - 0.14), (10.0, 4.2, 0.28), floor_mat, bevel=0.02, parent=root)
     kit.add_box("Bath_WallBack", (0.0, 1.95, z_floor + 2.2), (12.0, 0.10, 5.6), wall_tile, parent=root)
@@ -107,9 +107,9 @@ def add_workshop_world(z_bench: float = 0.0):
     root = bpy.data.objects.new("World_Workshop", None)
     bpy.context.collection.objects.link(root)
 
-    bench_oak = kit.make_pbr_mat("Work_BenchOak", "oak_veneer_01", scale=1.5, tint=(0.66, 0.50, 0.34), tint_mix=0.35, roughness_bias=0.06)
-    wall_plaster = kit.make_pbr_mat("Work_WallPlaster", "plastered_wall_02", scale=1.8, tint=(0.24, 0.26, 0.30), tint_mix=0.65)
-    peg_metal = kit.make_pbr_mat("Work_PegMetal", "metal_plate", scale=2.2, tint=(0.26, 0.29, 0.34), tint_mix=0.55)
+    bench_oak = kit.make_pbr_mat("Work_BenchOak", "oak_veneer_01", scale=1.5, tint=(0.66, 0.50, 0.34), roughness_mul=1.08)
+    wall_plaster = kit.make_pbr_mat("Work_WallPlaster", "plastered_wall_02", scale=1.8, tint=(0.24, 0.26, 0.30))
+    peg_metal = kit.make_pbr_mat("Work_PegMetal", "metal_plate", scale=2.2, tint=(0.26, 0.29, 0.34), metallic=0.85)
     lamp_amber = kit.make_mat("Work_LampEmit", (1.0, 0.82, 0.52), metallic=0.0, roughness=0.1, emission=4.5)
     tool_red = kit.make_mat("Work_ToolRed", (0.72, 0.16, 0.14), metallic=0.25, roughness=0.36)
 
@@ -130,8 +130,8 @@ def add_livingroom_world(z_floor: float = -0.10):
     root = bpy.data.objects.new("World_LivingRoom", None)
     bpy.context.collection.objects.link(root)
 
-    floor_oak = kit.make_pbr_mat("Liv_FloorOak", "oak_veneer_01", scale=1.4, tint=(0.62, 0.48, 0.34), tint_mix=0.35)
-    wall_plaster = kit.make_pbr_mat("Liv_WallPlaster", "plastered_wall_02", scale=2.0, tint=(0.76, 0.74, 0.70), tint_mix=0.55)
+    floor_oak = kit.make_pbr_mat("Liv_FloorOak", "oak_veneer_01", scale=1.4, tint=(0.62, 0.48, 0.34))
+    wall_plaster = kit.make_pbr_mat("Liv_WallPlaster", "plastered_wall_02", scale=2.0, tint=(0.76, 0.74, 0.70))
     skirting = kit.make_mat("Liv_SkirtWhite", (0.86, 0.85, 0.82), metallic=0.0, roughness=0.35)
     frame_dark = kit.make_mat("Liv_FrameDark", (0.12, 0.12, 0.14), metallic=0.1, roughness=0.35)
 
@@ -152,8 +152,8 @@ def add_garage_world(z_floor: float = -0.10):
     root = bpy.data.objects.new("World_Garage", None)
     bpy.context.collection.objects.link(root)
 
-    conc_floor = kit.make_pbr_mat("Gar_ConcreteFloor", "concrete_floor_worn_001", scale=1.5, tint=(0.36, 0.38, 0.40), tint_mix=0.45)
-    wall_mat = kit.make_pbr_mat("Gar_WallPlaster", "plastered_wall_02", scale=1.6, tint=(0.48, 0.50, 0.52), tint_mix=0.55)
+    conc_floor = kit.make_pbr_mat("Gar_ConcreteFloor", "concrete_floor_worn_001", scale=1.5, tint=(0.36, 0.38, 0.40))
+    wall_mat = kit.make_pbr_mat("Gar_WallPlaster", "plastered_wall_02", scale=1.6, tint=(0.48, 0.50, 0.52))
     stripe_yel = kit.make_mat("Gar_SafetyStripe", (0.92, 0.68, 0.14), metallic=0.0, roughness=0.45)
     tube_led = kit.make_mat("Gar_CeilingTube", (0.95, 0.98, 1.0), metallic=0.0, roughness=0.1, emission=4.2)
 
@@ -173,9 +173,9 @@ def add_room_desk_world(z_desk: float = 0.0):
     root = bpy.data.objects.new("World_Desk", None)
     bpy.context.collection.objects.link(root)
 
-    desk_oak = kit.make_pbr_mat("Desk_Oak", "oak_veneer_01", scale=1.5, tint=(0.64, 0.48, 0.34), tint_mix=0.30)
-    wall_mat = kit.make_pbr_mat("Desk_Wall", "plastered_wall_02", scale=1.8, tint=(0.28, 0.32, 0.38), tint_mix=0.60)
-    desk_pad = kit.make_pbr_mat("Desk_Felt", "bi_stretch", scale=2.8, tint=(0.14, 0.16, 0.20), tint_mix=0.65)
+    desk_oak = kit.make_pbr_mat("Desk_Oak", "oak_veneer_01", scale=1.5, tint=(0.64, 0.48, 0.34))
+    wall_mat = kit.make_pbr_mat("Desk_Wall", "plastered_wall_02", scale=1.8, tint=(0.28, 0.32, 0.38))
+    desk_pad = kit.make_pbr_mat("Desk_Felt", "bi_stretch", scale=2.8, tint=(0.14, 0.16, 0.20))
     led_warm = kit.make_mat("Desk_BackLED", (1.0, 0.84, 0.58), metallic=0.0, roughness=0.1, emission=3.5)
 
     kit.add_box("Desk_Top", (0.0, 0.45, z_desk - 0.14), (10.0, 3.8, 0.28), desk_oak, bevel=0.02, parent=root)

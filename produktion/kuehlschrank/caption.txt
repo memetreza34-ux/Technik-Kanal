@@ -1,0 +1,5 @@
+Warum wird es im Kühlschrank eiskalt, während das Gitter auf der Rückseite richtig heiß wird?
+
+Ein Kühlschrank erzeugt keine Kälte – er pumpt die Wärme von innen nach draußen. Innen verdampft flüssiges Kältemittel bei niedrigem Druck und nimmt Wärme auf; hinten presst der Kompressor das Gas zusammen, sodass es seine Wärme an die Küchenluft abgibt.
+
+#wisonaut #technik #kuehlschrank #waermepumpe #physik #alltagstechnik #kueche #3danimation

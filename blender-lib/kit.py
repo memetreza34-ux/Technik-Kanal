@@ -225,6 +225,7 @@ def setup_scene(
     denoise: bool = True,
     softbox: bool = True,
     engine: str = "EEVEE",
+    hdri: str = "studio_small_09",
 ):
     """Initialisiert eine saubere EEVEE- oder Cycles-Metal-Szene (Speed-Mix: EEVEE Draft -> Cycles Final)."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -256,7 +257,7 @@ def setup_scene(
         if bloom:
             enable_bloom(scene, bloom=True, denoise=False)
     else:
-        setup_studio_world(world, bg_col, bg_str, softbox=softbox)
+        setup_studio_world(world, bg_col, bg_str, softbox=softbox, hdri=hdri)
         if bloom or denoise:
             enable_bloom(scene, bloom=bloom, denoise=denoise)
     return scene

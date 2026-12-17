@@ -1,0 +1,30 @@
+{
+  "fps": 30,
+  "total_frames": 1497,
+  "style": "default",
+  "accent_color": "gold",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-05-airbag/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-05-airbag/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-05-airbag/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-05-airbag/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · AUTOTECHNIK",
+    "title": "Auto-Airbag",
+    "sub": "Aufgeblasen in 30 Millisekunden",
+    "end": 2.4,
+    "accent_color": "gold",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 7.8, "end": 18.0, "label": "Crash-Sensor", "sub": "Misst extreme Verzögerung", "ax": 0.14, "ay": 0.24, "dx": 0.36, "dy": 0.62, "track": "sensor", "color": "gold" },
+    { "start": 24.5, "end": 33.0, "label": "Zündpille", "sub": "Erzeugt schlagartig Stickstoffgas", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.50, "track": "igniter", "color": "gold" },
+    { "start": 43.0, "end": 49.0, "label": "Auslasslöcher", "sub": "Lassen Gas kontrolliert ab", "ax": 0.10, "ay": 0.24, "dx": 0.62, "dy": 0.52, "track": "bag", "color": "gold" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav", "ms": 14100, "vol": 0.42 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/spark-zap.wav", "ms": 24500, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 34400, "vol": 0.38 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 43800, "vol": 0.28 }
+  ]
+}

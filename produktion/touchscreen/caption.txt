@@ -1,0 +1,5 @@
+Warum reagiert dein Handy-Display sofort auf deinen Finger – aber überhaupt nicht auf Holz oder Plastik?
+
+Unter dem Glas liegt ein unsichtbares kapazitives Gitter mit einem elektrischen Feld. Holz leitet keinen Strom, deine feuchte Haut schon: Sie zieht winzige Ladung ab, und der Controller misst hundertmal pro Sekunde exakt, wo die Kapazität fällt.
+
+#wisonaut #technik #smartphone #touchscreen #elektronik #physik #alltagstechnik #3danimation

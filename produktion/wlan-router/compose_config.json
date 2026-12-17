@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "total_frames": 1506,
+  "style": "default",
+  "accent_color": "cyan",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-06-wlan-router/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-06-wlan-router/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-06-wlan-router/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-06-wlan-router/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · FUNKTECHNIK",
+    "title": "WLAN-Signal",
+    "sub": "Warum Beton es stoppt",
+    "end": 2.4,
+    "accent_color": "cyan",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 5.8, "end": 13.8, "label": "WLAN-Router", "sub": "Sendet 2,4- / 5-GHz-Funkwellen", "ax": 0.14, "ay": 0.24, "dx": 0.22, "dy": 0.54, "track": "router", "color": "cyan" },
+    { "start": 15.6, "end": 22.5, "label": "Holztür", "sub": "Funkwelle gleitet hindurch", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.52, "track": "obstacle", "color": "cyan" },
+    { "start": 23.4, "end": 39.5, "label": "Stahlbetonwand", "sub": "Schluckt Energie & reflektiert", "ax": 0.14, "ay": 0.24, "dx": 0.50, "dy": 0.52, "track": "obstacle", "color": "cyan" },
+    { "start": 42.5, "end": 49.0, "label": "5 GHz vs. 2,4 GHz", "sub": "Kürzere Welle verliert schneller Energie", "ax": 0.14, "ay": 0.24, "dx": 0.35, "dy": 0.50, "track": "obstacle", "color": "cyan" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 5800, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 15600, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/impact-sub.wav", "ms": 23300, "vol": 0.34 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 35900, "vol": 0.28 }
+  ]
+}

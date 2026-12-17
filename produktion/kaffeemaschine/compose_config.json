@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "total_frames": 1449,
+  "style": "default",
+  "accent_color": "orange",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-04-kaffeemaschine/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-04-kaffeemaschine/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-04-kaffeemaschine/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-04-kaffeemaschine/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · HAUSHALTSTECHNIK",
+    "title": "Kaffeemaschine",
+    "sub": "Wie Wasser ohne Pumpe steigt",
+    "end": 2.4,
+    "accent_color": "orange",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 13.8, "end": 19.6, "label": "Heizelement", "sub": "Erhitzt Rohr unter dem Tank", "ax": 0.10, "ay": 0.26, "dx": 0.48, "dy": 0.66, "track": "heater", "color": "orange" },
+    { "start": 20.0, "end": 29.8, "label": "Rückschlagklappe", "sub": "Dampf verschließt Weg zurück", "ax": 0.10, "ay": 0.26, "dx": 0.36, "dy": 0.64, "track": "valve", "color": "orange" },
+    { "start": 35.4, "end": 43.0, "label": "Steigrohr", "sub": "Dampfblasen schieben Wasser hoch", "ax": 0.10, "ay": 0.26, "dx": 0.44, "dy": 0.48, "track": "riser", "color": "orange" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 7350, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 20200, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 22300, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 35600, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 43200, "vol": 0.26 }
+  ]
+}

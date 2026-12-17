@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "total_frames": 1395,
+  "style": "default",
+  "accent_color": "cyan",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket03-01-kuehlschrank/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket03-01-kuehlschrank/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket03-01-kuehlschrank/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket03-01-kuehlschrank/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · HAUSHALTSTECHNIK",
+    "title": "Kühlschrank",
+    "sub": "Warum er hinten heiß wird",
+    "end": 2.4,
+    "accent_color": "cyan",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 13.2, "end": 22.0, "label": "Verdampfer", "sub": "Saugt innen Wärme auf", "ax": 0.10, "ay": 0.27, "dx": 0.50, "dy": 0.42, "track": "evap", "color": "cyan" },
+    { "start": 25.4, "end": 33.8, "label": "Kompressor", "sub": "Presst Gas stark zusammen", "ax": 0.52, "ay": 0.72, "dx": 0.50, "dy": 0.68, "track": "comp", "color": "cyan" },
+    { "start": 35.0, "end": 41.5, "label": "Verflüssiger", "sub": "Gibt Wärme an Küche ab", "ax": 0.10, "ay": 0.27, "dx": 0.50, "dy": 0.45, "track": "condenser", "color": "cyan" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 5200, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 22800, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/hum-electric.wav", "ms": 25200, "vol": 0.22 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 35200, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 42000, "vol": 0.26 }
+  ]
+}
