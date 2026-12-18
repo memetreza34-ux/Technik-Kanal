@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FONT_AVENIR = "/System/Library/Fonts/Avenir Next.ttc"
 FONT_ARIAL_BOLD = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+DEFAULT_AMBIENT = Path("/Volumes/Mac-Projekte/Home/Technik/public/sfx/ambient-bed-soft.wav")
 COLORS = {
     "gold": (255, 210, 63),
     "orange": (255, 154, 60),
@@ -229,6 +230,30 @@ def draw_heading(overlay: Image.Image, w: int, h: int, hd: dict, t: float, font_
         cx += draw.textlength(txt, font=font_hd)
 
 
+def validate_compose_config(cfg: dict) -> list[str]:
+    """Prüft feste Wisonaut-Qualitätsregeln (Titel-Cut, Akzentfarbe, Ruhezone, SFX-Pfade)."""
+    issues: list[str] = []
+    accent = cfg.get("accent_color", "gold")
+    cov = cfg.get("cover") or {}
+    if cov:
+        if float(cov.get("end", 2.4)) > 2.8:
+            issues.append(f"Titel-Einblendung cover.end={cov.get('end')}s überschreitet 2.8s")
+        if cov.get("accent_color") and cov.get("accent_color") != accent:
+            issues.append(f"Uneinheitliche Akzentfarbe: cover={cov.get('accent_color')} != accent_color={accent}")
+    if cfg.get("headings"):
+        issues.append("Zwischen-Überschriften (headings) im laufenden Clip sind nicht erlaubt")
+    for idx, m in enumerate(cfg.get("markers", [])):
+        if m.get("color") and m.get("color") != accent:
+            issues.append(f"Marker[{idx}] '{m.get('label')}' hat abweichende Farbe {m.get('color')} != {accent}")
+        ay = float(m.get("ay", 0.24))
+        if not (0.10 <= ay <= 0.75):
+            issues.append(f"Marker[{idx}] '{m.get('label')}' ay={ay} verletzt Ruhezone [0.10..0.75]")
+    for idx, s in enumerate(cfg.get("sfx", [])):
+        if not Path(s["path"]).exists():
+            issues.append(f"SFX[{idx}] fehlt: {s['path']}")
+    return issues
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
@@ -237,9 +262,16 @@ def main():
     ap.add_argument("--upscale-1080", action="store_true")
     ap.add_argument("--hw", action="store_true", help="Nutze Apple Silicon h264_videotoolbox statt libx264")
     ap.add_argument("--still-frame", type=int, default=0, help="Rendert nur 1 Prüf-JPEG statt MP4")
+    ap.add_argument("--check-frames", default="", help="Kommagetrennte Frame-Nummern für schnellen 4-Punkt-Check inkl. Callouts & Untertitel")
+    ap.add_argument("--strict", action="store_true", help="Bricht bei Qualitätsregel-Verstoß ab")
     args = ap.parse_args()
 
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    cfg_issues = validate_compose_config(cfg)
+    for iss in cfg_issues:
+        print(f"CHECK_WARN: {iss}")
+    if args.strict and cfg_issues:
+        raise SystemExit(f"compose.py --strict fehlgeschlagen ({len(cfg_issues)} Verstöße)")
     fps = cfg.get("fps", 30)
     total_frames = cfg["total_frames"]
     dur_s = total_frames / fps
@@ -378,6 +410,22 @@ def main():
         frame.alpha_composite(overlay)
         return frame.convert("RGB")
 
+    if args.check_frames.strip():
+        chk_dir = out_path if out_path.suffix == "" else out_path.parent
+        chk_dir.mkdir(parents=True, exist_ok=True)
+        for raw_f in args.check_frames.split(","):
+            raw_f = raw_f.strip()
+            if not raw_f:
+                continue
+            cf = int(raw_f)
+            if not (frames_dir / f"frame_{cf:04d}.jpg").exists():
+                print(f"CHECK_SKIP: frame_{cf:04d}.jpg nicht gefunden")
+                continue
+            out_jpg = chk_dir / f"check_{cf:04d}.jpg"
+            render_frame_img(cf).save(out_jpg, quality=92)
+            print(f"CHECK_DONE: {out_jpg}")
+        return
+
     if args.still_frame > 0:
         render_frame_img(args.still_frame).save(out_path, quality=92)
         print(f"STILL_DONE: {out_path}")
@@ -400,10 +448,33 @@ def main():
     ]
     filter_parts = ["[1:a]apad[v0]"]
     mix_labels = ["[v0]"]
-    for idx, sfx in enumerate(cfg.get("sfx", []), start=2):
+    next_idx = 2
+
+    amb_cfg = cfg.get("ambient", True)
+    amb_path = None
+    amb_vol = 0.55
+    if isinstance(amb_cfg, dict):
+        amb_path = Path(amb_cfg.get("path", DEFAULT_AMBIENT))
+        amb_vol = float(amb_cfg.get("vol", 0.55))
+    elif amb_cfg is True and DEFAULT_AMBIENT.exists():
+        amb_path = DEFAULT_AMBIENT
+    elif isinstance(amb_cfg, str) and amb_cfg not in ("", "none", "false"):
+        amb_path = DEFAULT_AMBIENT if amb_cfg == "auto" else Path(amb_cfg)
+
+    if amb_path is not None and amb_path.exists():
+        cmd += ["-stream_loop", "-1", "-i", str(amb_path)]
+        fade_out_st = max(0.2, dur_s - 0.8)
+        filter_parts.append(
+            f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{dur_s:.3f},volume={amb_vol:.3f},afade=t=in:d=0.4,afade=t=out:st={fade_out_st:.3f}:d=0.8[amb]"
+        )
+        mix_labels.append("[amb]")
+        next_idx += 1
+
+    for sfx in cfg.get("sfx", []):
         cmd += ["-i", sfx["path"]]
-        filter_parts.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=mono,volume={sfx.get('vol', 0.3)},adelay={sfx['ms']}|{sfx['ms']}[s{idx}]")
-        mix_labels.append(f"[s{idx}]")
+        filter_parts.append(f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,volume={sfx.get('vol', 0.3)},adelay={sfx['ms']}|{sfx['ms']}[s{next_idx}]")
+        mix_labels.append(f"[s{next_idx}]")
+        next_idx += 1
 
     vf = ["-vf", "scale=1080:1920:flags=lanczos"] if (args.upscale_1080 and (w, h) != (1080, 1920)) else []
     v_codec = ["-c:v", "h264_videotoolbox", "-b:v", "12M", "-pix_fmt", "yuv420p"] if args.hw else ["-c:v", "libx264", "-preset", "fast", "-crf", "17", "-pix_fmt", "yuv420p"]

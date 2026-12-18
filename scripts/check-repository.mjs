@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {validateVideo} from './check-video.mjs';
+import {validateProductionDir} from './check-production.mjs';
 
 for (const old of ['channels/elektrotechnik/reels', 'channels/elektrotechnik/src', 'core', 'reels']) {
   assert.equal(fs.existsSync(path.resolve(old)), false, 'Veralteter Produktionspfad: ' + old);
@@ -50,4 +51,31 @@ for (const d of fs.existsSync('videos') ? fs.readdirSync('videos') : []) {
   assert.deepEqual(res.errors, [], dir + ': ' + res.errors.join('; '));
 }
 
-console.log('✓ Repository: YouTube 16:9 + Shorts 9:16 geprüft.');
+for (const d of fs.existsSync('produktion') ? fs.readdirSync('produktion') : []) {
+  const dir = path.join('produktion', d);
+  if (!fs.statSync(dir).isDirectory()) continue;
+  const res = validateProductionDir(dir);
+  if (!res.skipped) {
+    assert.deepEqual(res.errors, [], dir + ': ' + res.errors.join('; '));
+  }
+}
+
+const kitSrc = fs.readFileSync('blender-lib/kit.py', 'utf8');
+assert.match(kitSrc, /def add_synced_tube\b/);
+assert.match(kitSrc, /RENDER_PRESETS\b/);
+assert.match(kitSrc, /def add_live_cutaway\b/);
+assert.match(kitSrc, /def render_cycles_cover\b/);
+
+const worldsSrc = fs.readFileSync('blender-lib/worlds.py', 'utf8');
+assert.match(worldsSrc, /WORLD_HDRIS\b/);
+assert.match(worldsSrc, /def recommended_hdri\b/);
+
+const composeSrc = fs.readFileSync('blender-lib/compose.py', 'utf8');
+assert.match(composeSrc, /--check-frames/);
+assert.match(composeSrc, /ambient/);
+assert.match(composeSrc, /validate_compose_config/);
+
+assert.ok(fs.existsSync('public/sfx/ambient-bed-soft.wav'), 'public/sfx/ambient-bed-soft.wav fehlt');
+assert.ok(fs.existsSync('blender-lib/manim_overlay_template.py'), 'blender-lib/manim_overlay_template.py fehlt');
+
+console.log('✓ Repository: YouTube 16:9 + Shorts 9:16 + Wisonaut blender-lib geprüft.');

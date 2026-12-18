@@ -11,6 +11,21 @@ from mathutils import Vector
 
 import kit
 
+WORLD_HDRIS = {
+    "kitchen_modern": "studio_small_09",
+    "kitchen_bright": "kloppenheim_02",
+    "bathroom": "studio_small_09",
+    "workshop": "warm_restaurant_night",
+    "livingroom": "kloppenheim_02",
+    "garage": "kloppenheim_02",
+    "desk": "brown_photostudio_02",
+}
+
+
+def recommended_hdri(world_name: str = "desk") -> str:
+    """Liefert das passende CC0-HDRI für die jeweilige Raumwelt."""
+    return WORLD_HDRIS.get(world_name, "studio_small_09")
+
 
 def _procedural_tile_mat(name: str, col1, col2, grout, scale: float = 3.5, roughness: float = 0.22):
     mat = bpy.data.materials.new(name)
@@ -138,9 +153,13 @@ def add_livingroom_world(z_floor: float = -0.10):
     kit.add_box("Liv_Floor", (0.0, 0.4, z_floor - 0.14), (12.0, 8.0, 0.28), floor_oak, parent=root)
     kit.add_box("Liv_WallBack", (0.0, 2.1, z_floor + 2.2), (12.0, 0.10, 5.6), wall_plaster, parent=root)
     kit.add_box("Liv_Skirt", (0.0, 2.02, z_floor + 0.10), (12.0, 0.05, 0.20), skirting, parent=root)
-    # Dezenter Bilderrahmen im Hintergrund oben
+    # Dekorativer Bilderrahmen mit minimalistischem geometrischem Motiv (kein leerer grauer Platzhalter)
+    art_teal = kit.make_mat("Liv_ArtTeal", (0.14, 0.42, 0.46), metallic=0.0, roughness=0.45)
+    art_gold = kit.make_mat("Liv_ArtGold", (0.86, 0.64, 0.24), metallic=0.1, roughness=0.38)
     kit.add_box("Liv_ArtFrame", (1.25, 2.02, z_floor + 1.55), (0.95, 0.04, 1.20), frame_dark, bevel=0.01, parent=root)
     kit.add_box("Liv_ArtMat", (1.25, 2.00, z_floor + 1.55), (0.85, 0.03, 1.10), skirting, parent=root)
+    kit.add_box("Liv_ArtBlock", (1.16, 1.985, z_floor + 1.42), (0.42, 0.01, 0.56), art_teal, parent=root)
+    kit.add_cyl("Liv_ArtCircle", (1.36, 1.982, z_floor + 1.72), 0.14, 0.01, art_gold, rot=(math.pi / 2, 0, 0), segs=24, parent=root)
 
     kit.add_light("Liv_Sun", "AREA", (-2.2, -2.4, 2.6), 195.0, (1.0, 0.94, 0.82), size=2.6, rot=(0.95, 0.0, -0.65))
     kit.add_light("Liv_Fill", "AREA", (2.4, -1.8, 1.8), 95.0, (0.78, 0.88, 1.0), size=2.2, rot=(1.05, 0.0, 0.72))

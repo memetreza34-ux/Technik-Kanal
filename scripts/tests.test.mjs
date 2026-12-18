@@ -5,6 +5,7 @@ import { mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import os from 'node:os';
 import path from 'node:path';
 import {validateVideo} from './check-video.mjs';
+import {validateProductionDir} from './check-production.mjs';
 import {
   DEFAULT_PRESET,
   VOICE_PRESETS,
@@ -130,5 +131,35 @@ test('ShortVideo nutzt ausschließlich lokale SFX aus public/sfx/',()=>{
   for(const m of src.matchAll(/staticFile\(['"](sfx\/[^'"]+)['"]\)/g)){
    assert.ok(fs.existsSync(path.join('public',m[1])),'Fehlende SFX-Datei: '+m[1]);
   }
+ }
+});
+
+test('Wisonaut Produktion-Validator erzwingt Akzentfarbe, Titel-Cut, Tracker-Sync und reale Welten',async()=>{
+ const good=validateProductionDir(path.resolve('produktion/kuehlschrank'));
+ assert.equal(good.skipped,false);
+ assert.deepEqual(good.errors,[]);
+
+ const tmpDir=await mkdtemp(path.join(os.tmpdir(),'technik-prod-test-'));
+ try{
+  await writeFile(path.join(tmpDir,'cues.json'),'{}','utf8');
+  await writeFile(path.join(tmpDir,'script-fliesstext.txt'),'Test','utf8');
+  await writeFile(path.join(tmpDir,'caption.txt'),'Test','utf8');
+  await writeFile(path.join(tmpDir,'scene_demo.py'),'kit.add_black_stage()\ntracker.add("part_a", obj, (0,0,0))\n','utf8');
+  await writeFile(path.join(tmpDir,'compose_config.json'),JSON.stringify({
+   accent_color:'cyan',
+   cover:{title:'Demo',end:4.0,accent_color:'gold'},
+   headings:[{start:5,end:8,text:'Falsch'}],
+   markers:[{start:5,end:10,label:'Teil',sub:'Info',ay:0.9,track:'missing_track',color:'red'}],
+   sfx:[]
+  }),'utf8');
+  const bad=validateProductionDir(tmpDir);
+  assert.ok(bad.errors.some(e=>e.includes('cover.end')));
+  assert.ok(bad.errors.some(e=>e.includes('cover.accent_color')));
+  assert.ok(bad.errors.some(e=>e.includes('headings')));
+  assert.ok(bad.errors.some(e=>e.includes('missing_track')));
+  assert.ok(bad.errors.some(e=>e.includes('Ruhezone')));
+  assert.ok(bad.errors.some(e=>e.includes('Dauer-Schwarz')));
+ }finally{
+  await rm(tmpDir,{recursive:true,force:true});
  }
 });

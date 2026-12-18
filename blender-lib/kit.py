@@ -213,21 +213,32 @@ def setup_hero_lights():
     add_light("RimWarm", "AREA", (0.55, -0.85, 0.95), 40, (1.0, 0.78, 0.45), size=0.6, rot=(-0.95, 0.0, 0.55))
 
 
+RENDER_PRESETS = {
+    "draft": {"width": 540, "height": 960, "samples": 8, "denoise": False},
+    "final": {"width": 864, "height": 1536, "samples": 14, "denoise": True},
+    "cover": {"width": 1080, "height": 1920, "samples": 28, "denoise": True},
+}
+
+
 def setup_scene(
     theme: str = "light",
     width: int = 864,
     height: int = 1536,
     fps: int = 30,
     frames: int = 450,
-    samples: int = 4,
+    samples: int = 14,
     exposure: float | None = None,
     bloom: bool = False,
     denoise: bool = True,
     softbox: bool = True,
     engine: str = "EEVEE",
     hdri: str = "studio_small_09",
+    quality: str | None = None,
 ):
-    """Initialisiert eine saubere EEVEE- oder Cycles-Metal-Szene (Speed-Mix: EEVEE Draft -> Cycles Final)."""
+    """Initialisiert eine saubere EEVEE- oder Cycles-Metal-Szene (Presets: draft, final, cover)."""
+    if quality and quality in RENDER_PRESETS:
+        p = RENDER_PRESETS[quality]
+        width, height, samples, denoise = p["width"], p["height"], p["samples"], p["denoise"]
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     scene.render.engine = "BLENDER_EEVEE"
@@ -253,7 +264,7 @@ def setup_scene(
     scene.world = world
 
     if engine.upper() == "CYCLES":
-        enable_cycles_metal(scene, samples=max(16, samples), bg_col=bg_col, bg_str=bg_str)
+        enable_cycles_metal(scene, samples=max(16, samples), hdri=hdri, bg_col=bg_col, bg_str=bg_str)
         if bloom:
             enable_bloom(scene, bloom=True, denoise=False)
     else:
@@ -631,6 +642,57 @@ def add_extruded_profile(
     if parent:
         obj.parent = parent
     return obj
+
+
+def sample_smooth_path(pts: list[tuple[float, float, float]], subdivisions: int = 10) -> list[tuple[float, float, float]]:
+    """Erzeugt eine dichte Catmull-Rom-Punktfolge exakt durch alle Kontrollpunkte (0 mm Partikel-Abdrift)."""
+    if len(pts) <= 2 or subdivisions <= 1:
+        return [tuple(p) for p in pts]
+    vecs = [Vector(p) for p in pts]
+    padded = [vecs[0]] + vecs + [vecs[-1]]
+    out: list[tuple[float, float, float]] = []
+    for i in range(1, len(padded) - 2):
+        p0, p1, p2, p3 = padded[i - 1], padded[i], padded[i + 1], padded[i + 2]
+        for s in range(subdivisions):
+            t = s / subdivisions
+            t2, t3 = t * t, t * t * t
+            pos = 0.5 * (
+                (2.0 * p1)
+                + (-p0 + p2) * t
+                + (2.0 * p0 - 5.0 * p1 + 4.0 * p2 - p3) * t2
+                + (-p0 + 3.0 * p1 - 3.0 * p2 + p3) * t3
+            )
+            out.append((float(pos.x), float(pos.y), float(pos.z)))
+    out.append((float(vecs[-1].x), float(vecs[-1].y), float(vecs[-1].z)))
+    return out
+
+
+def add_synced_tube(
+    name: str,
+    pts: list[tuple[float, float, float]],
+    radius: float,
+    mat,
+    subdivisions: int = 10,
+    parent=None,
+):
+    """Baut ein glattes Rohr und liefert `(obj, dense_pts)` zurück, sodass Partikel via `eval_curve(dense_pts, u)` exakt mittig laufen."""
+    dense = sample_smooth_path(pts, subdivisions=subdivisions)
+    curve_data = bpy.data.curves.new(name + "_Tube", type="CURVE")
+    curve_data.dimensions = "3D"
+    curve_data.bevel_depth = radius
+    curve_data.bevel_resolution = 4
+
+    spline = curve_data.splines.new("POLY")
+    spline.points.add(len(dense) - 1)
+    for i, (x, y, z) in enumerate(dense):
+        spline.points[i].co = (x, y, z, 1.0)
+
+    obj = bpy.data.objects.new(name, curve_data)
+    bpy.context.collection.objects.link(obj)
+    obj.data.materials.append(mat)
+    if parent:
+        obj.parent = parent
+    return obj, dense
 
 
 def add_curve_tube(name: str, pts: list[tuple[float, float, float]], radius: float, mat, res: int = 12, parent=None):
