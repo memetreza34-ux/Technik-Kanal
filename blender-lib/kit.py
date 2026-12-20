@@ -1223,3 +1223,139 @@ def render_cycles_cover(scene, out_jpg: str, samples: int = 28):
     bpy.ops.render.render(write_still=True)
     scene.render.engine = prev_engine
     scene.render.filepath = prev_path
+
+
+# ---------------------------------------------------------------------------
+# Dark-Pro Engineering Studio & Multi-Part CAD Helfer (Wisonaut 16:9 Standard)
+# ---------------------------------------------------------------------------
+
+def make_soft_glass_mat(name: str, color, roughness: float = 0.06, alpha: float = 0.20, emission: float = 0.05):
+    """Seidenweiches Glas-/Wasser-Material ohne körniges Hash-Rauschen (EEVEE BLENDED, backface-culled)."""
+    mat = make_mat(name, color, metallic=0.0, roughness=roughness, emission=emission, alpha=alpha)
+    if hasattr(mat, "surface_render_method"):
+        mat.surface_render_method = "BLENDED"
+    if hasattr(mat, "blend_method"):
+        mat.blend_method = "BLEND"
+    if hasattr(mat, "use_backface_culling"):
+        mat.use_backface_culling = True
+    return mat
+
+
+def make_soft_steam_mat(name: str, color=(0.86, 0.94, 1.0), peak_alpha: float = 0.26, emission: float = 0.55):
+    """Volumetrisch weiches Dampf-/Nebel-Material mit Fresnel-Kanten-Fade (keine harten Kugelkanten!)."""
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    if hasattr(mat, "surface_render_method"):
+        mat.surface_render_method = "BLENDED"
+    if hasattr(mat, "blend_method"):
+        mat.blend_method = "BLEND"
+    if hasattr(mat, "use_backface_culling"):
+        mat.use_backface_culling = True
+    nt = mat.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    transp = nt.nodes.new("ShaderNodeBsdfTransparent")
+    emit = nt.nodes.new("ShaderNodeEmission")
+    emit.inputs["Color"].default_value = (*color, 1.0)
+    emit.inputs["Strength"].default_value = emission
+
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.45
+    inv = nt.nodes.new("ShaderNodeMath")
+    inv.operation = "SUBTRACT"
+    inv.inputs[0].default_value = 1.0
+    pw = nt.nodes.new("ShaderNodeMath")
+    pw.operation = "POWER"
+    pw.inputs[1].default_value = 2.4
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    mul.inputs[1].default_value = peak_alpha
+
+    nt.links.new(lw.outputs["Facing"], inv.inputs[1])
+    nt.links.new(inv.outputs["Value"], pw.inputs[0])
+    nt.links.new(pw.outputs["Value"], mul.inputs[0])
+    nt.links.new(mul.outputs["Value"], mix.inputs["Fac"])
+    nt.links.new(transp.outputs["BSDF"], mix.inputs[1])
+    nt.links.new(emit.outputs["Emission"], mix.inputs[2])
+    nt.links.new(mix.outputs["Shader"], out.inputs["Surface"])
+    return mat
+
+
+def build_dark_pro_studio(scene, floor_z: float = 0.0, scale: float = 1.0, with_grid: bool = True):
+    """Tiefes Apple-/Animagraffs-Dark-Engineering-Studio mit fokussierten Softboxen (null Neon-Matsch)."""
+    import math as _m
+    if scene.world and scene.world.use_nodes:
+        bg = scene.world.node_tree.nodes.get("Background")
+        if bg:
+            bg.inputs["Strength"].default_value = 0.12
+
+    floor_mat = make_mat("ProStudio_Floor", (0.015, 0.020, 0.030), metallic=0.22, roughness=0.22)
+    wall_mat = make_mat("ProStudio_Wall", (0.009, 0.013, 0.021), metallic=0.04, roughness=0.88)
+    grid_mat = make_mat("ProStudio_Grid", (0.045, 0.072, 0.110), metallic=0.20, roughness=0.40)
+
+    add_box("ProStudio_Floor", (0.0, 0.3 * scale, floor_z - 0.02 * scale), (8.0 * scale, 6.5 * scale, 0.04 * scale), floor_mat)
+    add_box("ProStudio_Backdrop", (0.0, 2.8 * scale, floor_z + 1.2 * scale), (9.5 * scale, 0.06 * scale, 4.5 * scale), wall_mat)
+
+    if with_grid:
+        for i in (-3, -1, 1, 3):
+            add_box(f"ProGridX_{i}", (i * 0.18 * scale, 0.15 * scale, floor_z + 0.0006 * scale), (0.0014 * scale, 1.8 * scale, 0.0008 * scale), grid_mat)
+        for j in (-1, 0, 1, 2):
+            add_box(f"ProGridY_{j}", (0.0, j * 0.28 * scale, floor_z + 0.0006 * scale), (2.2 * scale, 0.0014 * scale, 0.0008 * scale), grid_mat)
+
+    s2 = scale * scale
+    lights = [
+        add_light("ProStudio_Top", "AREA", (0.0, -0.10 * scale, floor_z + 1.35 * scale), 54.0 * s2, (0.94, 0.97, 1.0), size=1.20 * scale, rot=(0.06, 0.0, 0.0)),
+        add_light("ProStudio_Key", "AREA", (-0.85 * scale, -0.92 * scale, floor_z + 0.66 * scale), 50.0 * s2, (1.0, 0.96, 0.90), size=0.76 * scale, rot=(1.02, 0.0, -0.68)),
+        add_light("ProStudio_RimR", "AREA", (0.90 * scale, 0.62 * scale, floor_z + 0.60 * scale), 88.0 * s2, (0.58, 0.86, 1.0), size=0.58 * scale, rot=(-1.08, 0.0, 0.72)),
+        add_light("ProStudio_RimL", "AREA", (-0.88 * scale, 0.66 * scale, floor_z + 0.54 * scale), 52.0 * s2, (0.54, 0.82, 1.0), size=0.54 * scale, rot=(-1.06, 0.0, -0.76)),
+        add_light("ProStudio_Fill", "AREA", (0.14 * scale, -1.10 * scale, floor_z + 0.24 * scale), 12.0 * s2, (0.86, 0.92, 1.0), size=0.80 * scale, rot=(1.42, 0.0, 0.10)),
+    ]
+    for lobj in lights:
+        if hasattr(lobj.data, "spread"):
+            lobj.data.spread = _m.radians(72.0)
+    return lights
+
+
+def add_thick_revolve(name: str, profile_outer: list, wall_t: float, ang_start_deg: float, ang_end_deg: float, segs: int, mat, parent=None):
+    """Präzise dickwandige Rotations-Schale via bmesh (saubere Cutaway-Stirnflächen ohne Boolean-Fehler)."""
+    import bmesh
+    import math as _m
+    bm = bmesh.new()
+    full_circle = abs((ang_end_deg - ang_start_deg) - 360.0) < 0.01
+    prof = list(profile_outer)
+    for r, z in reversed(profile_outer):
+        prof.append((max(0.002, r - wall_t), z))
+    n_p = len(prof)
+    a0, a1 = _m.radians(ang_start_deg), _m.radians(ang_end_deg)
+    rings = []
+    n_steps = segs if full_circle else segs + 1
+    for i in range(n_steps):
+        ang = a0 + (a1 - a0) * (i / segs)
+        ca, sa = _m.cos(ang), _m.sin(ang)
+        rings.append([bm.verts.new((r * ca, r * sa, z)) for (r, z) in prof])
+    n_rings = len(rings)
+    for i in range(n_rings if full_circle else n_rings - 1):
+        r0, r1 = rings[i], rings[(i + 1) % n_rings]
+        for j in range(n_p):
+            jn = (j + 1) % n_p
+            bm.faces.new((r0[j], r1[j], r1[jn], r0[jn]))
+    if not full_circle:
+        half = len(profile_outer)
+        for end_ring, flip in ((rings[0], True), (rings[-1], False)):
+            for j in range(half - 1):
+                v0, v1 = end_ring[j], end_ring[j + 1]
+                v2, v3 = end_ring[n_p - 2 - j], end_ring[n_p - 1 - j]
+                bm.faces.new((v0, v3, v2, v1) if flip else (v0, v1, v2, v3))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    mesh = bpy.data.meshes.new(name + "_Mesh")
+    bm.to_mesh(mesh)
+    bm.free()
+    for poly in mesh.polygons:
+        poly.use_smooth = True
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.data.materials.append(mat)
+    if parent:
+        obj.parent = parent
+    return obj
