@@ -5,7 +5,7 @@ Dieses Repository enthält **Shorts im 9:16-Hochformat** (`blender-lib/` + Manim
 ## Produktionsformat
 - Full HD: **1920 × 1080**, **30 FPS**
 - Deutschsprachige Technik-Erklärvideos (nicht nur Elektrotechnik)
-- Als Einstieg meist **6–12 Minuten**, abhängig von Thema und Informationsdichte
+- Als Einstieg meist **6–10 Minuten**, abhängig von Thema und Erklärqualität (verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md))
 - Erstes Videobild: echter Inhalt statt Cover oder Intro
 - Fachlich präzise Schaubilder, Infografiken, Geräte, Schnittdarstellungen und punktuelle Prozessanimationen
 - Skript, Bildaussage und Sprache müssen exakt zusammenpassen
@@ -17,7 +17,7 @@ Dieses Repository enthält **Shorts im 9:16-Hochformat** (`blender-lib/` + Manim
 - `videos/_vorlage/`: Vorlage für neue Video-Projekte
 - `videos/YYYY-MM-DD_thema/`: Recherche, Skript, Bildplanung, Audio und fertiger Export pro YouTube-Video
 - `channel/audio/reference/`: kalibrierte Master-Referenzstimme (`stickman-user-clone`, 0,95× Tempo, max. 0,30 s Pausen)
-- `config/voice-policy.json`: zentrale Voice-Policy (`qwen-mlx` / `Qwen3-TTS-12Hz-1.7B-Base-bf16`)
+- `config/voice-policy.json`: zentrale Voice-Policy (lokales `qwen-mlx` / Qwen3-TTS, 0,95× Tempo)
 - `scripts/`: neues Projekt, automatisches Voice-Cloning (`voice:youtube`), Vorabprüfung, Render und technische Exportprüfung
 - `PRODUKTION.md`: fachliche und visuelle Qualitätsstandards
 
@@ -51,8 +51,8 @@ Die Renderprüfung kontrolliert Bildformat, Bildrate, Laufzeit und Audiospur. Vo
 
 Die früheren Dateien bleiben über den Git-Verlauf vor der YouTube-Umstellung wiederherstellbar.
 
-## Shorts (9:16, 60–90 s)
-Reguläre Shorts dauern 60 bis 90 Sekunden. Kürzere Clips dienen als ausdrücklich gewünschte Produktions- oder Stiltests.
+## Shorts (9:16, Richtwert 45–75 s)
+Reguläre Shorts richten sich nach der Erklärqualität (Richtwert **45–75 Sekunden**; siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Kürzere Clips dienen als ausdrücklich gewünschte Produktions- oder Stiltests.
 
 Jeder Short ist **individuell** und nutzt die beste Methode fürs Thema:
 - **Blender 3D (`kit.py` + `compose.py --hw`)** auf `/Volumes/T7/Technik-Ausgaben/blender-lib/` für neue 3D-Schnittansichten und echte Geräte in dunkler/gedimmter Umgebung (`night_industry` / gedimmter Raum).
@@ -60,7 +60,7 @@ Jeder Short ist **individuell** und nutzt die beste Methode fürs Thema:
 
 Standard-Regeln für neue Shorts ([docs/RAHMEN.md](docs/RAHMEN.md), [CLAUDE.md](CLAUDE.md)):
 - **Untertitel** im unteren Drittel (`y = 1420`), immer genau **eine Zeile** (max. 860 px breit), Schlüsselwort hervorgehoben.
-- Zusätzlich erlaubt: kleine Zwischenüberschrift oben (`Heading`) und kurze Bauteil-Markierungen (`Marker`) direkt am Objekt. **Keine** Datenkarten, Merksätze oder Fortschrittsbalken.
+- Zusätzlich erlaubt: Intro-Titel nur zum Einstieg (0–2,5 s, danach aus; `headings: []`) und kurze Bauteil-Markierungen (`Marker`) direkt am Objekt. **Keine** Zwischenüberschriften im laufenden Video, keine Datenkarten, Merksätze oder Fortschrittsbalken.
 - **Unten ab `y = 1530` frei** (App-Bedienung), rechts 120 px zwischen `y = 900–1700` frei.
 
 Pro Remotion-Short ein Ordner `shorts/YYYY-MM-DD_thema/` mit `short.json` (`"style": "frame"`, `"theme": "dark"` als Standard), `script-fliesstext.txt` und `quellen.md`.

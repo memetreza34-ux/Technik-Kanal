@@ -1,0 +1,34 @@
+{
+  "fps": 30,
+  "total_frames": 2546,
+  "duration": 84.85,
+  "accent_color": "#2DE1C2",
+  "voice": "/Volumes/T7/Technik-Ausgaben/ls-schalter-langvideo-pilot/audio/voiceover.wav",
+  "captions": "/Volumes/T7/Technik-Ausgaben/ls-schalter-langvideo-pilot/audio/captions.json",
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/ls-schalter-langvideo-pilot/script-fliesstext.txt",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/ls-schalter-langvideo-pilot/tracks_16x9.json",
+  "storyboard": "/Volumes/Mac-Projekte/Home/Technik/produktion/ls-schalter-langvideo-pilot/storyboard.json",
+  "ambient": {
+    "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/ambient-bed-soft.wav",
+    "vol": 0.25
+  },
+  "cover": {
+    "start": 0.0,
+    "end": 2.4,
+    "eyebrow": "WISONAUT TECHNIK",
+    "title": "LEITUNGSSCHUTZSCHALTER",
+    "sub": "Überlast vs. Kurzschluss",
+    "accent_color": "#2DE1C2",
+    "still_frame": 650,
+    "export_jpg": "/Volumes/T7/Technik-Ausgaben/ls-schalter-langvideo-pilot/thumbnail.jpg"
+  },
+  "headings": [],
+  "markers": [
+    { "label": "Leitungsschutzschalter B16", "track": "toggle", "start": 2.0, "end": 10.0, "ax": 0.22, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Bimetallstreifen", "track": "bimetal", "start": 36.0, "end": 48.0, "ax": 0.72, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Schaltschloss", "track": "latch", "start": 43.0, "end": 49.0, "ax": 0.24, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Magnetspule (3–5 × In)", "track": "coil", "start": 51.5, "end": 59.0, "ax": 0.50, "ay": 0.20, "color": "#2DE1C2" },
+    { "label": "Deion-Löschkammer", "track": "arc_chute", "start": 62.0, "end": 70.5, "ax": 0.24, "ay": 0.70, "color": "#2DE1C2" }
+  ],
+  "sfx": []
+}

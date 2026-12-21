@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "duration": 52.93,
+  "cues": [
+    { "id": "s01_alltagsfrage_ausloesung", "t": 0.0 },
+    { "id": "s02_gehaeuse_oeffnen", "t": 5.9 },
+    { "id": "s03_thermisch_bimetall", "t": 12.8 },
+    { "id": "s04_magnetisch_kurzschluss", "t": 25.1 },
+    { "id": "s05_kontakttrennung_loeschkammer", "t": 36.0 },
+    { "id": "s06_aha_finale", "t": 45.6 }
+  ]
+}

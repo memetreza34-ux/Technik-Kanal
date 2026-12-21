@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { compareNarrationWithScript, validateStoryboard } from './lib/storyboard.mjs';
 
 const LEGACY_ARCHIVE = new Set([
   'anc-kopfhoerer',
@@ -86,6 +87,40 @@ export function validateProductionDir(dir, repoRoot = process.cwd()) {
 
   if (pyFiles.length > 0 && /add_black_stage\s*\(/.test(pySrc) && !/worlds\./.test(pySrc)) {
     errors.push('Reine Dauer-Schwarz-Schablone ohne reale worlds.*-Umgebung ist nicht erlaubt');
+  }
+
+  // Phase 5: Optionale Storyboard-, Quellen- und Asset-/Lizenzprüfung
+  const sbPath = path.join(dir, 'storyboard.json');
+  if (fs.existsSync(sbPath)) {
+    try {
+      const sb = JSON.parse(fs.readFileSync(sbPath, 'utf8'));
+      const sbRes = validateStoryboard(sb, { repoRoot });
+      for (const e of sbRes.errors) errors.push(`Storyboard: ${e}`);
+      const scriptPath = path.join(dir, 'script-fliesstext.txt');
+      if (fs.existsSync(scriptPath)) {
+        const cmp = compareNarrationWithScript(sb, fs.readFileSync(scriptPath, 'utf8'));
+        if (!cmp.match) errors.push(`Storyboard-Textabgleich: ${cmp.message}`);
+      }
+      if (!fs.existsSync(path.join(dir, 'quellen.md'))) {
+        errors.push('Pflichtdatei fehlt bei Storyboard-Produktion: quellen.md');
+      }
+    } catch (err) {
+      errors.push(`storyboard.json ungültig: ${err.message}`);
+    }
+  }
+
+  const assetsPath = path.join(dir, 'assets.json');
+  if (fs.existsSync(assetsPath)) {
+    try {
+      const assets = JSON.parse(fs.readFileSync(assetsPath, 'utf8'));
+      for (const [idx, item] of (Array.isArray(assets) ? assets : assets.assets ?? []).entries()) {
+        if (!item?.license || !String(item.license).trim()) {
+          errors.push(`assets.json[${idx}] fehlt Lizenzangabe (z. B. CC0 / eigenbau)`);
+        }
+      }
+    } catch (err) {
+      errors.push(`assets.json ungültig: ${err.message}`);
+    }
   }
 
   return { skipped: false, errors };

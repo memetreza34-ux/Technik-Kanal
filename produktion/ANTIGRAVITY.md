@@ -1,6 +1,6 @@
 # Produktionsübergabe für Antigravity
 
-Du produzierst deutsche Shorts (Ziel: max. 30 Min. Produktion) und 5–7-Minuten-Langvideos (~2,5–3 Std. Produktion) für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und Bilder bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
+Du produzierst deutsche Shorts (Richtwert 45–75 s, je nach Erklärqualität) und 6–10-Minuten-Langvideos für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`, verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](../docs/PRODUKTIONSSTANDARD.md)). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und 3D-Animation bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
 
 ## Drei Referenzen auf der SSD
 
@@ -10,7 +10,7 @@ Du produzierst deutsche Shorts (Ziel: max. 30 Min. Produktion) und 5–7-Minuten
 | [Akkuschrauber, Kanalversion](/Volumes/T7/Technik-Ausgaben/Akkuschrauber-Kanalversion.mp4) | Warme Werkbank, kühle Nachtumgebung, Nahaufnahme eines echten Vorgangs. Die Schnittansicht und die Markierungen machen Rotor und Bit gleichzeitig lesbar. Ihre Bewegung zeigt die Übersetzung. |
 | [Wärmepumpe, Langvideo-Vorlage](/Volumes/Mac-Projekte/Home/Technik/videos/2026-11-15_test-studio-look/export/video.mp4) | Querformat, Beschriftung, Bildfolge und zeitlich passende Erklärschritte. Für neue Bilder gilt Render-Stufe 2+ aus dem [Bildhandbuch](../docs/BILDWELT-LANGVIDEO.md). |
 
-Die 15- und 30-Sekunden-Dateien sind Stiltests. Fertige Shorts gehen in der Regel 60 bis 90 Sekunden und haben 1080 × 1920 Pixel. Langvideos haben 1920 × 1080 Pixel. In beiden Fällen 30 fps. Die Länge eines Langvideos folgt Thema, Erklärungstiefe und Auftrag.
+Die 15- und 30-Sekunden-Dateien sind Stiltests. Fertige Shorts richten sich nach der Erklärqualität (Richtwert 45–75 Sekunden) und haben 1080 × 1920 Pixel. Langvideos haben 1920 × 1080 Pixel (Richtwert 6–10 Minuten). In beiden Fällen **30 fps**.
 
 ## Redaktioneller Stil
 
@@ -62,8 +62,7 @@ Das Beispiel zeigt eine kurze Ursache-Wirkungs-Kette. Für 60 bis 90 Sekunden ve
 
 ## Werkzeuge und Export
 
-- **Blender oder Remotion** für technische Geometrie, Schnittansichten, gezielte Kamerabewegung und synchronisierte Pfade. Das lokale Blender-Kit hilft bei Materialien, Licht und Markern. Prüfe die Geometrie und die Aussage im Rohschnitt.
-- **Google Flow** für konsistente Umgebungen, Standbilder und passende Einspieler. Nutze dasselbe Referenzbild für wiederkehrende Geräte und Räume. Erzeuge Bilder ohne Schrift in 9:16 oder 16:9 je nach Format und mit `max_credits: 0`. Stelle bei Clips die Credit-Kosten vorab zur Freigabe. Die drei [Akkuschrauber-Bilder](akkuschrauber/flow-bildwelt) zeigen Nahaufnahme, Umgebung und Schnitt in derselben Werkstatt.
+- **Blender, Manim oder Remotion (100 % lokal, 0 Credits)** für technische Geometrie, Schnittansichten, gezielte Kamerabewegung und synchronisierte Pfade. Das lokale Blender-Kit (`blender-lib/`) liefert Materialien, Licht, CAD-Bauteile und Marker; kostenlose CC0-Assets kommen über `fetch_cc0_assets.py` bzw. `scripts/fetch-cc0-model.mjs`. **Keine** externen KI-Video-Credits oder Google Flow für neue Wisonaut-Videos (historische Alt-Tests wie `akkuschrauber/flow-bildwelt` bleiben nur als Archiv erhalten).
 - **Shorts** folgen [Rahmen und Untertiteln](../docs/RAHMEN.md). Halte Untertitel einzeilig, die Bedienflächen frei und die Bauteile lesbar. Der Heizkörper-Code im [Produktionsordner](heizkoerper/30-sekunden/flussfassung) zeigt eine zusammenhängende Kamerafahrt und die Zuordnung zur Stimme.
 - **Langvideos** nutzen den [16:9-Bildablauf](../docs/BILDWELT-LANGVIDEO.md) mit `bildplan.md`, `video.json` und den Remotion-Kompositionen `Illustration` und `Bildfolge`. Variiere zwischen Alltagsszene, Geräteansicht, Schnitt, Schema und Auflösung. Baue entscheidende Abläufe als Animation. Setze Labels, Pfeile und Grafiken zum passenden Wort in Remotion.
 - **Prüfung** im abspielbaren Rohschnitt bei kleinerer Auflösung. Ohne Ton muss die zentrale Ursache und Wirkung sichtbar sein. Mit Ton prüfst du Stimme, Animation und Bildwechsel durchgehend zusammen. Nutze bei autorisierter Delegation den Zuschauercheck. Rendere anschließend in der Zielauflösung und kontrolliere Format, Laufzeit und Tonspur mit `ffprobe`.

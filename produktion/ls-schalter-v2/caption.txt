@@ -1,0 +1,5 @@
+TITEL: Warum fliegt die Sicherung in Millisekunden raus? ⚡
+
+Im Inneren eines Leitungsschutzschalters (LS-Schalter) arbeiten zwei geniale physikalische Prinzipien gleichzeitig: ein Bimetallstreifen gegen schleichende Überlast und eine Kupferspule mit Schlaganker gegen plötzlichen Kurzschluss.
+
+#elektrotechnik #sicherung #leitungsschutzschalter #technikerklaert #physik #wisonaut #shorts

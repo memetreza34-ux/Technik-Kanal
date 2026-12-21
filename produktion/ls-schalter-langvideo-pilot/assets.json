@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "name": "Wiederverwendete LS-Schalter Baugruppe (aus Phase 3/6)",
+      "source": "blender-lib/electro_parts.py",
+      "license": "eigenbau"
+    },
+    {
+      "name": "Werkstatt-Umgebung (worlds.py)",
+      "source": "blender-lib/worlds.py",
+      "license": "eigenbau"
+    },
+    {
+      "name": "Lokale SFX",
+      "source": "public/sfx/",
+      "license": "local-sfx-cc0"
+    }
+  ]
+}

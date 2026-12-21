@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "name": "LS-Schalter Baugruppe (electro_parts.py)",
+      "source": "blender-lib/electro_parts.py",
+      "license": "eigenbau"
+    },
+    {
+      "name": "Werkstatt-Umgebung (worlds.py)",
+      "source": "blender-lib/worlds.py",
+      "license": "eigenbau"
+    },
+    {
+      "name": "Lokale SFX (click-mech, whoosh-soft, hum-electric, impact-sub, spark-zap, chime-clear, ambient-bed-soft)",
+      "source": "public/sfx/",
+      "license": "local-sfx-cc0"
+    }
+  ]
+}

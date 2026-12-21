@@ -1,0 +1,36 @@
+{
+  "fps": 30,
+  "total_frames": 1588,
+  "duration": 52.93,
+  "accent_color": "#2DE1C2",
+  "voice": "/Volumes/T7/Technik-Ausgaben/ls-schalter-v2/audio/voiceover.wav",
+  "captions": "/Volumes/T7/Technik-Ausgaben/ls-schalter-v2/audio/captions.json",
+  "script": "/Volumes/Mac-Projekte/Home/Technik/produktion/ls-schalter-v2/script-fliesstext.txt",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/ls-schalter-v2/tracks_9x16.json",
+  "storyboard": "/Volumes/Mac-Projekte/Home/Technik/produktion/ls-schalter-v2/storyboard.json",
+  "ambient": {
+    "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/ambient-bed-soft.wav",
+    "vol": 0.28
+  },
+  "cover": {
+    "start": 0.0,
+    "end": 2.4,
+    "eyebrow": "ALLTAGSTECHNIK",
+    "title": "WIE LÖST SIE AUS?",
+    "sub": "Bimetall vs. Magnetspule",
+    "accent_color": "#2DE1C2",
+    "still_frame": 270,
+    "export_jpg": "/Volumes/T7/Technik-Ausgaben/ls-schalter-v2/cover.jpg"
+  },
+  "headings": [],
+  "markers": [
+    { "label": "Kipphebel", "track": "toggle", "start": 1.2, "end": 5.2, "ax": 0.28, "ay": 0.26, "color": "#2DE1C2" },
+    { "label": "Bimetallstreifen", "track": "bimetal", "start": 14.0, "end": 24.5, "ax": 0.68, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Schaltschloss", "track": "latch", "start": 20.5, "end": 26.0, "ax": 0.28, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Magnetspule", "track": "coil", "start": 27.5, "end": 36.5, "ax": 0.50, "ay": 0.22, "color": "#2DE1C2" },
+    { "label": "Schlaganker", "track": "plunger", "start": 31.0, "end": 37.5, "ax": 0.30, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Schaltkontakt", "track": "contact", "start": 38.5, "end": 45.5, "ax": 0.56, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Löschkammer", "track": "arc_chute", "start": 41.0, "end": 47.0, "ax": 0.28, "ay": 0.68, "color": "#2DE1C2" }
+  ],
+  "sfx": []
+}

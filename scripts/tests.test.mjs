@@ -182,3 +182,53 @@ test('Wisonaut Pure-Code 3D-Pro-Stack (8 Blender-Module + CC0-Fetcher) vorhanden
  }
  assert.ok(fs.existsSync('scripts/fetch-cc0-model.mjs'),'CC0-Model-Fetcher fehlt');
 });
+
+test('Visuelles Regiesystem (storyboard.mjs), Sound-Events und Frame-Lücken-QA funktionieren',async()=>{
+ const {validateStoryboard,compareNarrationWithScript,buildComposeSfxFromStoryboard}=await import('./lib/storyboard.mjs');
+ const {checkMissingFrames}=await import('./qa-render.mjs');
+ const validSb={
+  title:'Leitungsschutzschalter',
+  format:'short-9x16',
+  scenes:[
+   {
+    scene_id:'s01_hook',
+    duration:8.5,
+    narration:'Warum springt die Sicherung blitzschnell heraus?',
+    learning_objective:'Sichtbarer Auslösevorgang',
+    visual_subject:'LS-Schalter im Verteiler',
+    mechanism_or_process:'Kipphebel schnappt nach unten',
+    camera_plan:'Totale auf Kipphebel',
+    animation_events:[{t:2.1,action:'toggle_snap_off'}],
+    labels:[{text:'Kipphebel',track:'toggle'}],
+    sound_events:[{t:2.1,sfx:'click-mech.wav',volume:0.35,event:'trip_click'}],
+    transition:'cutaway_open',
+    quality_checks:['Kipphebel-Bewegung ohne Ton erkennbar'],
+   },
+  ],
+ };
+ const ok=validateStoryboard(validSb);
+ assert.equal(ok.valid,true,ok.errors.join('; '));
+ assert.equal(ok.totalDuration,8.5);
+ const sfx=buildComposeSfxFromStoryboard(validSb);
+ assert.equal(sfx.length,1);
+ assert.equal(sfx[0].t,2.1);
+ assert.equal(compareNarrationWithScript(validSb,'Warum springt die Sicherung blitzschnell heraus?').match,true);
+ assert.equal(compareNarrationWithScript(validSb,'Komplett anderer Text ohne Bezug').match,false);
+
+ const bad=validateStoryboard({title:'',format:'invalid',scenes:[{scene_id:'x'}]});
+ assert.equal(bad.valid,false);
+ assert.ok(bad.errors.some(e=>e.includes('Pflichtfeld')));
+
+ const tmpFrames=await mkdtemp(path.join(os.tmpdir(),'wisonaut-frames-'));
+ try{
+  fs.writeFileSync(path.join(tmpFrames,'frame_0001.jpg'),'a');
+  fs.writeFileSync(path.join(tmpFrames,'frame_0003.jpg'),'b');
+  const fGap=checkMissingFrames(tmpFrames);
+  assert.equal(fGap.ok,false);
+  assert.deepEqual(fGap.missing,[2]);
+  fs.writeFileSync(path.join(tmpFrames,'frame_0002.jpg'),'c');
+  assert.equal(checkMissingFrames(tmpFrames).ok,true);
+ }finally{
+  await rm(tmpFrames,{recursive:true,force:true});
+ }
+});

@@ -446,16 +446,16 @@ def main():
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps), "-i", "-",
         "-i", cfg["voice"],
     ]
-    filter_parts = ["[1:a]apad[v0]"]
+    filter_parts = ["[1:a]apad,asplit=2[v0][vsc]"]
     mix_labels = ["[v0]"]
     next_idx = 2
 
     amb_cfg = cfg.get("ambient", True)
     amb_path = None
-    amb_vol = 0.55
+    amb_vol = 0.35
     if isinstance(amb_cfg, dict):
         amb_path = Path(amb_cfg.get("path", DEFAULT_AMBIENT))
-        amb_vol = float(amb_cfg.get("vol", 0.55))
+        amb_vol = float(amb_cfg.get("vol", 0.35))
     elif amb_cfg is True and DEFAULT_AMBIENT.exists():
         amb_path = DEFAULT_AMBIENT
     elif isinstance(amb_cfg, str) and amb_cfg not in ("", "none", "false"):
@@ -465,21 +465,44 @@ def main():
         cmd += ["-stream_loop", "-1", "-i", str(amb_path)]
         fade_out_st = max(0.2, dur_s - 0.8)
         filter_parts.append(
-            f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{dur_s:.3f},volume={amb_vol:.3f},afade=t=in:d=0.4,afade=t=out:st={fade_out_st:.3f}:d=0.8[amb]"
+            f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{dur_s:.3f},volume={amb_vol:.3f},afade=t=in:d=0.4,afade=t=out:st={fade_out_st:.3f}:d=0.8[amb_raw]"
+        )
+        filter_parts.append(
+            "[amb_raw][vsc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=250[amb]"
         )
         mix_labels.append("[amb]")
         next_idx += 1
+    else:
+        filter_parts[0] = "[1:a]apad[v0]"
 
-    for sfx in cfg.get("sfx", []):
-        cmd += ["-i", sfx["path"]]
-        filter_parts.append(f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,volume={sfx.get('vol', 0.3)},adelay={sfx['ms']}|{sfx['ms']}[s{next_idx}]")
+    sfx_items = list(cfg.get("sfx", []))
+    if cfg.get("storyboard"):
+        try:
+            import storyboard_bridge as _sbb
+            sb_path = Path(cfg["storyboard"])
+            if sb_path.exists():
+                sb_data = _sbb.load_storyboard(sb_path)
+                repo_root = Path(__file__).resolve().parent.parent
+                sfx_items.extend(_sbb.extract_compose_sfx(sb_data, repo_root))
+        except Exception as _exc:
+            print(f"WARN: storyboard sound_events nicht geladen: {_exc}")
+
+    for sfx in sfx_items:
+        s_path = sfx.get("path")
+        if not s_path or not Path(s_path).exists():
+            continue
+        delay_ms = int(sfx["ms"]) if "ms" in sfx else int(round(float(sfx.get("t", 0.0)) * 1000.0))
+        s_vol = float(sfx.get("vol", sfx.get("volume", 0.25)))
+        cmd += ["-i", str(s_path)]
+        filter_parts.append(f"[{next_idx}:a]aresample=48000,aformat=channel_layouts=mono,volume={s_vol:.3f},adelay={delay_ms}|{delay_ms}[s{next_idx}]")
         mix_labels.append(f"[s{next_idx}]")
         next_idx += 1
 
-    vf = ["-vf", "scale=1080:1920:flags=lanczos"] if (args.upscale_1080 and (w, h) != (1080, 1920)) else []
+    target_size = (1920, 1080) if w > h else (1080, 1920)
+    vf = [f"-vf", f"scale={target_size[0]}:{target_size[1]}:flags=lanczos"] if (args.upscale_1080 and (w, h) != target_size) else []
     v_codec = ["-c:v", "h264_videotoolbox", "-b:v", "12M", "-pix_fmt", "yuv420p"] if args.hw else ["-c:v", "libx264", "-preset", "fast", "-crf", "17", "-pix_fmt", "yuv420p"]
 
-    filter_parts.append(f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[aout]")
+    filter_parts.append(f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0,alimiter=limit=0.89:level=false[aout]")
     cmd += [
         "-filter_complex", ";".join(filter_parts),
         "-map", "0:v", "-map", "[aout]",

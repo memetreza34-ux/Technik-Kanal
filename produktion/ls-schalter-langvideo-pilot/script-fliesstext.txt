@@ -1,0 +1,8 @@
+In fast jedem Wohnhaus steckt hinter einer unscheinbaren Metalltür ein mechanisches Präzisionssystem, das im Ernstfall über Kabelbrand oder Sicherheit entscheidet.
+Wenn Waschmaschine, Wasserkocher und Toaster gleichzeitig laufen, oder wenn ein beschädigtes Kabel einen Kurzschluss verursacht, muss der Stromkreis zuverlässig getrennt werden – und zwar genau im richtigen Moment.
+Würde ein Schutzschalter bei jeder kurzen Anlaufspitze sofort auslösen, wäre der Alltag unbenutzbar. Würde er bei einem Kurzschluss auch nur eine halbe Sekunde zögern, könnten Kupferleitungen in der Wand binnen Augenblicken überhitzen.
+Genau deshalb trennt ein moderner Leitungsschutzschalter die Aufgabe in zwei physikalisch unterschiedliche Auslösekennlinien.
+Schauen wir im 16:9-Querschnitt zuerst auf den thermischen Pfad: Bei schleichender Überlast erwärmt sich der zweilagige Bimetallstreifen langsam, krümmt sich definiert zur Seite und gibt das mechanische Schaltschloss erst dann frei, wenn die Leitung wirklich gefährdet ist.
+Tritt dagegen ein plötzlicher Kurzschluss mit dem drei- bis fünffachen Nennstrom auf, übernimmt die Kupferspule: Ihr Magnetfeld beschleunigt den Schlaganker in wenigen Millisekunden gegen die Auslöseklinke.
+Die vorgespannte Schaltfeder reißt den Bewegkontakt sofort auf, und der entstehende Schaltlichtbogen wird in der Deion-Löschkammer zwischen den gestapelten Stahlblechen in viele kleine Teillichtbögen zerteilt, gekühlt und sicher gelöscht.
+So verbinden ein einfaches Stück Bimetall, eine Kupferspule und eine mechanische Freiauslösung zwei völlig unterschiedliche Zeitskalen in einem einzigen achtzehn Millimeter breiten Bauteil.

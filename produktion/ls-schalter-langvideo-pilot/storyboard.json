@@ -1,0 +1,131 @@
+{
+  "title": "Leitungsschutzschalter im Detail – Warum zwei Auslöser dein Haus schützen (16:9 Pilotsequenz)",
+  "format": "youtube-16x9",
+  "accent_color": "#2DE1C2",
+  "reused_assets": [
+    "blender-lib/electro_parts.py:build_mcb_assembly",
+    "blender-lib/worlds.py:add_workshop_world",
+    "public/sfx/*.wav"
+  ],
+  "scenes": [
+    {
+      "scene_id": "p01_einstieg_dilemma",
+      "duration": 18.0,
+      "narration": "In fast jedem Wohnhaus steckt hinter einer unscheinbaren Metalltür ein mechanisches Präzisionssystem, das im Ernstfall über Kabelbrand oder Sicherheit entscheidet. Wenn Waschmaschine, Wasserkocher und Toaster gleichzeitig laufen, oder wenn ein beschädigtes Kabel einen Kurzschluss verursacht, muss der Stromkreis zuverlässig getrennt werden – und zwar genau im richtigen Moment.",
+      "learning_objective": "Das zentrale Ingenieur-Dilemma (zu empfindlich vs. zu träge) im 16:9-Rahmen eröffnen",
+      "visual_subject": "Leitungsschutzschalter B16 auf 35-mm-Hutschiene in ruhiger 16:9-Werkstatt-Totale",
+      "mechanism_or_process": "Kipphebel schaltet sichtbar aus, Kontext der Hutschiene und Klemmen im Querformat",
+      "camera_plan": "Weite 16:9-Einstellung mit sauberem Raum für Einordnung und gezieltem Schwenk auf das Gerät",
+      "animation_events": [
+        { "t": 6.0, "action": "toggle_snap_off", "detail": "Kipphebel schnappt mechanisch aus" }
+      ],
+      "labels": [
+        { "text": "Leitungsschutzschalter B16", "track": "toggle", "t_start": 2.0, "t_end": 10.0 }
+      ],
+      "sound_events": [
+        { "t": 6.0, "sfx": "click-mech.wav", "volume": 0.36, "event": "pilot_trip_demo" }
+      ],
+      "transition": "Gehäusedeckel fährt sauber weg und gibt den 16:9-Querschnitt frei",
+      "quality_checks": [
+        "16:9-Bildkomposition nutzt die Breite für klare räumliche Orientierung"
+      ]
+    },
+    {
+      "scene_id": "p02_zwei_kennlinien",
+      "duration": 16.0,
+      "narration": "Würde ein Schutzschalter bei jeder kurzen Anlaufspitze sofort auslösen, wäre der Alltag unbenutzbar. Würde er bei einem Kurzschluss auch nur eine halbe Sekunde zögern, könnten Kupferleitungen in der Wand binnen Augenblicken überhitzen. Genau deshalb trennt ein moderner Leitungsschutzschalter die Aufgabe in zwei physikalisch unterschiedliche Auslösekennlinien.",
+      "learning_objective": "Warum ein einziger Auslösemechanismus nicht ausreicht",
+      "visual_subject": "Geöffneter LS-Schalter im 16:9-Querschnitt mit sichtbarer Trennung von thermischem und magnetischem Pfad",
+      "mechanism_or_process": "Vorderdeckel fährt auf und legt beide Baugruppen nebeneinander frei",
+      "camera_plan": "Ruhige 16:9-Gesamtansicht des geöffneten Innenlebens",
+      "animation_events": [
+        { "t": 1.0, "action": "housing_cover_open", "detail": "Vorderdeckel gleitet sanft nach oben/hinten weg" }
+      ],
+      "labels": [
+        { "text": "Thermischer Pfad (Bimetall)", "track": "bimetal", "t_start": 8.0, "t_end": 15.0 },
+        { "text": "Magnetischer Pfad (Spule)", "track": "coil", "t_start": 10.0, "t_end": 15.0 }
+      ],
+      "sound_events": [
+        { "t": 1.0, "sfx": "whoosh-soft.wav", "volume": 0.25, "event": "cutaway_open" }
+      ],
+      "transition": "Sanfte Kamerafahrt nach rechts auf den Bimetallstreifen",
+      "quality_checks": [
+        "Beide Auslösepfade sind im 16:9-Querschnitt gleichzeitig ablesbar"
+      ]
+    },
+    {
+      "scene_id": "p03_thermische_ueberlast",
+      "duration": 16.0,
+      "narration": "Schauen wir im 16:9-Querschnitt zuerst auf den thermischen Pfad: Bei schleichender Überlast erwärmt sich der zweilagige Bimetallstreifen langsam, krümmt sich definiert zur Seite und gibt das mechanische Schaltschloss erst dann frei, wenn die Leitung wirklich gefährdet ist.",
+      "learning_objective": "Verzögerte thermische Kennlinie am Bimetallstreifen nachvollziehen",
+      "visual_subject": "Zweilagiger Bimetallstreifen und Schaltschloss-Klinke",
+      "mechanism_or_process": "Langsame definierte Bimetall-Biegung über Shape-Key BEND bis zur Auslösung",
+      "camera_plan": "Ruhige 16:9-Nahaufnahme auf Bimetall und Schaltschloss",
+      "animation_events": [
+        { "t": 2.0, "action": "bimetal_bend_slow", "detail": "Shape-Key BEND von 0.0 auf 1.0 über 9 Sekunden" },
+        { "t": 11.5, "action": "latch_trip_thermal", "detail": "Auslöseklinke kippt mechanisch" }
+      ],
+      "labels": [
+        { "text": "Bimetallstreifen", "track": "bimetal", "t_start": 2.0, "t_end": 14.0 },
+        { "text": "Schaltschloss", "track": "latch", "t_start": 9.5, "t_end": 15.0 }
+      ],
+      "sound_events": [
+        { "t": 2.5, "sfx": "hum-electric.wav", "volume": 0.20, "event": "thermal_hum" },
+        { "t": 11.5, "sfx": "click-mech.wav", "volume": 0.36, "event": "thermal_click" }
+      ],
+      "transition": "Kamerafahrt zur Kupfer-Magnetspule",
+      "quality_checks": [
+        "Zeitlicher Kontrast zur späteren Schnellauslösung ist spürbar"
+      ]
+    },
+    {
+      "scene_id": "p04_magnetisch_und_loeschung",
+      "duration": 22.0,
+      "narration": "Tritt dagegen ein plötzlicher Kurzschluss mit dem drei- bis fünffachen Nennstrom auf, übernimmt die Kupferspule: Ihr Magnetfeld beschleunigt den Schlaganker in wenigen Millisekunden gegen die Auslöseklinke. Die vorgespannte Schaltfeder reißt den Bewegkontakt sofort auf, und der entstehende Schaltlichtbogen wird in der Deion-Löschkammer zwischen den gestapelten Stahlblechen in viele kleine Teillichtbögen zerteilt, gekühlt und sicher gelöscht.",
+      "learning_objective": "Elektromagnetische Schnellauslösung und Deion-Lichtbogenlöschung als geschlossene Kette verstehen",
+      "visual_subject": "Kupferspule, Schlaganker, Schaltkontakte, Lichtbogen und 8 gestapelte Löschbleche",
+      "mechanism_or_process": "Schlaganker schnellt vor -> Klinke löst -> Bewegkontakt öffnet -> Lichtbogen erlischt in der Deion-Kammer",
+      "camera_plan": "Fokus von der Magnetspule kontrolliert nach unten zu Kontakt und Löschkammer",
+      "animation_events": [
+        { "t": 5.0, "action": "plunger_magnetic_strike", "detail": "Schlaganker schnellt in 0,25 s auf Klinke" },
+        { "t": 10.5, "action": "contact_open_snap", "detail": "Bewegkontakt schwenkt schlagartig auf" },
+        { "t": 11.0, "action": "arc_flash_and_quench", "detail": "Kontrollierter Lichtbogen erscheint kurz und erlischt" }
+      ],
+      "labels": [
+        { "text": "Magnetspule (3–5 × In)", "track": "coil", "t_start": 1.5, "t_end": 9.0 },
+        { "text": "Deion-Löschkammer", "track": "arc_chute", "t_start": 12.0, "t_end": 20.5 }
+      ],
+      "sound_events": [
+        { "t": 5.0, "sfx": "impact-sub.wav", "volume": 0.34, "event": "magnetic_strike" },
+        { "t": 10.5, "sfx": "click-mech.wav", "volume": 0.38, "event": "contact_snap" },
+        { "t": 11.0, "sfx": "spark-zap.wav", "volume": 0.30, "event": "arc_quench" }
+      ],
+      "transition": "Weite 16:9-Abschlussfahrt über das gesamte Gerät",
+      "quality_checks": [
+        "Alle 8 Löschbleche und die Kontakttrennung sind im 16:9-Detail klar sichtbar"
+      ]
+    },
+    {
+      "scene_id": "p05_synthese_ausblick",
+      "duration": 12.0,
+      "narration": "So verbinden ein einfaches Stück Bimetall, eine Kupferspule und eine mechanische Freiauslösung zwei völlig unterschiedliche Zeitskalen in einem einzigen achtzehn Millimeter breiten Bauteil.",
+      "learning_objective": "Gesamtverständnis der beiden Zeitskalen im kompakten 1-TE-Gehäuse",
+      "visual_subject": "16:9-Gesamtansicht des geöffneten LS-Schalters auf der Hutschiene",
+      "mechanism_or_process": "Ruhige Übersicht über alle Baugruppen als Überleitung zum nächsten Kapitel (Charakteristik B/C/D & FI-Abgrenzung)",
+      "camera_plan": "Ruhige 16:9-Totale mit Luft rundherum",
+      "animation_events": [
+        { "t": 0.5, "action": "wide_overview_16x9", "detail": "Kamera öffnet auf ruhige Gesamtansicht" }
+      ],
+      "labels": [
+        { "text": "1 TE = 18 mm Baubreite", "track": "toggle", "t_start": 4.0, "t_end": 11.0 }
+      ],
+      "sound_events": [
+        { "t": 1.0, "sfx": "chime-clear.wav", "volume": 0.20, "event": "chapter_close" }
+      ],
+      "transition": "Sauberes Ausblenden / Kapitelübergang",
+      "quality_checks": [
+        "Pilotsequenz funktioniert als eigenständiges Kapitel 1 eines 6–10-Minuten-Langvideos"
+      ]
+    }
+  ]
+}

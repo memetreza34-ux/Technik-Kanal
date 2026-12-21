@@ -1,5 +1,7 @@
 # YouTube-Produktionsstandard
 
+> Verbindliche Detail- und Formatregeln (9:16 + 16:9, 30 FPS, 0 Credits, Storyboard-Schema) stehen zentral in [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md).
+
 ## Ziel
 Anonymer deutschsprachiger Technik-Kanal mit gut recherchierten, verständlichen, visuell hochwertigen **16:9-Langvideos**. Technik ist breit: Elektrotechnik, Maschinen, Fahrzeuge, Energie, digitale Systeme und andere nachvollziehbar erklärbare technische Themen.
 

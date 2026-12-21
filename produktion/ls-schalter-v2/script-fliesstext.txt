@@ -1,0 +1,9 @@
+Warum fliegt im Sicherungskasten plötzlich die Sicherung raus, noch bevor ein Kabel überhaupt warm wird?
+Schauen wir direkt ins Innere eines Leitungsschutzschalters.
+Hinter dem Kunststoffgehäuse arbeiten nämlich zwei völlig getrennte Schutzsysteme gleichzeitig.
+Wenn zu viele Geräte an einer Leitung hängen, fließt dauerhaft zu viel Strom durch diesen Bimetallstreifen.
+Er besteht aus zwei unterschiedlichen Metallen, dehnt sich ungleichmäßig aus, biegt sich zur Seite und löst nach kurzer Zeit das Schaltschloss aus.
+Bei einem echten Kurzschluss wäre das aber viel zu langsam.
+Deshalb sitzt daneben diese Kupferspule: Bei extrem hohem Strom erzeugt sie in Millisekunden ein starkes Magnetfeld und schießt den Schlaganker direkt gegen die Auslöseklinke.
+Sofort reißt die gespannte Feder den Schaltkontakt auf, und der kleine Lichtbogen wird unten zwischen den Löschblechen in Sekundenbruchteilen gelöscht.
+Zwei simple physikalische Prinzipien – Wärme gegen schleichende Überlast, Magnetkraft gegen plötzlichen Kurzschluss – schützen so jedes Kabel in deiner Wand.
