@@ -163,3 +163,22 @@ test('Wisonaut Produktion-Validator erzwingt Akzentfarbe, Titel-Cut, Tracker-Syn
   await rm(tmpDir,{recursive:true,force:true});
  }
 });
+
+test('Wisonaut Pure-Code 3D-Pro-Stack (8 Blender-Module + CC0-Fetcher) vorhanden und vollständig',()=>{
+ const checks=[
+  ['blender-lib/keyframes.py',['enable_cinema_motion_blur','bind_camera_cut','animate_mechanical_snap','shape_bezier_segment','add_micro_handheld']],
+  ['blender-lib/pro_materials.py',['make_cast_steel_mat','make_brushed_steel_mat','make_anodized_metal_mat','make_machined_brass_mat','enable_cinema_compositor']],
+  ['blender-lib/cad_parts.py',['add_hex_bolt','add_clevis_pin_joint','add_serrated_wedge','add_belleville_spring_pack','add_machined_t_rail','add_safety_housing']],
+  ['blender-lib/vfx_fx.py',['add_morph_lathe','key_morph','make_xray_hologram_mat','add_glow_ring','add_ballistic_sparks']],
+  ['blender-lib/characters.py',['add_stylized_human','add_shopping_bag','animate_walk_cycle']],
+  ['blender-lib/volumetrics.py',['add_scene_fog_box','add_em_field_volume','add_reflective_floor','setup_underwater_world','add_bubble_stream']],
+  ['blender-lib/kinetic_subs.py',['draw_question_hook','draw_floating_pill_subtitle','draw_micro_disclaimer']],
+  ['blender-lib/geonodes_mograph.py',['create_proximity_tile_material','add_geonodes_proximity_tiles','import_cc0_model']],
+ ];
+ for(const [file,fns] of checks){
+  assert.ok(fs.existsSync(file),'Fehlendes Pro-Modul: '+file);
+  const src=fs.readFileSync(file,'utf8');
+  for(const fn of fns) assert.match(src,new RegExp(`def ${fn}\\b`),`${file}: ${fn} fehlt`);
+ }
+ assert.ok(fs.existsSync('scripts/fetch-cc0-model.mjs'),'CC0-Model-Fetcher fehlt');
+});

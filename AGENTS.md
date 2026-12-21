@@ -5,7 +5,7 @@ Kanal **„Wisonaut“**: Alltagstechnik, Mechanik, Elektrotechnik und Physik ei
 | Format | Größe | Art | Regeln |
 |---|---|---|---|
 | **Short** | 9:16, 1080×1920, 30 fps, 60–90 s | animierte Szene (oft 3D), Untertitel | [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
-| **Langvideo** | 16:9, 1920×1080, 30 fps | beschriftete KI-Standbilder im Takt der Stimme | [docs/BILDWELT-LANGVIDEO.md](docs/BILDWELT-LANGVIDEO.md) |
+| **Langvideo** | 16:9, 1920×1080, 24–30 fps, 5–8 Min. | 100 % Pure-Code 3D-Animation (Blender 5.2 `blender-lib/` + `editorial_hud.py`, 0 Credits, **keine KI-Videos**) | [PRODUKTION.md](PRODUKTION.md), [blender-lib/README.md](blender-lib/README.md) |
 
 Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Quellen pro Video in `quellen.md`.
 
@@ -90,52 +90,22 @@ Ablauf:
 - **Unten ab y 1530 frei** (App-Bedienung). Seitenrand rechts 120 px zwischen y 900–1700 frei.
 - **Upload-Pakete zum Veröffentlichen:** Immer auf `/Volumes/T7/Technik-Ausgaben/Upload-Pakete/Paket-XX/` mit **maximal 7 Clips pro Paket-Ordner** (`01_<thema>/` bis `07_<thema>/`). Jeder Clip-Ordner enthält genau drei fertige Dateien: `short.mp4`, `cover.jpg` (`1080×1920`, starker Hook ohne Textmüll) und `caption.txt` (1:1 Copy-Paste-fertig mit Titel, Beschreibung und Hashtags).
 
-## 3. Langvideo bauen
+## 3. Langvideo bauen (100 % Pure Code, 0 Credits – Wisonaut Pro-Standard)
 
-Vorlage (abgenommen): `videos/2026-11-15_test-studio-look/` – genauso aufbauen.
+**Verbindliche Strategie (von Arman vorgegeben):** Alle neuen Wisonaut-Langvideos (5–8 Min., 16:9, `1920×1080`, 24 fps) entstehen **ausschließlich lokal aus Code (0 Credits)** in **Blender 5.2 + Manim + `editorial_hud.py`** – **keine** KI-Videogeneratoren (kein Google Flow / Veo / Higgsfield) und keine statischen Bildfolgen für neue Videos!
 
-```
-videos/<YYYY-MM-DD>_<thema>/
-  script-fliesstext.txt   Sprechtext
-  quellen.md              Quellen
-  audio/voiceover.wav     Stimme (nicht im Git)
-  audio/captions.json     Wort-Zeitmarken
-  bildplan.md             pro Satz: Zeit, Bildtyp, Licht, was zu sehen ist, Labels, Prompt
-  bilder/B01.jpeg …       KI-Bilder OHNE Text
-  beschriftung/B01.json   Labels/Pfeile pro Bild (Props der Komposition „Illustration“)
-  beschriftung/B01.png    gerendertes beschriftetes Standbild
-  video.json              Props der Komposition „Bildfolge“
-  export/video.mp4        fertiges Video (nicht im Git)
-```
+**Qualitäts-Pflichtbausteine für jedes neue 3D-Video (Shorts & Langvideos):**
+1. **`blender-lib/cad_parts.py`** statt primitiver `add_box`-Klötze: echte gefaste Sechskantschrauben + Unterlegscheiben, Gabelgelenke mit Splint, gefräste Trapez-/Profil-Meshes, konische Tellerfedern, Versteifungsrippen, Nadel-Funkenstreifen.
+2. **`blender-lib/pro_materials.py`** statt flachem `kit.make_mat`: Domain-Warped Procedural Cast Steel, anisotrop geschliffener Stahl, satiniertes Eloxal, Ambient-Occlusion-Fugenverdunklung (`ShaderNodeAmbientOcclusion`) & Blender-5.2-Cinema-Compositor (`enable_cinema_compositor` mit selektivem Funken-Glare + Objektiv-Vignette).
+3. **`blender-lib/keyframes.py` + `vfx_fx.py` + `characters.py` + `volumetrics.py` + `kinetic_subs.py`** statt starrer Python-Frame-Schleifen & Pop-Ins: **echte Blender-5.2-F-Curves** (`key_loc`, `animate_mechanical_snap`), **180°-Motion-Blur** (`enable_cinema_motion_blur`), **Shape-Key-Morphs** (`add_morph_lathe`, `key_morph`), **stilisierte 3D-Figuren mit Walk-Cycle** (`add_stylized_human`, `animate_walk_cycle`), **echte Volumen-Felder & Spiegelböden** (`add_em_field_volume`, `add_scene_fog_box`, `add_reflective_floor`, `setup_underwater_world`), **schwebende Single-Word-Pill-Untertitel ohne schweren schwarzen Balken** (`draw_floating_pill_subtitle`) und **dynamischer Kamera-Rhythmus (alle 3–6 s bei Shorts, 4–10 s bei Langvideos per `bind_camera_cut`)**.
+4. **4-Beat-Viral-Skriptformel (für Shorts, 30–45 s):** Immer in **Sekunde 0–3 mit einer einfachen, glasklaren Alltagsfrage** einsteigen (*„Warum…?“ / „Wie…?“* – niemals kompliziert oder akademisch!) → **Sek. 3–10 Mythos brechen** (*„Fast jeder denkt… Falsch!“*) → **Sek. 10–35 visueller Ursache-Wirkung-Beweis** (1 Gedanke pro Satz, dynamische Effekte/Morphs!) → **Sek. 35–45 knackiges Aha-Finale**. Kein 1:1-Klon eines einzelnen Kanals – eigener **Wisonaut-Signature-Look**!
+5. **Blender 5.2 EEVEE Raytracing (`use_raytracing = True`) oder Cycles Metal GPU** + `editorial_hud.py` (Swiss-Editorial `Helvetica Neue Medium/Light` in Sentence Case, hauchfeine 3D-getrackte Haarlinien, null Neon-Boxen).
 
-1. Ordner, Skript, Quellen; Stimme + Untertitel (Abschnitt 1).
-2. **Bildplan** aus Skript + `captions.json` (Zeiten der Sätze). Bildtypen und Wechsel nach Handbuch Abschnitt 3.
-3. **Bilder erzeugen** (Abschnitt 4) mit der Prompt-Vorlage aus dem Handbuch Abschnitt 5 – Look **Render-Stufe 2+ „animiert“** (3D-Animationsfilm-Look, Technik korrekt), **nie Text im Bild**, wiederkehrende Orte mit Referenzbild. Jedes Bild gegen die Checkliste (Handbuch Abschnitt 6) prüfen; ungenaue Bilder neu erzeugen.
-4. Bilder nach `public/illustration/<thema>/` kopieren (Remotion lädt aus `public/`).
-5. **Beschriften** (`beschriftung/B0x.json`, max. 4 Labels, nicht an den Rand, helle Bilder `"theme":"light"`):
-   ```bash
-   npx remotion still src/index.ts Illustration videos/<ordner>/beschriftung/B01.png --props=videos/<ordner>/beschriftung/B01.json
-   ```
-6. **Video:** `video.json` = `{audio, end, scenes:[{start, image, title?, theme?, labels:[{at,text,sub?,to?,tone?,in}], arrows:[{from,to,tone?,curve?,in}], zoom?}]}`. `start` = Sekunde, ab der das Bild steht; `in` = Sekunde ab Bildbeginn, wann das Label erscheint (Zeitpunkt des Wortes aus `captions.json`). Zoom Standard 3 %, Grafiken `"zoom":[1,1]`. Voiceover nach `public/render-input/<name>.wav` kopieren:
-   ```bash
-   npx remotion render src/index.ts Bildfolge videos/<ordner>/export/video.mp4 --props=videos/<ordner>/video.json --codec=h264 --audio-codec=aac --crf=18
-   ```
-7. Prüfen (Abschnitt 5).
+*(Hinweis: Legacy-`Bildfolge`-Projekte wie `videos/2026-11-29_wie-funktioniert-gps/` bleiben aus Kompatibilitätsgründen im Repo und werden weiterhin von `npm test` geprüft.)*
 
-Die GPS-Folge nutzt zusätzlich lokale MP4-Einspieler unter `public/illustration/wie-funktioniert-gps/` und WAV-Effekte unter `public/sfx/`. Die Konfiguration `videos/2026-11-29_wie-funktioniert-gps/video.json` enthält die genauen Pfade. Stelle die Medien von der Produktions-SSD bereit, wenn du den GPS-Export neu renderst.
+## 4. Medien-Regel: 0 Credits / Kein Google Flow für Wisonaut
 
-Code: `src/illustration/Illustration.tsx` (Beschriftung), `src/illustration/Bildfolge.tsx` (Video aus Bildern). Labels: `tone` = `main` (orange), `signal` (cyan), `danger` (rot), `plain`; `at` = Textanker, `to` = Punkt am Bauteil, Koordinaten in 1920×1080.
-
-## 4. Bilder und Clips mit Google Flow
-
-Bilder (Nano Banana, **0 Credits**) und Videoclips (Veo/Omni, **kosten Credits**) kommen aus **Google Flow** über den MCP-Server `flow` (`node /Users/arman/flow-mcp/dist/index.js`, Ausgabe-Umgebung `FLOW_MCP_OUTPUT=/Volumes/T7/flow-mcp-out`). In Codex (`~/.codex/config.toml`) und Antigravity (`~/.gemini/antigravity/mcp_config.json`) ist er eingetragen.
-
-- Immer zuerst `flow_status`. Meldet es „no project is open“: Nutzer bitten, im Flow-Chrome ein Projekt zu öffnen.
-- Bilder: `flow_generate` mit `type:"image"`, `aspect_ratio:"16:9"` (Langvideo) bzw. `"9:16"` (Short), `max_credits:0`. Konsistenz: `reference_previous:true` oder `reference_images`. Dann `flow_wait` wiederholen, bis `finished:true`.
-- Videoclips: **vorher Credit-Kosten nennen und Bestätigung holen.**
-- Ausgabe: `/Volumes/T7/flow-mcp-out/<projekt>/scene-NN.jpeg` → in den Videoordner (`bilder/`) kopieren.
-- Aufträge arbeitet das **Flow-Studio** (Port 8787) bzw. der erste laufende `flow`-Prozess ab. Studio starten: `cd ~/flow-mcp && npm run studio`. Nach Änderungen am Werkzeug-Code: `npm run build` und Studio neu starten.
-- Fehler „Timeout … waiting for getByRole('button', …)“ = Google hat die Flow-Oberfläche geändert → Knopfnamen in `~/flow-mcp/src/flow.ts` anpassen (Knöpfe lassen sich über Chrome-Debugport 9333 auslesen).
+Für Wisonaut-Shorts und -Langvideos werden **keine** externen KI-Video-Credits (Google Flow / Veo / Higgsfield) verbraucht. Alle 3D-Welten, Texturen und Animationen laufen 100 % lokal über Blender 5.2 (`blender-lib/`), kostenlose Poly-Haven-CC0-Assets (`fetch_cc0_assets.py`), Manim, Qwen3-TTS, Whisper.cpp und lokale SFX.
 
 ## 5. Prüfen vor Abgabe
 
@@ -154,8 +124,8 @@ Bilder (Nano Banana, **0 Credits**) und Videoclips (Veo/Omni, **kosten Credits**
 
 - **Alle Dateien auf der SSD**, nie auf dem Mac-Speicher.
 - **Text kommt nie aus der KI** – alle Beschriftungen und Untertitel setzt Remotion.
-- Eigener Name „Technik verstehen“, Blitz, Gelb – keine fremden Marken oder Kanäle kopieren.
-- Langvideo-Look: „Technik + Schema“, Geräte in echter Umgebung, Render-Stufe 2+. Verworfen: Fotorealismus, Spielzeug-/Knet-3D, flacher 2D-Cartoon, Neon, graue Isometrie.
+- Eigener Kanalname **„Wisonaut“** (Branding in `channel/branding/`) – keine fremden Marken oder Kanäle kopieren.
+- Langvideo- & Short-Look: **Animagraffs × Jared Owen Engineering-Standard** – realistische CAD-Detailgeometrie (`cad_parts.py`), prozedurale PBR-Materialien mit AO-Fugen (`pro_materials.py`), echte F-Curve-Keyframes + 180°-Motion-Blur + 4–10 s Kamera-Rhythmus (`keyframes.py`). Verworfen: flache unbebumpste `make_mat`-Plastik-Klötze, 60-Sekunden-Stativ-Einstellungen, Spielzeug-/Knet-3D, Neon-Boxen.
 - **Jedes Video individuell & kein Dauer-Schwarz:** Jedes Short- und Langvideo bekommt das **beste eigene Szenario** für sein Thema – bevorzugt **echte, passende Umgebungen** (z. B. Küche, Garage/Parkhaus, Flugzeugkabine/Bahn, Wohnzimmerdecke, Werkstatt, Supermarkt-Kasse) oder einen bewussten **Mix aus echtem Raum → Aufschneiden/Zoom ins Innere → Detail-Physik → zurück in den Raum**. Studio-Schwarz nur gezielt für einzelne Detail-Schnitte, niemals als Einheits-Schablone für ganze Videos oder Serien.
 - **3-Wochen-Aufräumregel (T7):** Arbeitsdateien, Roh-Frames (`frames_draft/`, `frames_final/`, `frames_check/`) und erledigte Ausgaben unter `/Volumes/T7/Technik-Ausgaben/`, die **älter als 21 Tage (3 Wochen)** sind, dürfen gelöscht werden, damit die SSD frei bleibt. **Niemals** löschen: `blender-lib/`, `Branding-Wisonaut/` und die im Repo gesicherten Skripte (`produktion/`).
 - Bestehende Videos nur auf ausdrücklichen Wunsch umbauen.

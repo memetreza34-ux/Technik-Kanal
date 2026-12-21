@@ -1,0 +1,33 @@
+{
+  "fps": 24,
+  "total_frames": 528,
+  "style": "default",
+  "accent_color": "gold",
+  "script": "/Volumes/T7/Technik-Ausgaben/paket04-01-zylinderschloss/script-fliesstext.txt",
+  "captions": "/Volumes/T7/Technik-Ausgaben/paket04-01-zylinderschloss/audio/captions.json",
+  "tracks": "/Volumes/T7/Technik-Ausgaben/paket04-01-zylinderschloss/tracks.json",
+  "voice": "/Volumes/T7/Technik-Ausgaben/paket04-01-zylinderschloss/audio/voiceover.wav",
+  "cover": {
+    "eyebrow": "WISONAUT · ALLTAGSTECHNIK",
+    "title": "Zylinderschloss",
+    "sub": "Warum nur dein Schlüssel passt",
+    "end": 2.4,
+    "accent_color": "gold",
+    "yellow_dot": true
+  },
+  "headings": [],
+  "markers": [
+    { "start": 4.4, "end": 8.3, "label": "Sperrstifte", "sub": "Blockieren den Zylinder", "ax": 0.10, "ay": 0.25, "dx": 0.52, "dy": 0.50, "track": "pins", "color": "gold" },
+    { "start": 9.3, "end": 13.4, "label": "Schlüsselzacken", "sub": "Heben jeden Stift exakt an", "ax": 0.10, "ay": 0.25, "dx": 0.45, "dy": 0.56, "track": "teeth", "color": "gold" },
+    { "start": 14.1, "end": 17.4, "label": "Trennlinie", "sub": "Alle 5 Fugen exakt fluchtend", "ax": 0.10, "ay": 0.25, "dx": 0.52, "dy": 0.49, "track": "shear", "color": "gold" },
+    { "start": 18.4, "end": 21.4, "label": "Türriegel", "sub": "Fährt frei zurück", "ax": 0.48, "ay": 0.25, "dx": 0.68, "dy": 0.54, "track": "bolt", "color": "gold" }
+  ],
+  "sfx": [
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-soft.wav", "ms": 3400, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 9600, "vol": 0.28 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 11400, "vol": 0.26 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/chime-clear.wav", "ms": 13900, "vol": 0.30 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/click-mech.wav", "ms": 17750, "vol": 0.34 },
+    { "path": "/Volumes/Mac-Projekte/Home/Technik/public/sfx/whoosh-fast.wav", "ms": 18600, "vol": 0.24 }
+  ]
+}

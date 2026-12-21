@@ -78,4 +78,44 @@ assert.match(composeSrc, /validate_compose_config/);
 assert.ok(fs.existsSync('public/sfx/ambient-bed-soft.wav'), 'public/sfx/ambient-bed-soft.wav fehlt');
 assert.ok(fs.existsSync('blender-lib/manim_overlay_template.py'), 'blender-lib/manim_overlay_template.py fehlt');
 
-console.log('✓ Repository: YouTube 16:9 + Shorts 9:16 + Wisonaut blender-lib geprüft.');
+const kfSrc = fs.readFileSync('blender-lib/keyframes.py', 'utf8');
+assert.match(kfSrc, /def enable_cinema_motion_blur\b/);
+assert.match(kfSrc, /def bind_camera_cut\b/);
+assert.match(kfSrc, /def animate_mechanical_snap\b/);
+
+const pmSrc = fs.readFileSync('blender-lib/pro_materials.py', 'utf8');
+assert.match(pmSrc, /def make_cast_steel_mat\b/);
+assert.match(pmSrc, /def make_brushed_steel_mat\b/);
+assert.match(pmSrc, /def enable_cinema_compositor\b/);
+
+const cadSrc = fs.readFileSync('blender-lib/cad_parts.py', 'utf8');
+assert.match(cadSrc, /def add_hex_bolt\b/);
+assert.match(cadSrc, /def add_serrated_wedge\b/);
+assert.match(cadSrc, /def add_belleville_spring_pack\b/);
+
+const vfxSrc = fs.readFileSync('blender-lib/vfx_fx.py', 'utf8');
+assert.match(vfxSrc, /def add_morph_lathe\b/);
+assert.match(vfxSrc, /def key_morph\b/);
+assert.match(vfxSrc, /def make_xray_hologram_mat\b/);
+assert.match(vfxSrc, /def add_ballistic_sparks\b/);
+
+const charSrc = fs.readFileSync('blender-lib/characters.py', 'utf8');
+assert.match(charSrc, /def add_stylized_human\b/);
+assert.match(charSrc, /def animate_walk_cycle\b/);
+
+const volSrc = fs.readFileSync('blender-lib/volumetrics.py', 'utf8');
+assert.match(volSrc, /def add_scene_fog_box\b/);
+assert.match(volSrc, /def add_em_field_volume\b/);
+assert.match(volSrc, /def add_reflective_floor\b/);
+
+const kinSrc = fs.readFileSync('blender-lib/kinetic_subs.py', 'utf8');
+assert.match(kinSrc, /def draw_question_hook\b/);
+assert.match(kinSrc, /def draw_floating_pill_subtitle\b/);
+
+const geoSrc = fs.readFileSync('blender-lib/geonodes_mograph.py', 'utf8');
+assert.match(geoSrc, /def add_geonodes_proximity_tiles\b/);
+assert.match(geoSrc, /def import_cc0_model\b/);
+
+assert.ok(fs.existsSync('scripts/fetch-cc0-model.mjs'), 'scripts/fetch-cc0-model.mjs fehlt');
+
+console.log('✓ Repository: YouTube 16:9 + Shorts 9:16 + Wisonaut 3D-Pro-Stack (8 Blender-Module + CC0-Fetcher) geprüft.');
