@@ -152,8 +152,8 @@ def main():
         "rotation_euler",
         val_start=(0.0, math.radians(-22.0), 0.0),
         val_end=(0.0, math.radians(24.0), 0.0),
-        frame_start=sec_to_frame(s1_0 + 1.7),
-        frame_hit=sec_to_frame(s1_0 + 2.0),
+        frame_start=sec_to_frame(s1_0 + 1.9),
+        frame_hit=sec_to_frame(s1_0 + 2.2),
         overshoot=0.12,
     )
 
@@ -172,21 +172,21 @@ def main():
     kf.key_loc(cam_target, sec_to_frame(s3_0 + 0.8), (0.012, 0.0, 0.102))
     sk_bend = mcb["bimetal"].data.shape_keys.key_blocks["BEND"]
     sk_bend.value = 0.0
-    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_0 + 1.5))
+    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_0 + 1.8))
     sk_bend.value = 1.0
-    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_0 + 9.2))
+    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_0 + 10.5))
     kf.animate_mechanical_snap(
         mcb["latch_arm"],
         "rotation_euler",
         val_start=(0.0, 0.0, 0.0),
         val_end=(0.0, math.radians(-26.0), 0.0),
-        frame_start=sec_to_frame(s3_0 + 9.4),
-        frame_hit=sec_to_frame(s3_0 + 9.7),
+        frame_start=sec_to_frame(s3_0 + 10.65),
+        frame_hit=sec_to_frame(s3_0 + 10.95),
         overshoot=0.10,
     )
     # Bimetall entspannt für Kurzschluss-Szenario
     sk_bend.value = 1.0
-    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_1 - 0.8))
+    sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_1 - 0.7))
     sk_bend.value = 0.0
     sk_bend.keyframe_insert("value", frame=sec_to_frame(s3_1))
     kf.key_rot(mcb["latch_arm"], sec_to_frame(s3_1), (0.0, 0.0, 0.0))
@@ -195,14 +195,14 @@ def main():
     s4_0, s4_1 = wins["s04_magnetisch_kurzschluss"]
     kf.key_loc(cam_obj, sec_to_frame(s4_0 + 0.8), (-0.005, -0.135, 0.108))
     kf.key_loc(cam_target, sec_to_frame(s4_0 + 0.8), (-0.004, 0.0, 0.104))
-    kf.key_loc(mcb["plunger"], sec_to_frame(s4_0 + 5.2), (0.002, -0.001, 0.014))
+    kf.key_loc(mcb["plunger"], sec_to_frame(s4_0 + 8.9), (0.002, -0.001, 0.014))
     kf.animate_mechanical_snap(
         mcb["plunger"],
         "location",
         val_start=(0.002, -0.001, 0.014),
         val_end=(-0.010, -0.001, 0.014),
-        frame_start=sec_to_frame(s4_0 + 5.3),
-        frame_hit=sec_to_frame(s4_0 + 5.55),
+        frame_start=sec_to_frame(s4_0 + 9.0),
+        frame_hit=sec_to_frame(s4_0 + 9.25),
         overshoot=0.08,
     )
     kf.animate_mechanical_snap(
@@ -210,23 +210,23 @@ def main():
         "rotation_euler",
         val_start=(0.0, 0.0, 0.0),
         val_end=(0.0, math.radians(-28.0), 0.0),
-        frame_start=sec_to_frame(s4_0 + 5.55),
-        frame_hit=sec_to_frame(s4_0 + 5.8),
+        frame_start=sec_to_frame(s4_0 + 9.25),
+        frame_hit=sec_to_frame(s4_0 + 9.5),
         overshoot=0.12,
     )
 
     # S05: Mechanische Kontakttrennung & Deion-Löschkammer
     s5_0, s5_1 = wins["s05_kontakttrennung_loeschkammer"]
-    kf.key_loc(cam_obj, sec_to_frame(s5_0 + 0.6), (-0.004, -0.140, 0.072))
-    kf.key_loc(cam_target, sec_to_frame(s5_0 + 0.6), (-0.004, 0.0, 0.072))
-    kf.key_rot(mcb["moving_contact_pivot"], sec_to_frame(s5_0 + 1.0), (0.0, 0.0, 0.0))
+    kf.key_loc(cam_obj, sec_to_frame(s5_0 + 0.5), (-0.004, -0.140, 0.072))
+    kf.key_loc(cam_target, sec_to_frame(s5_0 + 0.5), (-0.004, 0.0, 0.072))
+    kf.key_rot(mcb["moving_contact_pivot"], sec_to_frame(s5_0 + 1.35), (0.0, 0.0, 0.0))
     kf.animate_mechanical_snap(
         mcb["moving_contact_pivot"],
         "rotation_euler",
         val_start=(0.0, 0.0, 0.0),
         val_end=(0.0, math.radians(-38.0), 0.0),
-        frame_start=sec_to_frame(s5_0 + 1.15),
-        frame_hit=sec_to_frame(s5_0 + 1.45),
+        frame_start=sec_to_frame(s5_0 + 1.45),
+        frame_hit=sec_to_frame(s5_0 + 1.75),
         overshoot=0.14,
     )
     kf.animate_mechanical_snap(
@@ -234,15 +234,15 @@ def main():
         "rotation_euler",
         val_start=(0.0, math.radians(-22.0), 0.0),
         val_end=(0.0, math.radians(24.0), 0.0),
-        frame_start=sec_to_frame(s5_0 + 1.25),
-        frame_hit=sec_to_frame(s5_0 + 1.55),
+        frame_start=sec_to_frame(s5_0 + 1.55),
+        frame_hit=sec_to_frame(s5_0 + 1.85),
         overshoot=0.12,
     )
-    # Kontrollierter Lichtbogen: nur 0,5 s über Scale sichtbar, sonst komplett verborgen
+    # Kontrollierter Lichtbogen: synchron zu 'Lichtbogen' (s5_0 + 2.8) bis Löschung in Löschkammer (+4.3)
     kf.key_scale(mcb["arc_glow"], sec_to_frame(s1_0), (0.0, 0.0, 0.0))
-    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 1.25), (0.0, 0.0, 0.0))
-    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 1.45), (1.0, 1.0, 1.0))
-    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 1.95), (0.0, 0.0, 0.0))
+    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 2.7), (0.0, 0.0, 0.0))
+    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 2.95), (1.0, 1.0, 1.0))
+    kf.key_scale(mcb["arc_glow"], sec_to_frame(s5_0 + 4.3), (0.0, 0.0, 0.0))
 
     # S06: Aha-Finale – ruhige Totale auf beide Schutzsysteme
     s6_0, s6_1 = wins["s06_aha_finale"]

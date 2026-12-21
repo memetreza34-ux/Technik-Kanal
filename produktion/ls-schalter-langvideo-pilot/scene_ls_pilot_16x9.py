@@ -32,6 +32,7 @@ def parse_args():
     ap.add_argument("--quality", choices=["draft", "final"], default="draft")
     ap.add_argument("--duration", type=float, default=0.0)
     ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--max-seconds", type=float, default=0.0, help="Rendert nur die ersten N Sekunden als günstigen Preview-Clip")
     ap.add_argument("--only-frames", default="")
     return ap.parse_args(argv)
 
@@ -151,7 +152,12 @@ def main():
     tracker.add("arc_chute", mcb["arc_chute"])
 
     only = [int(x.strip()) for x in args.only_frames.split(",") if x.strip()]
-    frames = only if only else list(range(1, total_frames + 1))
+    if only:
+        frames = only
+    elif args.max_seconds > 0:
+        frames = list(range(1, min(total_frames, max(1, int(round(args.max_seconds * fps)))) + 1))
+    else:
+        frames = list(range(1, total_frames + 1))
     for f in frames:
         scene.frame_set(f)
         tracker.record(f)

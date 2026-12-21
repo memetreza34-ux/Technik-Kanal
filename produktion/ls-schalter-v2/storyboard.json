@@ -5,20 +5,20 @@
   "scenes": [
     {
       "scene_id": "s01_alltagsfrage_ausloesung",
-      "duration": 6.5,
+      "duration": 5.8,
       "narration": "Warum fliegt im Sicherungskasten plötzlich die Sicherung raus, noch bevor ein Kabel überhaupt warm wird?",
       "learning_objective": "Alltagsfrage wecken und sichtbaren Auslösevorgang am Kipphebel zeigen",
       "visual_subject": "Leitungsschutzschalter B16 auf 35-mm-Hutschiene in gedimmter Werkstatt-/Verteiler-Umgebung",
       "mechanism_or_process": "Kipphebel schnappt aus Ein-Stellung mechanisch nach unten",
       "camera_plan": "Saubere Totale auf das geschlossene Gerät mit Luft rundherum, leichter Schwenk auf den Kipphebel",
       "animation_events": [
-        { "t": 1.8, "action": "toggle_snap_off", "detail": "Kipphebel schnappt per mechanischem F-Curve-Snap nach unten" }
+        { "t": 2.0, "action": "toggle_snap_off", "detail": "Kipphebel schnappt per mechanischem F-Curve-Snap nach unten" }
       ],
       "labels": [
-        { "text": "Kipphebel", "track": "toggle", "t_start": 1.5, "t_end": 5.5 }
+        { "text": "Kipphebel", "track": "toggle", "t_start": 1.2, "t_end": 5.5 }
       ],
       "sound_events": [
-        { "t": 1.8, "sfx": "click-mech.wav", "volume": 0.42, "event": "kipphebel_ausloesung" }
+        { "t": 2.0, "sfx": "click-mech.wav", "volume": 0.42, "event": "kipphebel_ausloesung" }
       ],
       "transition": "Gehäusedeckel fährt sauber zur Seite auf",
       "quality_checks": [
@@ -28,7 +28,7 @@
     },
     {
       "scene_id": "s02_gehaeuse_oeffnen",
-      "duration": 7.5,
+      "duration": 6.74,
       "narration": "Schauen wir direkt ins Innere eines Leitungsschutzschalters. Hinter dem Kunststoffgehäuse arbeiten nämlich zwei völlig getrennte Schutzsysteme gleichzeitig.",
       "learning_objective": "Räumliche Orientierung im geöffneten Innenleben herstellen",
       "visual_subject": "Geöffneter LS-Schalter mit sichtbarem Bimetall, Magnetspule, Schaltschloss, Kontakten und Löschkammer",
@@ -38,8 +38,8 @@
         { "t": 0.4, "action": "housing_cover_open", "detail": "Vorderdeckel gleitet sanft aus dem Blickfeld" }
       ],
       "labels": [
-        { "text": "Bimetall", "track": "bimetal", "t_start": 3.5, "t_end": 7.2 },
-        { "text": "Magnetspule", "track": "coil", "t_start": 4.2, "t_end": 7.2 }
+        { "text": "Bimetall", "track": "bimetal", "t_start": 3.2, "t_end": 6.5 },
+        { "text": "Magnetspule", "track": "coil", "t_start": 4.0, "t_end": 6.5 }
       ],
       "sound_events": [
         { "t": 0.4, "sfx": "whoosh-soft.wav", "volume": 0.28, "event": "gehaeuse_oeffnen" }
@@ -51,23 +51,23 @@
     },
     {
       "scene_id": "s03_thermisch_bimetall",
-      "duration": 13.5,
+      "duration": 12.16,
       "narration": "Wenn zu viele Geräte an einer Leitung hängen, fließt dauerhaft zu viel Strom durch diesen Bimetallstreifen. Er besteht aus zwei unterschiedlichen Metallen, dehnt sich ungleichmäßig aus, biegt sich zur Seite und löst nach kurzer Zeit das Schaltschloss aus.",
       "learning_objective": "Thermische Überlast-Auslösung über Bimetall-Biegung verstehen",
       "visual_subject": "Zweilagiger Bimetallstreifen und Auslöseklinke",
       "mechanism_or_process": "Überlast erwärmt Bimetall, Shape-Key BEND biegt Streifen gegen die Klinke des Schaltschlosses",
       "camera_plan": "Gezielte Detail-Einstellung auf Bimetall und Schaltschloss",
       "animation_events": [
-        { "t": 2.0, "action": "bimetal_bend_start", "detail": "Shape-Key BEND von 0.0 auf 1.0 über 7 Sekunden" },
-        { "t": 9.5, "action": "latch_trip_thermal", "detail": "Schaltschloss-Klinke kippt beim Kontakt mit Bimetall" }
+        { "t": 1.8, "action": "bimetal_bend_start", "detail": "Shape-Key BEND von 0.0 auf 1.0 über 8,7 Sekunden" },
+        { "t": 10.7, "action": "latch_trip_thermal", "detail": "Schaltschloss-Klinke kippt beim Kontakt mit Bimetall" }
       ],
       "labels": [
-        { "text": "Bimetallstreifen", "track": "bimetal", "t_start": 1.0, "t_end": 12.0 },
-        { "text": "Schaltschloss", "track": "latch", "t_start": 8.0, "t_end": 13.0 }
+        { "text": "Bimetallstreifen", "track": "bimetal", "t_start": 1.0, "t_end": 11.6 },
+        { "text": "Schaltschloss", "track": "latch", "t_start": 8.9, "t_end": 11.9 }
       ],
       "sound_events": [
-        { "t": 2.0, "sfx": "hum-electric.wav", "volume": 0.22, "event": "ueberlast_brummen" },
-        { "t": 9.5, "sfx": "click-mech.wav", "volume": 0.38, "event": "thermische_ausloesung" }
+        { "t": 1.8, "sfx": "hum-electric.wav", "volume": 0.22, "event": "ueberlast_brummen" },
+        { "t": 10.7, "sfx": "click-mech.wav", "volume": 0.38, "event": "thermische_ausloesung" }
       ],
       "transition": "Schwenk nach links zur Kupfer-Magnetspule",
       "quality_checks": [
@@ -76,21 +76,21 @@
     },
     {
       "scene_id": "s04_magnetisch_kurzschluss",
-      "duration": 12.0,
+      "duration": 12.43,
       "narration": "Bei einem echten Kurzschluss wäre das aber viel zu langsam. Deshalb sitzt daneben diese Kupferspule: Bei extrem hohem Strom erzeugt sie in Millisekunden ein starkes Magnetfeld und schießt den Schlaganker direkt gegen die Auslöseklinke.",
       "learning_objective": "Elektromagnetische Schnellauslösung bei Kurzschluss verstehen",
       "visual_subject": "Kupfer-Magnetspule und beweglicher Stahl-Schlaganker",
       "mechanism_or_process": "Kurzschlussstrom magnetisiert Spule, Schlaganker schnellt schlagartig nach links auf die Klinke",
       "camera_plan": "Fokus auf Magnetspule, Schlaganker und Auslöseklinke",
       "animation_events": [
-        { "t": 5.5, "action": "plunger_magnetic_strike", "detail": "Schlaganker schnellt in wenigen Frames nach links gegen die Klinke" }
+        { "t": 9.1, "action": "plunger_magnetic_strike", "detail": "Schlaganker schnellt synchron zu 'schießt den Schlaganker' nach links gegen die Klinke" }
       ],
       "labels": [
-        { "text": "Magnetspule", "track": "coil", "t_start": 2.0, "t_end": 11.0 },
-        { "text": "Schlaganker", "track": "plunger", "t_start": 5.0, "t_end": 11.5 }
+        { "text": "Magnetspule", "track": "coil", "t_start": 2.9, "t_end": 12.1 },
+        { "text": "Schlaganker", "track": "plunger", "t_start": 8.5, "t_end": 12.3 }
       ],
       "sound_events": [
-        { "t": 5.5, "sfx": "impact-sub.wav", "volume": 0.36, "event": "schlaganker_aufprall" }
+        { "t": 9.1, "sfx": "impact-sub.wav", "volume": 0.36, "event": "schlaganker_aufprall" }
       ],
       "transition": "Kamera folgt nach unten zu Schaltkontakt und Löschkammer",
       "quality_checks": [
@@ -99,23 +99,23 @@
     },
     {
       "scene_id": "s05_kontakttrennung_loeschkammer",
-      "duration": 10.5,
+      "duration": 7.13,
       "narration": "Sofort reißt die gespannte Feder den Schaltkontakt auf, und der kleine Lichtbogen wird unten zwischen den Löschblechen in Sekundenbruchteilen gelöscht.",
       "learning_objective": "Mechanische Kontakttrennung und Lichtbogenlöschung in der Deion-Kammer sehen",
       "visual_subject": "Bewegkontakt, Festkontakt, Lichtbogen und Deion-Löschbleche",
       "mechanism_or_process": "Bewegkontakt schwenkt auf, kurzer Lichtbogen glüht zwischen den Kontakten und erlischt in der Löschkammer",
       "camera_plan": "Detail-Einstellung auf Kontaktstelle und gestapelte Löschbleche",
       "animation_events": [
-        { "t": 1.2, "action": "contact_open_snap", "detail": "Bewegkontakt schwenkt schlagartig auf" },
-        { "t": 1.5, "action": "arc_flash_and_quench", "detail": "Lichtbogen leuchtet kurz auf und erlischt zwischen den Löschblechen" }
+        { "t": 1.5, "action": "contact_open_snap", "detail": "Bewegkontakt schwenkt synchron zu 'Schaltkontakt auf' schlagartig auf" },
+        { "t": 2.8, "action": "arc_flash_and_quench", "detail": "Lichtbogen leuchtet synchron zu 'Lichtbogen' auf und erlischt in den Löschblechen" }
       ],
       "labels": [
-        { "text": "Schaltkontakt", "track": "contact", "t_start": 0.8, "t_end": 8.5 },
-        { "text": "Löschkammer", "track": "arc_chute", "t_start": 3.5, "t_end": 10.0 }
+        { "text": "Schaltkontakt", "track": "contact", "t_start": 0.4, "t_end": 4.9 },
+        { "text": "Löschkammer", "track": "arc_chute", "t_start": 3.4, "t_end": 7.0 }
       ],
       "sound_events": [
-        { "t": 1.2, "sfx": "click-mech.wav", "volume": 0.40, "event": "kontakt_oeffnet" },
-        { "t": 1.5, "sfx": "spark-zap.wav", "volume": 0.32, "event": "lichtbogen_loeschung" }
+        { "t": 1.5, "sfx": "click-mech.wav", "volume": 0.40, "event": "kontakt_oeffnet" },
+        { "t": 2.8, "sfx": "spark-zap.wav", "volume": 0.32, "event": "lichtbogen_loeschung" }
       ],
       "transition": "Kamera fährt zurück in die saubere Gesamtansicht",
       "quality_checks": [
@@ -124,7 +124,7 @@
     },
     {
       "scene_id": "s06_aha_finale",
-      "duration": 8.5,
+      "duration": 8.67,
       "narration": "Zwei simple physikalische Prinzipien – Wärme gegen schleichende Überlast, Magnetkraft gegen plötzlichen Kurzschluss – schützen so jedes Kabel in deiner Wand.",
       "learning_objective": "Beide Wirkprinzipien räumlich gemeinsam im Kopf verankern",
       "visual_subject": "Gesamtansicht des geöffneten Leitungsschutzschalters mit beiden Schutzpfaden",
@@ -134,8 +134,8 @@
         { "t": 0.5, "action": "return_to_wide_overview", "detail": "Kamera öffnet sich wieder auf die volle Gesamtansicht" }
       ],
       "labels": [
-        { "text": "Bimetall (Überlast)", "track": "bimetal", "t_start": 1.5, "t_end": 7.8 },
-        { "text": "Spule (Kurzschluss)", "track": "coil", "t_start": 3.5, "t_end": 7.8 }
+        { "text": "Bimetall (Überlast)", "track": "bimetal", "t_start": 1.5, "t_end": 8.2 },
+        { "text": "Spule (Kurzschluss)", "track": "coil", "t_start": 3.5, "t_end": 8.2 }
       ],
       "sound_events": [
         { "t": 0.8, "sfx": "chime-clear.wav", "volume": 0.22, "event": "aha_finale" }

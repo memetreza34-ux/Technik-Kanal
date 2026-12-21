@@ -183,8 +183,8 @@ test('Wisonaut Pure-Code 3D-Pro-Stack (8 Blender-Module + CC0-Fetcher) vorhanden
  assert.ok(fs.existsSync('scripts/fetch-cc0-model.mjs'),'CC0-Model-Fetcher fehlt');
 });
 
-test('Visuelles Regiesystem (storyboard.mjs), Sound-Events und Frame-Lücken-QA funktionieren',async()=>{
- const {validateStoryboard,compareNarrationWithScript,buildComposeSfxFromStoryboard}=await import('./lib/storyboard.mjs');
+test('Visuelles Regiesystem (storyboard.mjs), reihenfolgetreuer Textabgleich, Timeline-Sync und Frame-Lücken-QA funktionieren',async()=>{
+ const {validateStoryboard,compareNarrationWithScript,validateTimelineSync,buildComposeSfxFromStoryboard}=await import('./lib/storyboard.mjs');
  const {checkMissingFrames}=await import('./qa-render.mjs');
  const validSb={
   title:'Leitungsschutzschalter',
@@ -212,8 +212,67 @@ test('Visuelles Regiesystem (storyboard.mjs), Sound-Events und Frame-Lücken-QA 
  const sfx=buildComposeSfxFromStoryboard(validSb);
  assert.equal(sfx.length,1);
  assert.equal(sfx[0].t,2.1);
+
+ // Reihenfolgetreuer Textabgleich: exakter Treffer + Zeichensetzung/Großkleinschreibung OK
  assert.equal(compareNarrationWithScript(validSb,'Warum springt die Sicherung blitzschnell heraus?').match,true);
- assert.equal(compareNarrationWithScript(validSb,'Komplett anderer Text ohne Bezug').match,false);
+ assert.equal(compareNarrationWithScript(validSb,'warum springt die sicherung blitzschnell heraus!').match,true);
+
+ // Fehlendes Wort muss zuverlässig fehlschlagen (auch bei >92 % Wortmenge!)
+ const longSb={
+  ...validSb,
+  scenes:[{
+   ...validSb.scenes[0],
+   narration:'Eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig.',
+  }],
+ };
+ const missingRes=compareNarrationWithScript(
+  longSb,
+  'Eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig einundzwanzig.',
+ );
+ assert.equal(missingRes.match,false,'Fehlendes Wort darf nicht durch 92%-Schwelle rutschen');
+ assert.ok(missingRes.missing.some(x=>x.word==='einundzwanzig'));
+
+ // Vertauschte Wörter (gleiche Wortmenge!) müssen zuverlässig fehlschlagen
+ const swappedRes=compareNarrationWithScript(validSb,'Warum die springt Sicherung blitzschnell heraus?');
+ assert.equal(swappedRes.match,false,'Vertauschte Wörter müssen erkannt werden');
+ assert.ok(swappedRes.editDistance>=2);
+
+ // Wiederholtes / doppeltes Wort (gleiche Wortmenge!) muss zuverlässig fehlschlagen
+ const repeatedSb={
+  ...validSb,
+  scenes:[{
+   ...validSb.scenes[0],
+   narration:'Warum springt die die Sicherung blitzschnell heraus?',
+  }],
+ };
+ const repeatedRes=compareNarrationWithScript(repeatedSb,'Warum springt die Sicherung blitzschnell heraus?');
+ assert.equal(repeatedRes.match,false,'Wiederholtes Wort muss erkannt werden');
+ assert.ok(repeatedRes.extra.some(x=>x.word==='die'));
+
+ // Timeline-Sync: synchrones Setup besteht, Abweichung (z. B. 58,5s Storyboard vs. 52,93s compose_config) scheitert zuverlässig
+ const syncedSync=validateTimelineSync(
+  validSb,
+  {fps:30,total_frames:255,duration:8.5,markers:[{label:'Kipphebel',start:1.0,end:7.5}],sfx:[]},
+  {duration:8.5,cues:[{id:'s01_hook',t:0.0}]},
+ );
+ assert.equal(syncedSync.valid,true,syncedSync.errors.join('; '));
+
+ const driftedSb={
+  ...validSb,
+  scenes:[
+   {...validSb.scenes[0],scene_id:'s01',duration:30.0},
+   {...validSb.scenes[0],scene_id:'s02',duration:28.5},
+  ],
+ };
+ const driftedSync=validateTimelineSync(
+  driftedSb,
+  {fps:30,total_frames:1588,duration:52.93,markers:[{label:'Test',start:1.0,end:55.0}],sfx:[]},
+  {duration:52.93,cues:[{id:'s01',t:0.0},{id:'s02',t:25.0}]},
+ );
+ assert.equal(driftedSync.valid,false,'58.5s Storyboard vs. 52.93s Exportdauer muss fehlschlagen');
+ assert.ok(driftedSync.errors.some(e=>e.includes('58.50s')&&e.includes('52.93s')));
+ assert.ok(driftedSync.errors.some(e=>e.includes('cues.json')));
+ assert.ok(driftedSync.errors.some(e=>e.includes('Marker[0]')));
 
  const bad=validateStoryboard({title:'',format:'invalid',scenes:[{scene_id:'x'}]});
  assert.equal(bad.valid,false);

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "duration": 84.0,
+  "duration": 84.85,
   "cues": [
     { "id": "p01_einstieg_dilemma", "t": 0.0 },
-    { "id": "p02_zwei_kennlinien", "t": 18.0 },
-    { "id": "p03_thermische_ueberlast", "t": 34.0 },
-    { "id": "p04_magnetisch_und_loeschung", "t": 50.0 },
-    { "id": "p05_synthese_ausblick", "t": 72.0 }
+    { "id": "p02_zwei_kennlinien", "t": 19.0 },
+    { "id": "p03_thermische_ueberlast", "t": 38.0 },
+    { "id": "p04_magnetisch_und_loeschung", "t": 52.0 },
+    { "id": "p05_synthese_ausblick", "t": 74.0 }
   ]
 }

@@ -19,18 +19,19 @@
     "title": "WIE LÖST SIE AUS?",
     "sub": "Bimetall vs. Magnetspule",
     "accent_color": "#2DE1C2",
+    "yellow_dot": false,
     "still_frame": 270,
     "export_jpg": "/Volumes/T7/Technik-Ausgaben/ls-schalter-v2/cover.jpg"
   },
   "headings": [],
   "markers": [
-    { "label": "Kipphebel", "track": "toggle", "start": 1.2, "end": 5.2, "ax": 0.28, "ay": 0.26, "color": "#2DE1C2" },
-    { "label": "Bimetallstreifen", "track": "bimetal", "start": 14.0, "end": 24.5, "ax": 0.68, "ay": 0.24, "color": "#2DE1C2" },
-    { "label": "Schaltschloss", "track": "latch", "start": 20.5, "end": 26.0, "ax": 0.28, "ay": 0.24, "color": "#2DE1C2" },
-    { "label": "Magnetspule", "track": "coil", "start": 27.5, "end": 36.5, "ax": 0.50, "ay": 0.22, "color": "#2DE1C2" },
-    { "label": "Schlaganker", "track": "plunger", "start": 31.0, "end": 37.5, "ax": 0.30, "ay": 0.24, "color": "#2DE1C2" },
-    { "label": "Schaltkontakt", "track": "contact", "start": 38.5, "end": 45.5, "ax": 0.56, "ay": 0.24, "color": "#2DE1C2" },
-    { "label": "Löschkammer", "track": "arc_chute", "start": 41.0, "end": 47.0, "ax": 0.28, "ay": 0.68, "color": "#2DE1C2" }
+    { "label": "Kipphebel", "track": "toggle", "start": 1.2, "end": 5.5, "ax": 0.28, "ay": 0.26, "color": "#2DE1C2" },
+    { "label": "Bimetallstreifen", "track": "bimetal", "start": 13.5, "end": 21.2, "ax": 0.68, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Schaltschloss", "track": "latch", "start": 21.4, "end": 24.5, "ax": 0.28, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Magnetspule", "track": "coil", "start": 27.6, "end": 32.9, "ax": 0.50, "ay": 0.22, "color": "#2DE1C2" },
+    { "label": "Schlaganker", "track": "plunger", "start": 33.1, "end": 37.0, "ax": 0.30, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Schaltkontakt", "track": "contact", "start": 37.5, "end": 40.3, "ax": 0.56, "ay": 0.24, "color": "#2DE1C2" },
+    { "label": "Löschkammer", "track": "arc_chute", "start": 40.5, "end": 44.1, "ax": 0.28, "ay": 0.68, "color": "#2DE1C2" }
   ],
   "sfx": []
 }

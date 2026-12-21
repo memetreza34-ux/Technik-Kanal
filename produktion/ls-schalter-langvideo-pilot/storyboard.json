@@ -10,7 +10,7 @@
   "scenes": [
     {
       "scene_id": "p01_einstieg_dilemma",
-      "duration": 18.0,
+      "duration": 19.0,
       "narration": "In fast jedem Wohnhaus steckt hinter einer unscheinbaren Metalltür ein mechanisches Präzisionssystem, das im Ernstfall über Kabelbrand oder Sicherheit entscheidet. Wenn Waschmaschine, Wasserkocher und Toaster gleichzeitig laufen, oder wenn ein beschädigtes Kabel einen Kurzschluss verursacht, muss der Stromkreis zuverlässig getrennt werden – und zwar genau im richtigen Moment.",
       "learning_objective": "Das zentrale Ingenieur-Dilemma (zu empfindlich vs. zu träge) im 16:9-Rahmen eröffnen",
       "visual_subject": "Leitungsschutzschalter B16 auf 35-mm-Hutschiene in ruhiger 16:9-Werkstatt-Totale",
@@ -32,7 +32,7 @@
     },
     {
       "scene_id": "p02_zwei_kennlinien",
-      "duration": 16.0,
+      "duration": 19.0,
       "narration": "Würde ein Schutzschalter bei jeder kurzen Anlaufspitze sofort auslösen, wäre der Alltag unbenutzbar. Würde er bei einem Kurzschluss auch nur eine halbe Sekunde zögern, könnten Kupferleitungen in der Wand binnen Augenblicken überhitzen. Genau deshalb trennt ein moderner Leitungsschutzschalter die Aufgabe in zwei physikalisch unterschiedliche Auslösekennlinien.",
       "learning_objective": "Warum ein einziger Auslösemechanismus nicht ausreicht",
       "visual_subject": "Geöffneter LS-Schalter im 16:9-Querschnitt mit sichtbarer Trennung von thermischem und magnetischem Pfad",
@@ -55,7 +55,7 @@
     },
     {
       "scene_id": "p03_thermische_ueberlast",
-      "duration": 16.0,
+      "duration": 14.0,
       "narration": "Schauen wir im 16:9-Querschnitt zuerst auf den thermischen Pfad: Bei schleichender Überlast erwärmt sich der zweilagige Bimetallstreifen langsam, krümmt sich definiert zur Seite und gibt das mechanische Schaltschloss erst dann frei, wenn die Leitung wirklich gefährdet ist.",
       "learning_objective": "Verzögerte thermische Kennlinie am Bimetallstreifen nachvollziehen",
       "visual_subject": "Zweilagiger Bimetallstreifen und Schaltschloss-Klinke",
@@ -66,8 +66,8 @@
         { "t": 11.5, "action": "latch_trip_thermal", "detail": "Auslöseklinke kippt mechanisch" }
       ],
       "labels": [
-        { "text": "Bimetallstreifen", "track": "bimetal", "t_start": 2.0, "t_end": 14.0 },
-        { "text": "Schaltschloss", "track": "latch", "t_start": 9.5, "t_end": 15.0 }
+        { "text": "Bimetallstreifen", "track": "bimetal", "t_start": 2.0, "t_end": 13.0 },
+        { "text": "Schaltschloss", "track": "latch", "t_start": 9.5, "t_end": 13.8 }
       ],
       "sound_events": [
         { "t": 2.5, "sfx": "hum-electric.wav", "volume": 0.20, "event": "thermal_hum" },
@@ -107,7 +107,7 @@
     },
     {
       "scene_id": "p05_synthese_ausblick",
-      "duration": 12.0,
+      "duration": 10.85,
       "narration": "So verbinden ein einfaches Stück Bimetall, eine Kupferspule und eine mechanische Freiauslösung zwei völlig unterschiedliche Zeitskalen in einem einzigen achtzehn Millimeter breiten Bauteil.",
       "learning_objective": "Gesamtverständnis der beiden Zeitskalen im kompakten 1-TE-Gehäuse",
       "visual_subject": "16:9-Gesamtansicht des geöffneten LS-Schalters auf der Hutschiene",
@@ -117,7 +117,7 @@
         { "t": 0.5, "action": "wide_overview_16x9", "detail": "Kamera öffnet auf ruhige Gesamtansicht" }
       ],
       "labels": [
-        { "text": "1 TE = 18 mm Baubreite", "track": "toggle", "t_start": 4.0, "t_end": 11.0 }
+        { "text": "1 TE = 18 mm Baubreite", "track": "toggle", "t_start": 4.0, "t_end": 10.5 }
       ],
       "sound_events": [
         { "t": 1.0, "sfx": "chime-clear.wav", "volume": 0.20, "event": "chapter_close" }

@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { compareNarrationWithScript, validateStoryboard } from './lib/storyboard.mjs';
+import { compareNarrationWithScript, validateStoryboard, validateTimelineSync } from './lib/storyboard.mjs';
 
 const LEGACY_ARCHIVE = new Set([
   'anc-kopfhoerer',
@@ -101,6 +101,10 @@ export function validateProductionDir(dir, repoRoot = process.cwd()) {
         const cmp = compareNarrationWithScript(sb, fs.readFileSync(scriptPath, 'utf8'));
         if (!cmp.match) errors.push(`Storyboard-Textabgleich: ${cmp.message}`);
       }
+      const cuesPath = path.join(dir, 'cues.json');
+      const cuesObj = fs.existsSync(cuesPath) ? JSON.parse(fs.readFileSync(cuesPath, 'utf8')) : null;
+      const syncRes = validateTimelineSync(sb, cfg, cuesObj);
+      for (const e of syncRes.errors) errors.push(`Timeline-Sync: ${e}`);
       if (!fs.existsSync(path.join(dir, 'quellen.md'))) {
         errors.push('Pflichtdatei fehlt bei Storyboard-Produktion: quellen.md');
       }

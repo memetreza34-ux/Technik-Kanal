@@ -26,6 +26,21 @@ COLORS = {
 }
 
 
+def parse_color(val, fallback=(255, 210, 63)):
+    if isinstance(val, (list, tuple)) and len(val) >= 3:
+        return (int(val[0]), int(val[1]), int(val[2]))
+    if isinstance(val, str):
+        s = val.strip()
+        if s in COLORS:
+            return COLORS[s]
+        if s.startswith("#") and len(s) == 7:
+            try:
+                return (int(s[1:3], 16), int(s[3:5], 16), int(s[5:7], 16))
+            except ValueError:
+                pass
+    return fallback
+
+
 def load_font(path: str, size: int, index: int = 0):
     return ImageFont.truetype(path, size, index=index)
 
@@ -93,7 +108,7 @@ def draw_magazine_callout(overlay: Image.Image, w: int, h: int, m: dict, t: floa
         return
 
     pop = ease_out_back(in_t)
-    col = COLORS.get(m.get("color", "gold"), COLORS["gold"])
+    col = parse_color(m.get("color", "gold"), COLORS["gold"])
     a = round(248 * alpha)
     sh_a = round(210 * alpha)
     draw = ImageDraw.Draw(overlay)
@@ -159,7 +174,7 @@ def draw_sth_cover(overlay: Image.Image, w: int, h: int, cov: dict, t: float, fo
     y_eye = round(140 * sx)
     eyebrow = " ".join(list(cov.get("eyebrow", "SO FUNKTIONIERT ES WIRKLICH").upper())) if cov.get("track_eyebrow", False) else cov.get("eyebrow", "SO FUNKTIONIERT ES WIRKLICH").upper()
     accent_name = cov.get("accent_color", "gold")
-    gold = COLORS.get(accent_name, (245, 184, 46))
+    gold = parse_color(accent_name, (245, 184, 46))
     draw_shadow_text(overlay, (x0, y_eye), eyebrow, font_eye, (*gold, a), shadow_alpha=round(180 * alpha), offset=2, stroke_w=0)
 
     title_txt = cov.get("title", "Waschmaschine")
@@ -169,7 +184,7 @@ def draw_sth_cover(overlay: Image.Image, w: int, h: int, cov: dict, t: float, fo
     for li, ln in enumerate(lines):
         ly = y_title + li * round(98 * sx)
         draw_shadow_text(overlay, (x0, ly), ln, font_title, (255, 255, 255, a), shadow_alpha=round(200 * alpha), offset=3, stroke_w=0)
-        if li == len(lines) - 1 and cov.get("yellow_dot", True):
+        if li == len(lines) - 1 and cov.get("yellow_dot", True) and not ln.rstrip().endswith(("?", "!", ".")):
             lw = draw.textlength(ln, font=font_title)
             draw_shadow_text(overlay, (x0 + lw, ly), ".", font_title, (*gold, a), shadow_alpha=round(200 * alpha), offset=3, stroke_w=0)
 
@@ -189,7 +204,7 @@ def draw_sth_callout(overlay: Image.Image, w: int, h: int, m: dict, t: float, fo
         return
     sx = w / 1080.0
     a = round(245 * alpha)
-    col = COLORS.get(m.get("color", "orange"), COLORS["orange"])
+    col = parse_color(m.get("color", "orange"), COLORS["orange"])
     draw = ImageDraw.Draw(overlay)
 
     lx, ly = int(m["ax"] * w), int(m["ay"] * h)
@@ -213,7 +228,7 @@ def draw_heading(overlay: Image.Image, w: int, h: int, hd: dict, t: float, font_
         return
     sx = w / 1080.0
     a = round(242 * alpha)
-    col = COLORS.get(hd.get("color", "gold"), COLORS["gold"])
+    col = parse_color(hd.get("color", "gold"), COLORS["gold"])
     draw = ImageDraw.Draw(overlay)
     parts = [p for p in re.split(r"(\[[^\]]+\])", hd["text"].upper()) if p]
     plain_txt = "".join(p[1:-1] if p.startswith("[") and p.endswith("]") else p for p in parts)
@@ -284,7 +299,8 @@ def main():
 
     first = Image.open(frames_dir / "frame_0001.jpg")
     w, h = first.size
-    sx = w / 1080.0
+    is_landscape = w > h
+    sx = (h / 1080.0) if is_landscape else (w / 1080.0)
 
     cap_font_size = max(24, round(56 * sx))
     title_font_size = max(20, round(42 * sx))
@@ -310,11 +326,11 @@ def main():
     markers = cfg.get("markers", [])
     headings = cfg.get("headings", [])
     highlights = cfg.get("highlights", {})
-    default_accent = COLORS.get(cfg.get("accent_color", "gold"), COLORS["gold"])
+    default_accent = parse_color(cfg.get("accent_color", "gold"), COLORS["gold"])
     overlays = cfg.get("overlays", [])
     tracks = json.loads(Path(cfg["tracks"]).read_text(encoding="utf-8")) if cfg.get("tracks") and Path(cfg["tracks"]).exists() else {}
-    max_cap_w = round(860 * sx)
-    cap_y = round(1420 * sx)
+    max_cap_w = round(w * (0.78 if is_landscape else 0.80))
+    cap_y = round(h * (0.83 if is_landscape else 0.74))
 
     def render_frame_img(f: int) -> Image.Image:
         t = (f - 1) / fps
