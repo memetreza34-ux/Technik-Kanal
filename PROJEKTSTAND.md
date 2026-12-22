@@ -1,32 +1,38 @@
 # Wisonaut – Übergabe zum LS-Schalter
 
-**22.12.2026 · Wisonaut V4.1 – Mechanik, Physik & Motion Quality abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `1603f24` / V4-Produktionscommit `9216613`). V3, bestehende V4-Skripte, lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein vollständiger 10-Sekunden-Render.
+**22.12.2026 · Wisonaut V4.2 – Cinematic Camera & Editing abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `8ec8e94` / V4.1 `d507de9`). V3, bestehende V4-Stills, lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein finaler Produktionsrender.
 
-## Was geprüft und korrigiert wurde (`produktion/ls-schalter-v4/v41_mechanics_and_motion.py`)
+## Was in V4.2 umgesetzt und geprüft wurde
 
-1. **Kontaktspalt (ChatGPT-Befund bestätigt & behoben):** In Blender an ausgewerteten Vertex-Koordinaten nachgemessen: `GAP_X = 2,200 mm` und `Z`-Versatz `0,300 mm` bei `trip_progress=0`. Durch Ausrichtung von `Fixed_AgNi` (`X = [-2,70, -0,50]`) und `Moving_AgNi` (`rivet_local = (4,7, 0,0, -11,5)`) nun exakt **`GAP_X = 0,000 mm`** und **`Z`-Versatz `0,000 mm`**.
-2. **Eigener Zusatzfund – Build123d-`.scale()`-Offset:** `coil_core` lag bei `X = +650,2 mm` und `striker` bei `X = -1301,25 mm` außerhalb des Gehäuses (Top-Level-`Location` wird von `.scale()` nicht mitskaliert). Beide Teile in V4.1 direkt korrekt zentriert (`|X| < 40 mm`), Messing-Stößel und Rückholfeder sind in `04_magnetspule_makro_v41.jpg` erstmals vollständig sichtbar.
-3. **Überlast-Bimetall-Durchdringung behoben:** `max_bm_pen = 1,650 mm` → **`0,000 mm`**.
-4. **Getrennte kausale Zeitverläufe + Regressionstest (`--mode verify`):**
-   - `short_circuit`: `closed_gap=0.000mm | max_bm_pen=0.000mm | seq=(drive=16 -> latch=24 -> arm=27)` (**PASS**)
-   - `overload`: `closed_gap=0.000mm | max_bm_pen=0.000mm | seq=(drive=13 -> latch=40 -> arm=52)` (**PASS**)
-   - `V41_REGRESSION_ALL_PASS` über alle 90 Frames pro Szenario.
-5. **Kontinuierlicher Lichtbogen V4.1:** Diskrete `ignite`/`climb`/`split`-Sprünge ersetzt durch drei fein aufgelöste, zeitlich kohärente NURBS-Kurven (18 Kontrollpunkte), kontinuierlich zwischen den tatsächlichen AgNi-Flächen, Leitschienen und Löschblechen interpoliert.
+1. **Überlast-Lichtbogen-Fix (`produktion/ls-schalter-v4/v41_mechanics_and_motion.py`):**
+   - `climb_u` sauber getrennt: bei `scenario="overload"` gilt `climb_u = 0.0`, das kurze Abreiß-Nachglühen bleibt im Kontaktspalt statt in die Löschbleche zu wandern.
+   - `_vtx_bounds_mm()` um `CURVE`-Objekte erweitert; Regressionstest `--mode verify` prüft nun zusätzlich F52–F63 bei Überlast (`Xmin >= -10,5 mm`, `Zmin >= -16,5 mm`) → **`V41_REGRESSION_ALL_PASS`**.
+2. **Vergleichstafel-Beschriftung korrigiert:** `comparison/Wisonaut_LS_V3_vs_V41_Vergleich.jpg` ohne doppelte Präfixe und ohne Textüberlappung in Zeile 2.
+3. **Zusammenhängende 10-s-Kameravorschau (`produktion/ls-schalter-v4/v42_cinematic_preview.py`):**
+   - Nur Kurzschluss-Szenario, **300 Frames @ 30 FPS**, **9:16 (`432×768`)**, ohne Stimme, Musik und Untertitel (`motion_blur = False` gegen Blur-Ghosting über Schnitte).
+   - **Globale Mechanikzeit über alle 7 Einstellungen** (kein Reset an Schnitten; Bimetall kalt & gerade).
+   - 7 Shots: `S1 Sicherungskasten (38 mm)` → `S2 Freilegung (50 mm)` → `S3 Spule/Focus Pull (80 mm, f/3.2)` → `S4 Entriegelung Match Cut (76 mm, f/4.0)` → `S5 Kontakttrennung Makro (88 mm, f/4.5)` → `S6 Löschkammer (78 mm, f/5.0)` → `S7 Abschluss Offen (54 mm, f/8.0)`.
+   - `arm_deg` von `22°` auf `18°` reduziert → sauberer Luftspalt über dem obersten Deion-Blech.
+   - **Alle 6 Schnittübergänge** (`F39/40`, `F78/79`, `F120/121`, `F159/160`, `F210/211`, `F264/265`) und alle 7 Shots bildweise auf T7 geprüft.
 
-## Lokale Vorschau- & Vergleichsdateien auf T7 (`/Volumes/T7/Technik-Ausgaben/ls-schalter-v4/`)
+## Lokale Vorschau- & QA-Dateien auf T7 (`/Volumes/T7/Technik-Ausgaben/ls-schalter-v4/`)
 
-- **TEST A – Kurzschluss (9:16, `432×768`, 30 fps, 3,0 s, ohne Ton/Musik/Untertitel):** `motion_v41/TEST_A_Kurzschluss_3s_9x16.mp4` (`2,02 MB`) + Kontrollblatt `motion_v41/qa_test_a_kurzschluss_sheet.jpg`
-- **TEST B – Überlast (9:16, `432×768`, 30 fps, 3,0 s, ohne Ton/Musik/Untertitel):** `motion_v41/TEST_B_Ueberlast_3s_9x16.mp4` (`1,42 MB`) + Kontrollblatt `motion_v41/qa_test_b_ueberlast_sheet.jpg`
-- **Korrigiertes Spulen-Makro (Stößel sichtbar):** `renders_v4/04_magnetspule_makro_v41.jpg`
-- **V3-vs.-V4.1-Vergleichstafel (ohne doppelte Präfixe):** `comparison/Wisonaut_LS_V3_vs_V41_Vergleich.jpg`
+- **V4.2 Vorschauvideo (`432×768`, 30 fps, 10,00 s, `8,79 MB`, stumm):** `v42_cinematic/V42_Kurzschluss_10s_9x16.mp4`
+- **7 Schlüsselbilder (`540×960`):** `v42_cinematic/keyframes/shot01_*.jpg` .. `shot07_*.jpg`
+- **Schnitt-QA (alle 6 Schnitte davor/danach):** `v42_cinematic/qa_v42_cuts_sheet.jpg`
+- **Timeline-QA (14 Frames über alle 7 Shots):** `v42_cinematic/qa_v42_timeline_sheet.jpg`
+- **3-Wege-Evolution (V3 vs. V4.1 vs. V4.2):** `comparison/Wisonaut_LS_V3_vs_V41_vs_V42_Vergleich.jpg`
+- **Überarbeitete V3/V4.1-Tafel:** `comparison/Wisonaut_LS_V3_vs_V41_Vergleich.jpg`
 
-## Offene Probleme / Nächster Schritt
+## Offene Schwächen / Nächster Schritt
 
-- Auf `Wisonaut_LS_V3_vs_V41_Vergleich.jpg` berührt in Zeile 2 der linke Beschreibungstext knapp `V4.1:`.
-- In Test B (`F62`) wandert das kurze Überlast-Nachglühen etwas tief zwischen die Löschbleche; sollte für das finale Video im Kontaktspalt bleiben.
-- **22.12.2026 · Arman hat V4.1 als passend bewertet.** Produktionscommit d507de9. ChatGPT hat den Code geprüft, die lokalen MP4s nicht gesehen. Die Tests tolerieren bis 0,35 mm Bimetallüberschneidung. Der gemeldete Messwert von 0,000 mm ist separat zu betrachten.
-- **Nächster Schritt V4.2** Claude erstellt eine stumme 10-s-Kameravorschau nur für Kurzschluss mit 300 Frames bei 30 fps in 9:16. Erst sieben Schlüsselbilder prüfen, dann günstig rendern. Globale Mechanikzeit über alle Schnitte beibehalten. Verteiler → Schnittmodell → Spule → Klinke → Kontakttrennung → Löschkammer → offene Kontakte. Fokus und Schnittanschlüsse prüfen. Kein finaler Export oder Merge.
-- Test B separat korrigieren. Beide Szenarien nutzen denselben climb_u-Verlauf. Für die gewünschte Darstellung den Überlastbogen am Spalt halten und F52–63 prüfen. V4.1 als Vergleich erhalten.
+1. In Shot 4 (`F121–F159`) liegt der Kipphebel links teilweise außerhalb des engen 9:16-Makro-Ausschnitts (Fokus liegt bewusst auf Klinke & Feder).
+2. `F210/211` (Shot 5 → Shot 6) teilt zwei ähnliche Nahwinkel auf den Kontaktspalt — ein leicht deutlicherer Winkelwechsel Richtung Löschbleche wäre filmisch noch stärker.
+3. In `S3` (`F90–F120`) bleibt der obere weiße Schnittkanten-Steg leicht im Bildhintergrund vor dem oberen Spulenrand.
+4. `V42_Kurzschluss_10s_9x16.mp4` ist eine Vorschau (`432×768`, `10 Samples`) — leichter OIDN-Glättungscharakter auf feinen Metallkanten.
+5. `audio/` (Stimme/SFX) und Untertitel sind im Kameratest bewusst noch nicht eingebunden.
+
+- **Nächster Schritt:** Arman / ChatGPT prüfen `V42_Kurzschluss_10s_9x16.mp4` sowie `qa_v42_cuts_sheet.jpg`. Erst nach Freigabe startet der finale `1080×1920`-Produktionsrender inkl. Stimme, SFX und Untertiteln.
 
 ## Bei jeder Übergabe aktualisieren
 

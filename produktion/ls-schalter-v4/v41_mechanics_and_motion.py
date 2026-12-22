@@ -109,7 +109,10 @@ def compute_kinematics(scenario: str, t: float) -> dict[str, float]:
 
 
 def _vtx_bounds_mm(obj) -> tuple[float, float, float, float, float, float]:
-    pts = [obj.matrix_world @ v.co for v in obj.data.vertices]
+    if obj.type == "CURVE":
+        pts = [obj.matrix_world @ Vector(p.co[:3]) for sp in obj.data.splines for p in sp.points]
+    else:
+        pts = [obj.matrix_world @ v.co for v in obj.data.vertices]
     xs = [p.x * 100.0 for p in pts]
     ys = [p.y * 100.0 for p in pts]
     zs = [p.z * 100.0 for p in pts]
@@ -362,10 +365,16 @@ def apply_frame_state(rig: dict, scenario: str, f: int):
     if k["arc_active"] > 0.5:
         au = k["arc_u"]
         fade = _smoothstep(0.0, 0.14, au) * (1.0 - _smoothstep(0.76, 1.0, au))
-        # Kontinuierliche Wanderung der Ankerpunkte von den AgNi-Kontakten in die Löschkammer!
-        chute_a = Vector((-8.2, -0.1, -15.6 - 5.2 * au))
-        chute_b = Vector((-13.4, -0.2, -16.8 - 6.0 * au))
-        climb_u = _smoothstep(0.28, 0.78, au)
+        # WICHTIG (V4.2-Fix): Nur bei Kurzschluss klettert der Lichtbogen in die Löschkammer!
+        # Bei Überlast bleibt das kurze Abreiß-Nachglühen sauber im Kontaktspalt (keine Wanderung in die Bleche!).
+        if scenario == "short_circuit":
+            chute_a = Vector((-8.2, -0.1, -15.6 - 5.2 * au))
+            chute_b = Vector((-13.4, -0.2, -16.8 - 6.0 * au))
+            climb_u = _smoothstep(0.28, 0.78, au)
+        else:
+            chute_a = p_fix_face
+            chute_b = p_mov_face
+            climb_u = 0.0
         a_pt = p_fix_face.lerp(chute_a, climb_u)
         b_pt = p_mov_face.lerp(chute_b, climb_u)
         for ai, co in enumerate(rig["arc_curves"]):
@@ -431,6 +440,11 @@ def run_regression_tests():
                 pen = pad[1] - bm[0]
                 if pen > max_penetration_bm:
                     max_penetration_bm = pen
+                # V4.2 Regression: Überlast-Lichtbogen darf in F52–F63 nicht tief in die Löschbleche wandern!
+                if 52 <= f <= 63 and not rig["arc_curves"][0].hide_render:
+                    ab = _vtx_bounds_mm(rig["arc_curves"][0])
+                    if ab[0] < -10.5 or ab[4] < -16.5:
+                        failures.append(f"overload f={f}: Nachglühen außerhalb Kontaktspalt Xmin={ab[0]:.2f}, Zmin={ab[4]:.2f}")
 
             if plunger_first_f is None and k["plunger_u"] > 0.02:
                 plunger_first_f = f
