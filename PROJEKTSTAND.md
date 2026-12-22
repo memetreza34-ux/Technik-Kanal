@@ -32,7 +32,9 @@
 4. `V42_Kurzschluss_10s_9x16.mp4` ist eine Vorschau (`432×768`, `10 Samples`) — leichter OIDN-Glättungscharakter auf feinen Metallkanten.
 5. `audio/` (Stimme/SFX) und Untertitel sind im Kameratest bewusst noch nicht eingebunden.
 
-- **Nächster Schritt:** Arman / ChatGPT prüfen `V42_Kurzschluss_10s_9x16.mp4` sowie `qa_v42_cuts_sheet.jpg`. Erst nach Freigabe startet der finale `1080×1920`-Produktionsrender inkl. Stimme, SFX und Untertiteln.
+- 22.12.2026 · Arman bewertet V4.2 (4b4e1cf) als besser. Keine finale Renderfreigabe. ChatGPT hat den Code geprüft, die lokale MP4 nicht gesehen.
+- Vorschlag V4.3: F158–162 und F264–270 prüfen. Kontaktarm bewegt sich ab 5,22 s vor dem Schnitt bei 5,30 s. In apply_v42_frame regelt fade nur das Zusatzlicht. Sichtbare Kurven auf abruptes Erlöschen prüfen. Bei Bedarf betroffene Frames korrigieren. Den 18°-Arm in der V4.2-Zeitlinie separat testen.
+- Danach vorhandene Vorschau mit deutscher Stimme, synchronen mechanischen Geräuschen und Untertiteln testen. Erst nach Sichtung über Full HD entscheiden.
 
 ## Bei jeder Übergabe aktualisieren
 
