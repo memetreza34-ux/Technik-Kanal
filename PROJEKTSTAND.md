@@ -24,7 +24,9 @@
 
 - Auf `Wisonaut_LS_V3_vs_V41_Vergleich.jpg` berührt in Zeile 2 der linke Beschreibungstext knapp `V4.1:`.
 - In Test B (`F62`) wandert das kurze Überlast-Nachglühen etwas tief zwischen die Löschbleche; sollte für das finale Video im Kontaktspalt bleiben.
-- **Nächster Schritt:** Arman / ChatGPT prüfen `TEST_A_Kurzschluss_3s_9x16.mp4` und `TEST_B_Ueberlast_3s_9x16.mp4`. Erst nach Freigabe startet der 10-Sekunden-Kurzschluss-Short nach der 7-Shot-Liste.
+- **22.12.2026 · Arman hat V4.1 als passend bewertet.** Produktionscommit d507de9. ChatGPT hat den Code geprüft, die lokalen MP4s nicht gesehen. Die Tests tolerieren bis 0,35 mm Bimetallüberschneidung. Der gemeldete Messwert von 0,000 mm ist separat zu betrachten.
+- **Nächster Schritt V4.2** Claude erstellt eine stumme 10-s-Kameravorschau nur für Kurzschluss mit 300 Frames bei 30 fps in 9:16. Erst sieben Schlüsselbilder prüfen, dann günstig rendern. Globale Mechanikzeit über alle Schnitte beibehalten. Verteiler → Schnittmodell → Spule → Klinke → Kontakttrennung → Löschkammer → offene Kontakte. Fokus und Schnittanschlüsse prüfen. Kein finaler Export oder Merge.
+- Test B separat korrigieren. Beide Szenarien nutzen denselben climb_u-Verlauf. Für die gewünschte Darstellung den Überlastbogen am Spalt halten und F52–63 prüfen. V4.1 als Vergleich erhalten.
 
 ## Bei jeder Übergabe aktualisieren
 
