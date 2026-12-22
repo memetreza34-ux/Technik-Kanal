@@ -22,6 +22,17 @@ Die Bildideen sind eigene Ableitungen aus Beschreibungen und Fachtext. Vor der �
 
 LS-Pilot: Mit dem offenen Kontakt und dem leuchtenden Spalt beginnen. Frage „Die Kontakte sind schon auseinander. Warum fließt trotzdem noch Strom?“ Zurück zur Auslösung, die Spule kurz schematisch erklären, dann am gleichen Bildausschnitt die Trennung zeigen. Lichtbogen bis zur Löschkammer verfolgen. Am Schluss denselben Spalt ohne Lichtbogen zeigen. Prüfen, ob ein Laie den Unterschied erklären kann. Die V4.3-Tonabnahme bleibt offen.
 
+## Armans Kurzvideo-Vorbilder für Instagram und TikTok · 22.12.2026
+
+Diese vier Beispiele ergänzen @haustechnikehrlich. Titel und Accounts von Arman. Keine eigene Sichtung der Originalvideos. Die folgenden Fragen sind Prüfideen.
+
+- @sparethoughtstudios · How do the supermarket gates work? · Instagram. Wie führt die Szene vom Alltagsgerät zum unsichtbaren Prinzip?
+- @so.thats.how · Snowboard – Why faster feels easier? · TikTok. Wie werden zwei Geschwindigkeiten vergleichbar?
+- @zekoshows / @zekoexplains · How do you fix a cable 4 km under the ocean? · Plattform und Alias offen. Wie bleibt die räumliche Orientierung über große Distanzen erhalten?
+- @inside_decoded · 3D RECREATION – …is upside down · Instagram, F1 und Abtrieb. Wann wird das überraschende Bild erklärt?
+
+Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einstieg, Kamera, Erklärung, Ton und Auflösung belegen. Keine Like-Zahlen als gesichert übernehmen.
+
 ## Aktueller Produktionsstand
 
 **22.12.2026 · Wisonaut V4.3 – Professional Sound Design & Polish abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `a999c0c` / V4.2 `4b4e1cf`). V3, V4.1, bestehende lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein Full-HD-Produktionsrender.
