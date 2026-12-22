@@ -1,5 +1,7 @@
 # Technik-Kanal – feste Regeln für alle neuen Videos
 
+> **Vor der Weiterarbeit an Wisonaut** zuerst den [Projektstand und nächsten Schritt](PROJEKTSTAND.md) lesen und bei der Übergabe aktualisieren.
+
 **Jeder neue Short folgt dem einheitlichen Standard in [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md) und dem Rahmen in [docs/RAHMEN.md](docs/RAHMEN.md)** – Bausteine in `src/frame/Frame.tsx` (`Z`, `CaptionSlot`, `Mark`, `Shade`, `Heading`, `Marker`). Kurzfassung:
 
 - **Jeder Short ist individuell.** Welt, Farben und Bühne passen zum Thema (2D-Zeichnung, Schaltplan, 3D-Modell) – **Alltag/Raumbezug → echte, gedimmte Umgebung; komplexe Einzelteile/Explosion in der Luft → reines Schwarz (nichts anderes im Bild)**. Bei komplexen Themen bewusst **wechseln** (Umgebung → isolierte Explosionsansicht auf Schwarz → zurück in die Umgebung), statt künstlicher Sci-Fi-/Raster-Hintergründe oder abstrakter Kästen.

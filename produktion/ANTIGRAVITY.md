@@ -1,5 +1,7 @@
 # Produktionsübergabe für Antigravity
 
+> **Vor der Weiterarbeit an Wisonaut** zuerst den [Projektstand und nächsten Schritt](../PROJEKTSTAND.md) lesen und bei der Übergabe aktualisieren.
+
 Du produzierst deutsche Shorts (Richtwert 45–75 s, je nach Erklärqualität) und 6–10-Minuten-Langvideos für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`, verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](../docs/PRODUKTIONSSTANDARD.md)). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und 3D-Animation bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
 
 ## Drei Referenzen auf der SSD

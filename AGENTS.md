@@ -1,5 +1,7 @@
 # Wisonaut (Technik-Kanal) – Anleitung für KI-Agenten (Codex, Antigravity, Claude)
 
+> **Vor der Weiterarbeit an Wisonaut** zuerst den [Projektstand und nächsten Schritt](PROJEKTSTAND.md) lesen und bei der Übergabe aktualisieren.
+
 Kanal **„Wisonaut“**: Alltagstechnik, Mechanik, Elektrotechnik und Physik einfach erklärt, auf **Deutsch** (Branding-SVG & Bios in `channel/branding/`). Gebaut mit **Blender 5.2 (`blender-lib/`)**, **Manim** (Physik-/Diagramm-Overlays) und **Remotion** (React/Three.js). Diese Datei reicht, um ohne Vorwissen **Shorts und Langvideos komplett** zu bauen: Skript → Stimme → Untertitel → Bilder/Animation → Render → Prüfen.
 
 | Format | Größe | Art | Regeln |

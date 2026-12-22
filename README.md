@@ -1,5 +1,7 @@
 # Wisonaut (Technik-Kanal) – Shorts & YouTube-Videos
 
+> **Vor der Weiterarbeit an Wisonaut** zuerst den [Projektstand und nächsten Schritt](PROJEKTSTAND.md) lesen und bei der Übergabe aktualisieren.
+
 Dieses Repository enthält **Shorts im 9:16-Hochformat** (`blender-lib/` + Manim + Remotion `TechnikShort`) und **YouTube-Videos im 16:9-Querformat** für den Kanal **Wisonaut**.
 
 ## Produktionsformat
