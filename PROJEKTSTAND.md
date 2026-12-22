@@ -8,6 +8,20 @@ Vor dem Skript eine konkrete Zuschauerfrage und die Antwort in einem Satz formul
 
 Reichweite, echte Kommentare und langfristige Einnahmen sind Ziele. Nach Veröffentlichung Zuschauerbindung, Absprünge und Rückfragen auswerten. Fachliche Genauigkeit hat Vorrang. Beim LS-Schalter die Vorschauen auch danach beurteilen, ob Laien erkennen, warum beim Öffnen noch ein Lichtbogen entsteht und wie er erlischt.
 
+## Bildregie für neue Themen · Vorschlag vom 22.12.2026
+
+Aus den [drei lokalen Referenzen](produktion/ANTIGRAVITY.md) jeweils das passende Prinzip wählen. Wie beim Heizkörper die Kamera dem Vorgang folgen lassen, wie beim Akkuschrauber zwei Bewegungen direkt vergleichbar machen, wie bei der Wärmepumpe die Beschriftung mit der Erklärung abstimmen. Lokale Clips vor Ort sichten.
+
+| Zuschauerfrage | Bildidee | Online-Beispiel zur Vorbereitung |
+| --- | --- | --- |
+| Wo steckt die Funktion? | Vom vertrauten Gegenstand zu den entscheidenden Schichten zoomen. Eine Ecke als Orientierung behalten. | [Branch Education · Touchscreen](https://www.youtube.com/watch?v=cFvh7qM6LdA) |
+| Was blockiert oder entriegelt? | Schnittansicht halten, vor und nach der Bewegung dieselbe Kontaktstelle zeigen. | [Jared Owen · Schloss](https://www.youtube.com/watch?v=smIdInCQ-kU) |
+| Was treibt die Bewegung an? | Nur die aktiven Wicklungen und Feldrichtung schematisch einblenden. Dann zur Mechanik zurückkehren. | [The Engineering Mindset · Pumpenmotor](https://theengineeringmindset.com/how-multispeed-pumps-work/) |
+
+Die Bildideen sind eigene Ableitungen aus Beschreibungen und Fachtext. Vor der Übernahme konkreter Schnitte das Original sichten. Keine Pflicht, alle Stile pro Video zu verwenden.
+
+LS-Pilot: Mit dem offenen Kontakt und dem leuchtenden Spalt beginnen. Frage „Die Kontakte sind schon auseinander. Warum fließt trotzdem noch Strom?“ Zurück zur Auslösung, die Spule kurz schematisch erklären, dann am gleichen Bildausschnitt die Trennung zeigen. Lichtbogen bis zur Löschkammer verfolgen. Am Schluss denselben Spalt ohne Lichtbogen zeigen. Prüfen, ob ein Laie den Unterschied erklären kann. Die V4.3-Tonabnahme bleibt offen.
+
 ## Aktueller Produktionsstand
 
 **22.12.2026 · Wisonaut V4.3 – Professional Sound Design & Polish abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `a999c0c` / V4.2 `4b4e1cf`). V3, V4.1, bestehende lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein Full-HD-Produktionsrender.
