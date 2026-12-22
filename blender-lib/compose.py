@@ -26,6 +26,157 @@ COLORS = {
 }
 
 
+def fit_rgba_overlay(
+    ov_img: Image.Image,
+    target_size: tuple[int, int],
+    fit: str = "contain",
+    anchor: str = "center",
+    offset_xy: tuple[int, int] = (0, 0),
+    premultiplied: bool = False,
+    opacity: float = 1.0,
+) -> Image.Image:
+    """Skaliert und platziert ein transparentes Overlay ohne schwarze Ränder oder Verzerrung.
+
+    fit:
+      - "contain": Seitenverhältnis behalten, transparent auffüllen (Standard)
+      - "cover":   Seitenverhältnis behalten, zentriert beschneiden
+      - "stretch": Exakt auf target_size dehnen (nur bei bewusster Angabe)
+    """
+    import numpy as np
+
+    tw, th = target_size
+    rgba = np.asarray(ov_img.convert("RGBA"), dtype=np.float32) / 255.0
+    rgb = rgba[..., :3]
+    alpha = rgba[..., 3:4]
+
+    if premultiplied:
+        safe_a = np.where(alpha > 1e-4, alpha, 1.0)
+        rgb = np.where(alpha > 1e-4, np.clip(rgb / safe_a, 0.0, 1.0), 0.0)
+
+    sw, sh = ov_img.size
+    if (sw, sh) != (tw, th):
+        if fit == "stretch":
+            nw, nh = tw, th
+        elif fit == "cover":
+            scale = max(tw / max(1, sw), th / max(1, sh))
+            nw, nh = max(1, round(sw * scale)), max(1, round(sh * scale))
+        else:
+            scale = min(tw / max(1, sw), th / max(1, sh))
+            nw, nh = max(1, round(sw * scale)), max(1, round(sh * scale))
+
+        pm = np.concatenate([rgb * alpha, alpha], axis=-1)
+        pm_img = Image.fromarray(np.clip(pm * 255.0, 0, 255).astype(np.uint8), mode="RGBA")
+        pm_resized = pm_img.resize((nw, nh), Image.Resampling.LANCZOS)
+        pm_arr = np.asarray(pm_resized, dtype=np.float32) / 255.0
+        r_a = pm_arr[..., 3:4]
+        safe_ra = np.where(r_a > 1e-4, r_a, 1.0)
+        r_rgb = np.where(r_a > 1e-4, np.clip(pm_arr[..., :3] / safe_ra, 0.0, 1.0), 0.0)
+    else:
+        nw, nh = sw, sh
+        r_rgb, r_a = rgb, alpha
+
+    if opacity < 1.0:
+        r_a = r_a * max(0.0, float(opacity))
+
+    out = np.zeros((th, tw, 4), dtype=np.float32)
+    ox, oy = int(offset_xy[0]), int(offset_xy[1])
+    if anchor == "top":
+        px, py = (tw - nw) // 2 + ox, oy
+    elif anchor == "bottom":
+        px, py = (tw - nw) // 2 + ox, (th - nh) + oy
+    else:
+        px, py = (tw - nw) // 2 + ox, (th - nh) // 2 + oy
+
+    src_x0, src_y0 = max(0, -px), max(0, -py)
+    dst_x0, dst_y0 = max(0, px), max(0, py)
+    cw = min(nw - src_x0, tw - dst_x0)
+    ch = min(nh - src_y0, th - dst_y0)
+    if cw > 0 and ch > 0:
+        out[dst_y0:dst_y0 + ch, dst_x0:dst_x0 + cw, :3] = r_rgb[src_y0:src_y0 + ch, src_x0:src_x0 + cw]
+        out[dst_y0:dst_y0 + ch, dst_x0:dst_x0 + cw, 3:4] = r_a[src_y0:src_y0 + ch, src_x0:src_x0 + cw]
+
+    return Image.fromarray(np.clip(out * 255.0, 0, 255).astype(np.uint8), mode="RGBA")
+
+
+def composite_overlay_rgba(
+    base_img: Image.Image,
+    ov_img: Image.Image,
+    blend: str = "alpha",
+) -> Image.Image:
+    """Mischt ein bereits eingepasstes RGBA-Overlay über `base_img` (alpha/screen/add)."""
+    if blend == "alpha":
+        out = base_img.convert("RGBA").copy()
+        out.alpha_composite(ov_img.convert("RGBA"))
+        return out
+    import numpy as np
+
+    b = np.asarray(base_img.convert("RGBA"), dtype=np.float32) / 255.0
+    o = np.asarray(ov_img.convert("RGBA"), dtype=np.float32) / 255.0
+    a = o[..., 3:4]
+    if blend == "add":
+        rgb = np.clip(b[..., :3] + o[..., :3] * a, 0.0, 1.0)
+    elif blend == "screen":
+        scr = 1.0 - (1.0 - b[..., :3]) * (1.0 - o[..., :3])
+        rgb = b[..., :3] * (1.0 - a) + scr * a
+    else:
+        raise ValueError(f"Unbekannter Overlay-Blend-Modus: {blend!r}")
+    out_arr = np.concatenate([rgb, b[..., 3:4]], axis=-1)
+    return Image.fromarray(np.clip(out_arr * 255.0, 0, 255).astype(np.uint8), mode="RGBA")
+
+
+def resolve_overlay_window(ov_cfg: dict, fps: float, total_frames: int) -> tuple[int, int]:
+    """Löst start_s/end_s (FPS-unabhängig) oder start_frame/end_frame in (s_f, e_f) auf."""
+    if "start_s" in ov_cfg:
+        s_f = max(1, int(round(float(ov_cfg["start_s"]) * fps)) + 1)
+    else:
+        s_f = int(ov_cfg.get("start_frame", 1))
+    if "end_s" in ov_cfg:
+        e_f = min(total_frames, int(round(float(ov_cfg["end_s"]) * fps)))
+    else:
+        e_f = int(ov_cfg.get("end_frame", total_frames))
+    return s_f, e_f
+
+
+def apply_overlays(
+    frame_rgba: Image.Image,
+    overlays: list[dict],
+    frame_num: int,
+    fps: float,
+    total_frames: int,
+    on_missing_default: str = "warn",
+) -> Image.Image:
+    """Wendet alle aktiven transparenten PNG-Overlays sauber auf ein Frame an."""
+    out = frame_rgba
+    target_size = out.size
+    for ov_cfg in overlays:
+        s_f, e_f = resolve_overlay_window(ov_cfg, fps, total_frames)
+        if not (s_f <= frame_num <= e_f):
+            continue
+        local_idx = frame_num - s_f + int(ov_cfg.get("offset", 1))
+        ov_pattern = ov_cfg.get("pattern", "frame_{:04d}.png")
+        ov_path = Path(ov_cfg["dir"]) / ov_pattern.format(local_idx)
+        on_missing = str(ov_cfg.get("on_missing", on_missing_default))
+        if not ov_path.exists():
+            msg = f"Overlay-Frame fehlt: {ov_path} (Video-Frame {frame_num}, lokal {local_idx})"
+            if on_missing == "error":
+                raise FileNotFoundError(msg)
+            if on_missing == "warn":
+                print(f"WARN: {msg}")
+            continue
+        ov_raw = Image.open(ov_path)
+        ov_fit = fit_rgba_overlay(
+            ov_raw,
+            target_size=target_size,
+            fit=str(ov_cfg.get("fit", "contain")),
+            anchor=str(ov_cfg.get("anchor", "center")),
+            offset_xy=tuple(ov_cfg.get("offset_xy", (0, 0))),
+            premultiplied=bool(ov_cfg.get("premultiplied", False)),
+            opacity=float(ov_cfg.get("opacity", 1.0)),
+        )
+        out = composite_overlay_rgba(out, ov_fit, blend=str(ov_cfg.get("blend", "alpha")))
+    return out
+
+
 def parse_color(val, fallback=(255, 210, 63)):
     if isinstance(val, (list, tuple)) and len(val) >= 3:
         return (int(val[0]), int(val[1]), int(val[2]))
@@ -337,18 +488,14 @@ def main():
         frame = Image.open(frames_dir / f"frame_{f:04d}.jpg").convert("RGBA")
 
         # Optionale transparente Manim-/Motion-Overlays (PNG-Sequenz mit Alpha-Kanal)
-        for ov_cfg in overlays:
-            s_f = int(ov_cfg.get("start_frame", 1))
-            e_f = int(ov_cfg.get("end_frame", total_frames))
-            if s_f <= f <= e_f:
-                local_idx = f - s_f + int(ov_cfg.get("offset", 1))
-                ov_pattern = ov_cfg.get("pattern", "frame_{:04d}.png")
-                ov_path = Path(ov_cfg["dir"]) / ov_pattern.format(local_idx)
-                if ov_path.exists():
-                    ov_img = Image.open(ov_path).convert("RGBA")
-                    if ov_img.size != (w, h):
-                        ov_img = ov_img.resize((w, h), Image.Resampling.LANCZOS)
-                    frame.alpha_composite(ov_img)
+        frame = apply_overlays(
+            frame,
+            overlays,
+            frame_num=f,
+            fps=fps,
+            total_frames=total_frames,
+            on_missing_default="error" if args.strict else "warn",
+        )
 
         frame.alpha_composite(shade)
         overlay = Image.new("RGBA", (w, h))

@@ -3,15 +3,20 @@
 Rendert eine PNG-Sequenz mit Alpha-Kanal, die direkt in `compose.py` über `"overlays"`
 auf die 3D-Szene gelegt wird (z. B. Magnetfeldlinien, 90°-Winkel, Wellen, Live-Zähler).
 
-Aufruf (9:16 Short, 30 fps, transparent):
-  /Users/arman/.local/bin/manim --format=png --transparent --fps 30 \
+Aufruf (9:16 Short, 30 fps, transparent als RGBA-Sequenz):
+  /Users/arman/.local/share/uv/tools/manim/bin/manim --transparent --format=mov --fps 30 \
     -r 864,1536 blender-lib/manim_overlay_template.py WisonautOverlayDemo \
     --media_dir /Volumes/T7/Technik-Ausgaben/tmp_manim
+  ffmpeg -y -i .../WisonautOverlayDemo.mov -pix_fmt rgba /Volumes/T7/Technik-Ausgaben/tmp_manim/overlay_png/frame_%04d.png
 
-Aufruf (16:9 YouTube, 30 fps, transparent):
-  /Users/arman/.local/bin/manim --format=png --transparent --fps 30 \
+Aufruf (16:9 YouTube, 30 fps, transparent als RGBA-Sequenz):
+  /Users/arman/.local/share/uv/tools/manim/bin/manim --transparent --format=mov --fps 30 \
     -r 1920,1080 blender-lib/manim_overlay_template.py WisonautOverlayDemo \
     --media_dir /Volumes/T7/Technik-Ausgaben/tmp_manim
+  ffmpeg -y -i .../WisonautOverlayDemo.mov -pix_fmt rgba /Volumes/T7/Technik-Ausgaben/tmp_manim/overlay_png/frame_%04d.png
+
+Hinweis: `--format=png` rendert in Manim CE v0.22 nur das letzte Einzelbild; für echte
+Alpha-Sequenzen immer `--transparent --format=mov` + `ffmpeg -pix_fmt rgba` verwenden.
 """
 
 from manim import *

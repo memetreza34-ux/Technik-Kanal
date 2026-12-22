@@ -35,6 +35,40 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**22.12.2026 · Phase 02 – Flexible technische Animationsgrundlagen abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `ce7028d`). Kein Merge in `main`, keine bestehenden Videos oder lokalen `audio/`-Ordner verändert, kein vollständiges Video gerendert.
+
+### Was in Phase 02 umgesetzt und geprüft wurde
+
+1. **Restkorrekturen in Regel-Dokus:**
+   - `AGENTS.md`: Wärmepumpe-Nachtwelt nicht mehr als „der Maßstab“ markiert; `cad_parts.py`, `pro_materials.py`, `180°-Motion-Blur` und `editorial_hud.py` als **optionale modulare Bausteine** (situativ pro Szene) statt pauschaler 3D-Pflicht formuliert.
+   - `produktion/ANTIGRAVITY.md`: Pflicht zu gedimmten Räumen / tiefem Schwarz bei Explosionsansichten entfernt; 30-s-Heizkörper als Beispiel statt Maßstab eingeordnet.
+2. **Wiederverwendbarer Geometrie- und Kinematik-Prüfer (`blender-lib/geometry_qa.py`):**
+   - Pure-Python + Blender-`bpy`-Extraktor (`extract_blender_parts`) über evaluierte `matrix_world`-AABBs.
+   - Prüfungen: `check_bbox_outliers()` (fängt z. B. Build123d-`.scale()`-Top-Level-Location-Bugs zuverlässig ab), `check_parent_child_scale()`, `check_contact_gap()`, `check_no_penetration()` (mit `allow_overlap_pairs`), `check_causal_sequence()` und `check_motion_path_jumps()`.
+3. **Hybrid-Overlay-Brücke gehärtet (`blender-lib/compose.py`, `blender-lib/manim_overlay_template.py`):**
+   - Neue Hilfsfunktionen `fit_rgba_overlay()`, `composite_overlay_rgba()`, `resolve_overlay_window()` und `apply_overlays()`.
+   - Verhindert schwarze Ränder beim Resampling (prämultiplizierte Skalierung), erhält Seitenverhältnisse (`fit="contain"|"cover"|"stretch"`), unterstützt `start_s`/`end_s` (FPS-unabhängig), `blend="alpha"|"screen"|"add"` und explizite Fehlerbehandlung (`on_missing="error"|"warn"|"skip"`).
+   - `manim_overlay_template.py` auf den in Manim CE v0.22.1 verifizierten Pfad `--transparent --format=mov` + `ffmpeg -pix_fmt rgba` korrigiert (`--format=png` rendert nur das letzte Einzelbild).
+4. **Allgemeine Soundbibliothek (`blender-lib/sound_library.py`):**
+   - Getrennt von `produktion/ls-schalter-v4/sound_lib_wisonaut.py` (unverändert funktionsfähig).
+   - 16 lizenzfreie, 100 % prozedurale 48-kHz-Mono-Generatoren in 7 Kategorien: **Mechanik** (`mech_click`, `spring_release`, `gear_whir`), **Elektronik** (`relay_snap`, `hum_50hz`, `arc_crackle`), **Flüssigkeiten** (`water_flow`, `valve_hiss`), **Luft und Druck** (`air_whoosh_soft`, `pressure_release`), **Materialien** (`plastic_slide`, `metal_tap`), **Umgebung** (`room_tone_tech`, `room_tone_home`) und **Digitale Prozesse** (`ui_tick`, `data_pulse`), inkl. `mix_events()` mit Soft-Limiter und JSON-Manifest.
+5. **Unit- & Integrationstests (`blender-lib/test_phase02.py`):**
+   - **10/10 Tests PASS** (Positiv- und Negativfälle für Geometrie-QA, Overlay-Transparenz/Seitenverhältnis/Fehlerbehandlung und alle 7 Soundkategorien).
+6. **Drei kurze praktische Validierungs-Animationen (`/Volumes/T7/Technik-Ausgaben/phase02-validation/`):**
+   - `test1_kinematics_qa.mp4` (`540×960`, 30 fps, `2,00 s`, H.264/AAC): Helle Studio-Mechanik (Spule → Anker → Klinke → Kontaktarm) mit Live-`geometry_qa.py`-Auswertung (`closed`: `gap_x = 0.000`, `open`: `gap_x = 0.5983`).
+   - `test2_hybrid_blender_manim.mp4` (`540×960`, 30 fps, `2,00 s`, H.264/AAC): Blender-3D-Frames + transparentes Manim-CE-v0.22.1-Overlay (`50 Hz · Magnetfeld` + `Ankerkraft →`) über `compose.apply_overlays()` — visuell geprüft: gestochen scharf, **keine schwarzen Ränder**, sauber über der Spule platziert.
+   - `test3_world_b_schema.mp4` (`540×960`, 30 fps, `2,00 s`, H.264/AAC): Dieselbe Mechanik und Timeline in dunkler, stilisierter Schema-Welt (Cyan-Spule, Gold/Silber-Kontakte).
+   - **Vergleichstafel:** `phase02_comparison_sheet.jpg`.
+   - **Bekannte Grenzen:** (a) AABB-Prüfungen in `geometry_qa.py` sind bei gedrehten Bauteilen konservativ — im Live-Test meldete `latch_bar<->striker_plunger` eine minimale Eck-Überlappung (`0.0375` / `0.0399` vs. Toleranz `0.0300`), obwohl die Bauteile im gerenderten Bild sichtbar getrennt sind (künftige Erweiterung: optionale OBB/SAT-Prüfung); (b) Audio der Test-MP4s wurde technisch geprüft (`ffprobe`), nicht per Ohr abgehört.
+
+### Nächster Schritt
+
+- Freigabe von Phase 02 durch ChatGPT abwarten; danach **Phase 03** (erste abwechslungsreiche Stil-Prototypen außerhalb des LS-Schalter-Setups).
+
+---
+
+### Archiv: V4.3 – Professional Sound Design & Polish (22.12.2026)
+
 **22.12.2026 · Wisonaut V4.3 – Professional Sound Design & Polish abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `a999c0c` / V4.2 `4b4e1cf`). V3, V4.1, bestehende lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein Full-HD-Produktionsrender.
 
 ## Was in V4.3 umgesetzt und geprüft wurde

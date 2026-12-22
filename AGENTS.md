@@ -7,7 +7,7 @@ Kanal **„Wisonaut“**: Alltagstechnik, Mechanik, Elektrotechnik und Physik ei
 | Format | Größe | Art | Regeln |
 |---|---|---|---|
 | **Short** | 9:16, 1080×1920, 30 fps, Richtwert 60–90 s (nach Erklärqualität) | animierte Szene (oft 3D), Untertitel | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
-| **Langvideo** | 16:9, 1920×1080, 30 fps, Richtwert 5–10 Min. (nach Erklärqualität) | 100 % Pure-Code 3D-Animation (Blender 5.2 `blender-lib/` + `editorial_hud.py`, 0 Credits, **keine KI-Videos**) | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [PRODUKTION.md](PRODUKTION.md), [blender-lib/README.md](blender-lib/README.md) |
+| **Langvideo** | 16:9, 1920×1080, 30 fps, Richtwert 5–10 Min. (nach Erklärqualität) | 100 % Pure-Code Animation (Blender 5.2 `blender-lib/`, Manim, Remotion – Werkzeugwahl pro Szene, 0 Credits, **keine KI-Videos**) | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [PRODUKTION.md](PRODUKTION.md), [blender-lib/README.md](blender-lib/README.md) |
 
 Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Quellen pro Video in `quellen.md`.
 
@@ -46,7 +46,7 @@ Funktioniert für `shorts/…` und `videos/…`. `.wav`/`.mp4` kommen nicht ins 
 
 Plane reguläre Shorts nach Erklärqualität (Richtwert **60–90 Sekunden**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Miss die Laufzeit am erzeugten Sprechertext und gib jedem Bildwechsel einen sichtbaren Erklärungsschritt. Die 15–30-Sekunden-Clips sind Stiltests.
 
-Vorlagen: `shorts/2026-11-15_waermepumpe/` (3D, Nacht-Welt – **der Maßstab**), weitere in `shorts/`.
+Beispiele: `shorts/2026-11-15_waermepumpe/` (3D, Nacht-Welt – **ein Beispiel für dunkle Welten, kein pauschaler Maßstab**), weitere in `shorts/`. Die Bildwelt wird pro Thema und Szene individuell gewählt.
 
 ```
 shorts/<YYYY-MM-DD>_<thema>/
@@ -93,14 +93,14 @@ Ablauf:
 
 ## 3. Langvideo bauen (100 % Pure Code, 0 Credits – Wisonaut Pro-Standard)
 
-**Verbindliche Strategie (von Arman vorgegeben):** Alle neuen Wisonaut-Langvideos (Richtwert 5–10 Min., 16:9, `1920×1080`, **30 fps**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)) entstehen **ausschließlich lokal aus Code (0 Credits)** in **Blender 5.2 + Manim + `editorial_hud.py`** – **keine** KI-Videogeneratoren (kein Google Flow / Veo / Higgsfield) und keine statischen Bildfolgen für neue Videos!
+**Verbindliche Strategie (von Arman vorgegeben):** Alle neuen Wisonaut-Langvideos (Richtwert 5–10 Min., 16:9, `1920×1080`, **30 fps**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)) entstehen **ausschließlich lokal aus Code (0 Credits)** in **Blender 5.2, Manim und/oder Remotion** – **keine** KI-Videogeneratoren (kein Google Flow / Veo / Higgsfield) und keine statischen Bildfolgen für neue Videos!
 
-**Qualitäts-Pflichtbausteine für jedes neue 3D-Video (Shorts & Langvideos):**
-1. **`blender-lib/cad_parts.py`** statt primitiver `add_box`-Klötze: echte gefaste Sechskantschrauben + Unterlegscheiben, Gabelgelenke mit Splint, gefräste Trapez-/Profil-Meshes, konische Tellerfedern, Versteifungsrippen, Nadel-Funkenstreifen.
-2. **`blender-lib/pro_materials.py`** statt flachem `kit.make_mat`: Domain-Warped Procedural Cast Steel, anisotrop geschliffener Stahl, satiniertes Eloxal, Ambient-Occlusion-Fugenverdunklung (`ShaderNodeAmbientOcclusion`) & Blender-5.2-Cinema-Compositor (`enable_cinema_compositor` mit selektivem Funken-Glare + Objektiv-Vignette).
-3. **`blender-lib/keyframes.py` + `vfx_fx.py` + `characters.py` + `volumetrics.py` + `kinetic_subs.py`** statt starrer Python-Frame-Schleifen & Pop-Ins: **echte Blender-5.2-F-Curves** (`key_loc`, `animate_mechanical_snap`), **180°-Motion-Blur** (`enable_cinema_motion_blur`), **Shape-Key-Morphs** (`add_morph_lathe`, `key_morph`), **stilisierte 3D-Figuren** (`add_stylized_human`), **kontrollierte Volumen-Effekte** (`volumetrics.py`) und **fachlich motivierte Kamerawechsel** (`bind_camera_cut` nur bei neuem Erklärschritt/Bauteil – nicht nach starrem Timer).
+**Modulare Werkzeug-Bausteine (situativ pro Szene wählen – keine pauschale Pflicht für jedes 3D-Video):**
+1. **Geometrie & CAD (`blender-lib/cad_parts.py`, `Build123d`, `electro_parts.py`):** Wenn präzise Mechanik oder reale Baugruppen gefragt sind – echte gefaste Schrauben, Gabelgelenke, Profile, Federn, Rippen statt primitiver Klötze. Für stilisierte, organische oder abstrakte Welten sind freie Meshes, Geometry Nodes oder 2D-Animation oft die bessere Wahl.
+2. **Materialien & Licht (`blender-lib/pro_materials.py`, HDRI, Toon-/Studio-/Tageslicht):** Physikalisch plausible PBR-Materialien (Gussstahl, Eloxal, Kunststoff, AO, Compositor) für realistische Szenen; bewusste stilisierte oder reduzierte Shader für Miniatur-, Grafik- oder Erklärwelten.
+3. **Bewegung & Inszenierung (`blender-lib/keyframes.py`, `geometry_qa.py`, `vfx_fx.py`, `characters.py`, `volumetrics.py`):** Echte F-Curves, geprüfte Kinematik/Kontakte (`geometry_qa.py`), Shape-Key-Morphs, optionale Figuren, gezielte Volumen-Effekte und **situatives Motion Blur** (z. B. 180° bei schnellen Bewegungen, aus bei gestochen scharfen Technik-Makros/Grafiken) sowie fachlich motivierte Kamerawechsel (`bind_camera_cut`).
 4. **Dramaturgie-Struktur (für Shorts, Richtwert 60–90 s):** Einstieg mit beobachtbarer Alltagsfrage oder sichtbarem Auslösevorgang → Schritt-für-Schritt-Mechanismus (Ursache-Wirkung-Kette) → klares, sichtbares Aha-Finale. Keine pauschale Sekunden-Schablone; die Länge richtet sich nach Verständlichkeit. Kein 1:1-Klon eines einzelnen Kanals – eigener **Wisonaut-Signature-Look**!
-5. **Blender 5.2 EEVEE Raytracing (`use_raytracing = True`) oder Cycles Metal GPU** + `editorial_hud.py` (Swiss-Editorial `Helvetica Neue Medium/Light` in Sentence Case, hauchfeine 3D-getrackte Haarlinien, null Neon-Boxen).
+5. **Render-Engine & Overlays (`editorial_hud.py`, Manim, Remotion):** Blender 5.2 EEVEE Raytracing oder Cycles Metal GPU passend zur Szene. `editorial_hud.py` (Swiss-Editorial, 3D-getrackte Haarlinien) ist eine **optionale** Overlay-Methode – nicht verpflichtend, wenn transparente Manim-Overlays, direkte 3D-Hinweise oder reine Bildsprache klarer sind.
 
 *(Hinweis: Legacy-`Bildfolge`-Projekte wie `videos/2026-11-29_wie-funktioniert-gps/` bleiben aus Kompatibilitätsgründen im Repo und werden weiterhin von `npm test` geprüft.)*
 
