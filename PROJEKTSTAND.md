@@ -35,6 +35,36 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**22.12.2026 · Phase 02b – Korrekturen nach unabhängiger ChatGPT-Prüfung (Commit `d30b5ec`).** Bearbeitet auf `feat/wisonaut-quality-upgrade`. Kein Merge in `main`, keine vollständige Videoproduktion, keine LS-Schalter-Überarbeitung.
+
+### Behobene Gegenproben & Erweiterungen
+
+1. **`blender-lib/geometry_qa.py`:**
+   - **`check_contact_gap()`:** Prüft jetzt zusätzlich die Überdeckung auf beiden **Nebenachsen** (`contact_lateral_miss`). Bauteile mit `gap_x = 0.0`, aber Y-/Z-Versatz schlagen zuverlässig fehl.
+   - **`run_geometry_qa([])`:** Liefert ohne `allow_empty=True` jetzt **`FAIL` (`empty_scene`)** statt irreführendem `PASS`.
+   - **`motion_paths` in `run_geometry_qa()`:** Führt konfigurierte `check_motion_path_jumps()` direkt im zentralen Runner aus.
+   - **3D-OBB/SAT (`sat_obb_penetration`):** `extract_blender_parts()` liest jetzt evaluierte Welt-Ecken (`obb_corners`) und Achsen (`obb_axes`). Damit unterscheidet `check_no_penetration()` exakt zwischen **AABB-Fehlalarmen** bei gedrehten Bauteilen und **nachgewiesener 3D-Durchdringung** (`aabb_false_positives_cleared`).
+   - **Sequenzprüfung (`run_sequence_qa`):** Prüft komplette Frame-Sequenzen inkl. Bewegungstrajektorien statt nur einzelner Standbilder.
+   - **Live-Blender-Gegenprobe (`test1_kinematics_qa.py`, F1–F60):** `[geometry_qa] PASS (errors=0, warnings=0)`, **`aabb_false_positives_cleared: 31`** (alle 31 Eck-Fehlalarme der gedrehten Klinke mathematisch getrennt, ohne pauschale Ausnahme!).
+2. **`blender-lib/compose.py`:**
+   - **`resolve_overlay_local_index()`:** FPS-unabhängige Frame-Zuordnung für Overlays mit abweichender `source_fps` (z. B. 24/60 fps auf 30 fps Video).
+   - **`validate_compose_config()`:** Prüft jetzt auch Overlay-Konfigurationen (`dir`, `fit`, `blend`, `on_missing`, `opacity`, `source_fps`, `start_s < end_s`, `start_frame <= end_frame`).
+   - **`resolve_tracked_marker()`:** Kamerabezogene Marker-Nachführung als testbare Hilfsfunktion mit sicherem Clamping `[0..1]`.
+   - **Strict-Modus:** Fehlende Overlay-Frames lösen über `on_missing_default="error"` auch ohne explizites `on_missing` im Overlay-Dict `FileNotFoundError` aus.
+3. **Tests (`blender-lib/test_phase02.py`):** **18/18 PASS** (`0.040 s`) inkl. Tests für alle drei ChatGPT-Gegenproben, OBB/SAT, Sequenz-QA, Cross-FPS-Mapping, Config-Validierung, Strict-Modus, Tracking und **9:16 + 16:9**.
+4. **Bekannte Grenzen:**
+   - Für nicht-konvexe/gekrümmte Meshes ist OBB/SAT eine konservative Hüllprüfung (bei echten Konkavteilen wäre ein BVH/Trimesh-Abstandstest nötig).
+   - Ohne OBB-Daten fällt `check_no_penetration()` auf AABB zurück (`strict_aabb=True` als Fehler, `False` als Warnung `penetration_possible`).
+   - Audio der Phase-02-Vorschauen wurde technisch (`ffprobe`) geprüft, nicht manuell per Ohr abgehört.
+
+### Nächster Schritt
+
+- Freigabe für **Phase 03** (erste abwechslungsreiche Stil-Prototypen) abwarten.
+
+---
+
+### Archiv: Phase 02 – Flexible technische Animationsgrundlagen (22.12.2026)
+
 **22.12.2026 · Phase 02 – Flexible technische Animationsgrundlagen abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `ce7028d`). Kein Merge in `main`, keine bestehenden Videos oder lokalen `audio/`-Ordner verändert, kein vollständiges Video gerendert.
 
 ### Was in Phase 02 umgesetzt und geprüft wurde

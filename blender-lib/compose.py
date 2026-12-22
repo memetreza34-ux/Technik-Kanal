@@ -137,6 +137,30 @@ def resolve_overlay_window(ov_cfg: dict, fps: float, total_frames: int) -> tuple
     return s_f, e_f
 
 
+def resolve_overlay_local_index(ov_cfg: dict, frame_num: int, fps: float, total_frames: int) -> int | None:
+    """Löst das aktive Overlay-Frame FPS-unabhängig auf (unterstützt `source_fps` != Video-`fps`)."""
+    s_f, e_f = resolve_overlay_window(ov_cfg, fps, total_frames)
+    if not (s_f <= frame_num <= e_f):
+        return None
+    offset = int(ov_cfg.get("offset", 1))
+    src_fps = float(ov_cfg.get("source_fps", ov_cfg.get("fps", fps)))
+    if src_fps <= 0 or fps <= 0:
+        raise ValueError(f"Ungültige Overlay-FPS: source_fps={src_fps}, video_fps={fps}")
+    if abs(src_fps - fps) < 1e-6:
+        return frame_num - s_f + offset
+    elapsed_s = (frame_num - s_f) / float(fps)
+    return int(round(elapsed_s * src_fps)) + offset
+
+
+def resolve_tracked_marker(marker: dict, tracks: dict, frame_num: int) -> dict:
+    """Bindet eine kamerabezogene Beschriftung (Marker) an den 2D-Track des aktuellen Frames."""
+    tr_id = marker.get("track")
+    if tr_id and tr_id in tracks and str(frame_num) in tracks[tr_id]:
+        tdx, tdy = tracks[tr_id][str(frame_num)]
+        return {**marker, "dx": max(0.0, min(1.0, float(tdx))), "dy": max(0.0, min(1.0, float(tdy)))}
+    return marker
+
+
 def apply_overlays(
     frame_rgba: Image.Image,
     overlays: list[dict],
@@ -149,10 +173,9 @@ def apply_overlays(
     out = frame_rgba
     target_size = out.size
     for ov_cfg in overlays:
-        s_f, e_f = resolve_overlay_window(ov_cfg, fps, total_frames)
-        if not (s_f <= frame_num <= e_f):
+        local_idx = resolve_overlay_local_index(ov_cfg, frame_num, fps, total_frames)
+        if local_idx is None:
             continue
-        local_idx = frame_num - s_f + int(ov_cfg.get("offset", 1))
         ov_pattern = ov_cfg.get("pattern", "frame_{:04d}.png")
         ov_path = Path(ov_cfg["dir"]) / ov_pattern.format(local_idx)
         on_missing = str(ov_cfg.get("on_missing", on_missing_default))
@@ -417,6 +440,28 @@ def validate_compose_config(cfg: dict) -> list[str]:
     for idx, s in enumerate(cfg.get("sfx", [])):
         if not Path(s["path"]).exists():
             issues.append(f"SFX[{idx}] fehlt: {s['path']}")
+    valid_fits = {"contain", "cover", "stretch"}
+    valid_blends = {"alpha", "screen", "add"}
+    valid_missing = {"error", "warn", "skip"}
+    for idx, ov in enumerate(cfg.get("overlays", [])):
+        if not ov.get("dir"):
+            issues.append(f"Overlay[{idx}] fehlt Pflichtfeld 'dir'")
+        if ov.get("fit", "contain") not in valid_fits:
+            issues.append(f"Overlay[{idx}] hat ungültiges fit='{ov.get('fit')}'")
+        if ov.get("blend", "alpha") not in valid_blends:
+            issues.append(f"Overlay[{idx}] hat ungültiges blend='{ov.get('blend')}'")
+        if ov.get("on_missing", "warn") not in valid_missing:
+            issues.append(f"Overlay[{idx}] hat ungültiges on_missing='{ov.get('on_missing')}'")
+        opacity = float(ov.get("opacity", 1.0))
+        if not (0.0 <= opacity <= 1.0):
+            issues.append(f"Overlay[{idx}] opacity={opacity} außerhalb [0.0..1.0]")
+        src_fps = ov.get("source_fps", ov.get("fps"))
+        if src_fps is not None and float(src_fps) <= 0:
+            issues.append(f"Overlay[{idx}] hat ungültige source_fps={src_fps}")
+        if "start_s" in ov and "end_s" in ov and float(ov["start_s"]) >= float(ov["end_s"]):
+            issues.append(f"Overlay[{idx}] start_s={ov['start_s']} >= end_s={ov['end_s']}")
+        if "start_frame" in ov and "end_frame" in ov and int(ov["start_frame"]) > int(ov["end_frame"]):
+            issues.append(f"Overlay[{idx}] start_frame={ov['start_frame']} > end_frame={ov['end_frame']}")
     return issues
 
 
@@ -509,11 +554,7 @@ def main():
 
         for m in markers:
             if m["start"] <= t <= m["end"]:
-                m_use = m
-                tr_id = m.get("track")
-                if tr_id and tr_id in tracks and str(f) in tracks[tr_id]:
-                    tdx, tdy = tracks[tr_id][str(f)]
-                    m_use = {**m, "dx": tdx, "dy": tdy}
+                m_use = resolve_tracked_marker(m, tracks, f)
                 if style == "sothatshow":
                     draw_sth_callout(overlay, w, h, m_use, t, sth_lbl_font)
                 else:

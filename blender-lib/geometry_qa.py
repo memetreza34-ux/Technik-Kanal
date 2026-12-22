@@ -1,13 +1,14 @@
 """Wiederverwendbarer Geometrie- und Kinematik-Prüfer für Wisonaut (Blender + Pure-Python).
 
 Fängt typische CAD-/Animationsfehler zuverlässig ab:
+  - Leere Bauteil-Listen (kein irreführendes PASS bei fehlender Geometrie!)
   - Falsche Skalierung und Offsets (z. B. Build123d `.scale()` Top-Level-Location-Bug)
   - Bounding-Box-Ausreißer und Weltkoordinaten-Drift
   - Unangewendete/ungleichmäßige Eltern-Kind-Skalierungen
-  - Falsche Kontaktabstände / ungewollte Luftspalte
-  - Unbeabsichtigte Bauteil-Durchdringungen (mit konfigurierbaren Ausnahmen)
+  - Falsche Kontaktabstände **inkl. lateraler Flächen-Ausrichtung auf den Nebenachsen**
+  - Unbeabsichtigte Durchdringungen mit optionaler **3D-OBB/SAT-Prüfung** für gedrehte Bauteile
   - Kausale Bewegungsreihenfolgen (z. B. Antrieb < Klinke < Kontaktarm)
-  - Sprunghafte Bewegungspfade zwischen Frames
+  - Sprunghafte Bewegungspfade zwischen Frames (in `run_geometry_qa` und `run_sequence_qa`)
 
 Funktioniert sowohl direkt in Blender (`extract_blender_parts`) als auch mit
 reinen Python-Testfixtures (`PartBox`) ohne `bpy`-Abhängigkeit.
@@ -22,11 +23,40 @@ from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 Vec3 = Tuple[float, float, float]
 Axis = str  # "x", "y", "z"
 _AXIS_IDX = {"x": 0, "y": 1, "z": 2}
+_AXES = ("x", "y", "z")
+
+
+def _dot(a: Vec3, b: Vec3) -> float:
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+
+
+def _cross(a: Vec3, b: Vec3) -> Vec3:
+    return (
+        a[1] * b[2] - a[2] * b[1],
+        a[2] * b[0] - a[0] * b[2],
+        a[0] * b[1] - a[1] * b[0],
+    )
+
+
+def _norm(v: Vec3) -> float:
+    return (v[0] * v[0] + v[1] * v[1] + v[2] * v[2]) ** 0.5
+
+
+def _normalize_vec(v: Vec3) -> Optional[Vec3]:
+    n = _norm(v)
+    if n < 1e-8:
+        return None
+    return (v[0] / n, v[1] / n, v[2] / n)
 
 
 @dataclass
 class PartBox:
-    """Repräsentation einer evaluierten Bauteil-Bounding-Box in Weltkoordinaten."""
+    """Repräsentation einer evaluierten Bauteil-Bounding-Box in Weltkoordinaten.
+
+    Optional können `obb_corners` (8 Welt-Ecken) und `obb_axes` (3 normierte
+    Welt-Achsen der lokalen Orientierung) gesetzt werden, um gedrehte Bauteile
+    exakt per 3D-SAT (Separating Axis Theorem) gegen AABB-Fehlalarme zu prüfen.
+    """
 
     name: str
     min_xyz: Vec3
@@ -34,6 +64,8 @@ class PartBox:
     scale_xyz: Vec3 = (1.0, 1.0, 1.0)
     parent: Optional[str] = None
     metadata: Dict[str, object] = field(default_factory=dict)
+    obb_corners: Optional[Tuple[Vec3, ...]] = None
+    obb_axes: Optional[Tuple[Vec3, Vec3, Vec3]] = None
 
     @property
     def center(self) -> Vec3:
@@ -50,6 +82,10 @@ class PartBox:
             self.max_xyz[1] - self.min_xyz[1],
             self.max_xyz[2] - self.min_xyz[2],
         )
+
+    @property
+    def has_obb(self) -> bool:
+        return bool(self.obb_corners and len(self.obb_corners) >= 8 and self.obb_axes and len(self.obb_axes) == 3)
 
 
 @dataclass
@@ -124,7 +160,7 @@ def axis_gap_and_overlap(part_a: PartBox, part_b: PartBox, axis: Axis) -> float:
 
 
 def box_penetration_depth(part_a: PartBox, part_b: PartBox) -> float:
-    """Minimale Überlappungstiefe in 3D (0.0 wenn getrennt oder nur berührend)."""
+    """Minimale Überlappungstiefe zweier AABBs in 3D (0.0 wenn getrennt oder nur berührend)."""
     overlaps = []
     for i in range(3):
         ov = min(part_a.max_xyz[i], part_b.max_xyz[i]) - max(part_a.min_xyz[i], part_b.min_xyz[i])
@@ -132,6 +168,41 @@ def box_penetration_depth(part_a: PartBox, part_b: PartBox) -> float:
             return 0.0
         overlaps.append(ov)
     return min(overlaps)
+
+
+def sat_obb_penetration(part_a: PartBox, part_b: PartBox) -> Optional[float]:
+    """Exakte 3D-SAT-Überlappungstiefe zweier orientierter Bounding-Boxes (OBB).
+
+    Liefert `None`, wenn mindestens einem Bauteil OBB-Daten fehlen, `0.0` bei
+    nachgewiesener Trennung (mindestens eine Trennachse) oder die minimale
+    Eindringtiefe (> 0.0) bei nachgewiesener Durchdringung.
+    """
+    if not (part_a.has_obb and part_b.has_obb):
+        return None
+    assert part_a.obb_corners is not None and part_b.obb_corners is not None
+    assert part_a.obb_axes is not None and part_b.obb_axes is not None
+
+    axes: List[Vec3] = []
+    for ax in list(part_a.obb_axes) + list(part_b.obb_axes):
+        n = _normalize_vec(ax)
+        if n is not None:
+            axes.append(n)
+    for aa in part_a.obb_axes:
+        for ba in part_b.obb_axes:
+            c = _normalize_vec(_cross(aa, ba))
+            if c is not None:
+                axes.append(c)
+
+    min_overlap: Optional[float] = None
+    for axis in axes:
+        proj_a = [_dot(p, axis) for p in part_a.obb_corners]
+        proj_b = [_dot(p, axis) for p in part_b.obb_corners]
+        ov = min(max(proj_a), max(proj_b)) - max(min(proj_a), min(proj_b))
+        if ov <= 0.0:
+            return 0.0
+        if min_overlap is None or ov < min_overlap:
+            min_overlap = ov
+    return float(min_overlap or 0.0)
 
 
 def check_bbox_outliers(
@@ -175,7 +246,7 @@ def check_bbox_outliers(
             )
         if expected_bounds is not None:
             bmin, bmax = expected_bounds
-            for idx, ax in enumerate(("x", "y", "z")):
+            for idx, ax in enumerate(_AXES):
                 if p.min_xyz[idx] < bmin[idx] or p.max_xyz[idx] > bmax[idx]:
                     issues.append(
                         QAIssue(
@@ -251,25 +322,48 @@ def check_contact_gap(
     axis: Axis = "x",
     target_gap: float = 0.0,
     tol: float = 0.15,
+    lateral_tol: float = 0.0,
+    check_lateral_alignment: bool = True,
 ) -> Tuple[float, List[QAIssue]]:
-    """Prüft einen erwarteten Kontaktabstand (z. B. geschlossener Schalterkontakt = 0.0 mm)."""
-    gap = axis_gap_and_overlap(part_a, part_b, axis)
+    """Prüft einen erwarteten Kontaktabstand auf `axis` **sowie** die Überdeckung der Nebenachsen."""
+    ax_low = axis.lower()
+    gap = axis_gap_and_overlap(part_a, part_b, ax_low)
     err = abs(gap - target_gap)
     issues: List[QAIssue] = []
+    pair_name = f"{part_a.name}<->{part_b.name}"
     if err > tol:
         issues.append(
             QAIssue(
                 check="contact_gap",
                 severity="error",
-                part=f"{part_a.name}<->{part_b.name}",
+                part=pair_name,
                 message=(
-                    f"Kontaktabstand auf {axis.upper()} ist {gap:.4f} "
+                    f"Kontaktabstand auf {ax_low.upper()} ist {gap:.4f} "
                     f"(Ziel {target_gap:.4f} ± {tol:.4f})"
                 ),
                 value=round(gap, 4),
                 threshold=tol,
             )
         )
+    if check_lateral_alignment:
+        for other in _AXES:
+            if other == ax_low:
+                continue
+            lat_gap = axis_gap_and_overlap(part_a, part_b, other)
+            if lat_gap > lateral_tol:
+                issues.append(
+                    QAIssue(
+                        check="contact_lateral_miss",
+                        severity="error",
+                        part=pair_name,
+                        message=(
+                            f"Kontaktflächen verfehlen sich auf Nebenachse {other.upper()} "
+                            f"um {lat_gap:.4f} (Toleranz {lateral_tol:.4f})"
+                        ),
+                        value=round(lat_gap, 4),
+                        threshold=lateral_tol,
+                    )
+                )
     return gap, issues
 
 
@@ -278,30 +372,57 @@ def check_no_penetration(
     tol: float = 0.05,
     allow_overlap_pairs: Iterable[Tuple[str, str]] = (),
     ignore_parts: Iterable[str] = (),
-) -> List[QAIssue]:
-    """Prüft paarweise auf unbeabsichtigte 3D-Durchdringungen."""
+    use_obb: bool = True,
+    strict_aabb: bool = True,
+) -> Tuple[List[QAIssue], int]:
+    """Prüft paarweise auf unbeabsichtigte 3D-Durchdringungen.
+
+    Liefert `(issues, aabb_false_positives_cleared)`.
+    Mit `use_obb=True` wird bei AABB-Treffern (z. B. gedrehte Klinken) per 3D-SAT
+    zwischen möglicher AABB-Überschneidung und nachgewiesener Durchdringung unterschieden.
+    """
     ignored = set(ignore_parts)
     allowed = {_norm_pair(a, b) for a, b in allow_overlap_pairs}
     active = [p for p in parts if p.name not in ignored]
     issues: List[QAIssue] = []
+    cleared = 0
     for i in range(len(active)):
         for j in range(i + 1, len(active)):
             pa, pb = active[i], active[j]
             if _norm_pair(pa.name, pb.name) in allowed:
                 continue
-            depth = box_penetration_depth(pa, pb)
-            if depth > tol:
-                issues.append(
-                    QAIssue(
-                        check="penetration",
-                        severity="error",
-                        part=f"{pa.name}<->{pb.name}",
-                        message=f"Unbeabsichtigte Durchdringung um {depth:.4f} (Toleranz {tol:.4f})",
-                        value=round(depth, 4),
-                        threshold=tol,
+            aabb_depth = box_penetration_depth(pa, pb)
+            if aabb_depth <= tol:
+                continue
+            if use_obb and pa.has_obb and pb.has_obb:
+                obb_depth = sat_obb_penetration(pa, pb)
+                if obb_depth is not None and obb_depth <= tol:
+                    cleared += 1
+                    continue
+                if obb_depth is not None:
+                    issues.append(
+                        QAIssue(
+                            check="penetration",
+                            severity="error",
+                            part=f"{pa.name}<->{pb.name}",
+                            message=f"Nachgewiesene OBB/SAT-Durchdringung um {obb_depth:.4f} (Toleranz {tol:.4f})",
+                            value=round(obb_depth, 4),
+                            threshold=tol,
+                        )
                     )
+                    continue
+            sev = "error" if strict_aabb else "warning"
+            issues.append(
+                QAIssue(
+                    check="penetration" if strict_aabb else "penetration_possible",
+                    severity=sev,
+                    part=f"{pa.name}<->{pb.name}",
+                    message=f"Unbeabsichtigte AABB-Durchdringung um {aabb_depth:.4f} (Toleranz {tol:.4f})",
+                    value=round(aabb_depth, 4),
+                    threshold=tol,
                 )
-    return issues
+            )
+    return issues, cleared
 
 
 def check_causal_sequence(
@@ -376,7 +497,7 @@ def extract_blender_parts(
     depsgraph=None,
     scale_factor: float = 1.0,
 ) -> List[PartBox]:
-    """Liest evaluierte Welt-Bounding-Boxes und Skalierungen direkt aus Blender (`bpy`)."""
+    """Liest evaluierte Welt-AABBs **und** OBB-Ecken/Achsen direkt aus Blender (`bpy`)."""
     import bpy  # type: ignore
     from mathutils import Vector  # type: ignore
 
@@ -390,10 +511,22 @@ def extract_blender_parts(
         if name_filter is not None and obj.name not in name_filter:
             continue
         ev = obj.evaluated_get(depsgraph)
-        corners = [ev.matrix_world @ Vector(c) for c in ev.bound_box]
-        xs = [c.x * scale_factor for c in corners]
-        ys = [c.y * scale_factor for c in corners]
-        zs = [c.z * scale_factor for c in corners]
+        corners_v = [ev.matrix_world @ Vector(c) for c in ev.bound_box]
+        xs = [c.x * scale_factor for c in corners_v]
+        ys = [c.y * scale_factor for c in corners_v]
+        zs = [c.z * scale_factor for c in corners_v]
+        obb_corners = tuple(
+            (float(c.x * scale_factor), float(c.y * scale_factor), float(c.z * scale_factor))
+            for c in corners_v
+        )
+        m3 = ev.matrix_world.to_3x3()
+        raw_axes = []
+        for col_idx in range(3):
+            col = m3.col[col_idx]
+            n = _normalize_vec((float(col.x), float(col.y), float(col.z)))
+            if n is not None:
+                raw_axes.append(n)
+        obb_axes = tuple(raw_axes) if len(raw_axes) == 3 else None
         ws = ev.matrix_world.to_scale()
         parts.append(
             PartBox(
@@ -402,6 +535,8 @@ def extract_blender_parts(
                 max_xyz=(max(xs), max(ys), max(zs)),
                 scale_xyz=(float(ws.x), float(ws.y), float(ws.z)),
                 parent=obj.parent.name if obj.parent else None,
+                obb_corners=obb_corners,
+                obb_axes=obb_axes,  # type: ignore[arg-type]
             )
         )
     return parts
@@ -412,6 +547,17 @@ def run_geometry_qa(parts: Sequence[PartBox], config: Optional[Dict[str, object]
     cfg = config or {}
     report = QAReport()
     report.metrics["part_count"] = len(parts)
+    if not parts and not bool(cfg.get("allow_empty", False)):
+        report.issues.append(
+            QAIssue(
+                check="empty_scene",
+                severity="error",
+                part="*",
+                message="Keine Bauteile zur Prüfung übergeben – leere Prüfung liefert kein PASS",
+            )
+        )
+        return report
+
     by_name = {p.name: p for p in parts}
 
     report.issues.extend(
@@ -432,14 +578,17 @@ def run_geometry_qa(parts: Sequence[PartBox], config: Optional[Dict[str, object]
             ignore_parts=cfg.get("ignore_parts", ()),  # type: ignore[arg-type]
         )
     )
-    report.issues.extend(
-        check_no_penetration(
-            parts,
-            tol=float(cfg.get("penetration_tol", 0.05)),
-            allow_overlap_pairs=cfg.get("allow_overlap_pairs", ()),  # type: ignore[arg-type]
-            ignore_parts=cfg.get("ignore_parts", ()),  # type: ignore[arg-type]
-        )
+    pen_issues, cleared_fp = check_no_penetration(
+        parts,
+        tol=float(cfg.get("penetration_tol", 0.05)),
+        allow_overlap_pairs=cfg.get("allow_overlap_pairs", ()),  # type: ignore[arg-type]
+        ignore_parts=cfg.get("ignore_parts", ()),  # type: ignore[arg-type]
+        use_obb=bool(cfg.get("use_obb", True)),
+        strict_aabb=bool(cfg.get("strict_aabb", True)),
     )
+    report.issues.extend(pen_issues)
+    report.metrics["aabb_false_positives_cleared"] = cleared_fp
+
     for spec in cfg.get("contacts", ()):  # type: ignore[union-attr]
         a_name, b_name = spec["a"], spec["b"]
         if a_name in by_name and b_name in by_name:
@@ -449,6 +598,8 @@ def run_geometry_qa(parts: Sequence[PartBox], config: Optional[Dict[str, object]
                 axis=spec.get("axis", "x"),
                 target_gap=float(spec.get("target_gap", 0.0)),
                 tol=float(spec.get("tol", 0.15)),
+                lateral_tol=float(spec.get("lateral_tol", 0.0)),
+                check_lateral_alignment=bool(spec.get("check_lateral_alignment", True)),
             )
             report.metrics[f"gap:{a_name}<->{b_name}:{spec.get('axis', 'x')}"] = round(gap, 4)
             report.issues.extend(c_issues)
@@ -469,4 +620,82 @@ def run_geometry_qa(parts: Sequence[PartBox], config: Optional[Dict[str, object]
                 min_gap_frames=int(cfg.get("min_gap_frames", 1)),
             )
         )
+    # Konfigurierbare Bewegungspfadprüfungen direkt im zentralen Runner
+    motion_cfg = cfg.get("motion_paths") or {}
+    for part_name, spec in motion_cfg.items():  # type: ignore[union-attr]
+        positions = spec.get("positions", {})
+        if not positions:
+            report.issues.append(
+                QAIssue(
+                    check="motion_jump",
+                    severity="error",
+                    part=str(part_name),
+                    message="Bewegungspfad enthält keine Positionsdaten",
+                )
+            )
+            continue
+        report.issues.extend(
+            check_motion_path_jumps(
+                part_name=str(part_name),
+                positions_by_frame={int(k): tuple(v) for k, v in positions.items()},  # type: ignore[misc]
+                max_step=float(spec.get("max_step", 1.0)),
+                ignore_frames=spec.get("ignore_frames", ()),
+            )
+        )
+    return report
+
+
+def run_sequence_qa(
+    frames_parts: Dict[int, Sequence[PartBox]],
+    config: Optional[Dict[str, object]] = None,
+    max_step_per_frame: Optional[float] = None,
+) -> QAReport:
+    """Prüft eine ganze Frame-Sequenz (nicht nur einzelne Standbilder!) inkl. Trajektorien."""
+    cfg = dict(config or {})
+    report = QAReport()
+    if not frames_parts:
+        report.issues.append(
+            QAIssue(
+                check="empty_sequence",
+                severity="error",
+                part="*",
+                message="Keine Frames zur Sequenzprüfung übergeben",
+            )
+        )
+        return report
+
+    sorted_frames = sorted(frames_parts.keys())
+    report.metrics["frame_count"] = len(sorted_frames)
+    report.metrics["frame_range"] = [sorted_frames[0], sorted_frames[-1]]
+    trajectories: Dict[str, Dict[int, Vec3]] = {}
+    total_cleared = 0
+
+    for f_num in sorted_frames:
+        parts = frames_parts[f_num]
+        for p in parts:
+            trajectories.setdefault(p.name, {})[f_num] = p.center
+        frame_cfg = dict(cfg)
+        frame_cfg.pop("motion_paths", None)
+        if f_num != sorted_frames[0]:
+            frame_cfg.pop("contacts", None)
+        f_rep = run_geometry_qa(parts, frame_cfg)
+        total_cleared += int(f_rep.metrics.get("aabb_false_positives_cleared", 0))
+        for iss in f_rep.issues:
+            report.issues.append(
+                QAIssue(
+                    check=iss.check,
+                    severity=iss.severity,
+                    part=f"F{f_num}:{iss.part}",
+                    message=iss.message,
+                    value=iss.value,
+                    threshold=iss.threshold,
+                )
+            )
+
+    report.metrics["aabb_false_positives_cleared"] = total_cleared
+    if max_step_per_frame is not None:
+        for p_name, pos_map in trajectories.items():
+            report.issues.extend(
+                check_motion_path_jumps(p_name, pos_map, max_step=float(max_step_per_frame))
+            )
     return report
