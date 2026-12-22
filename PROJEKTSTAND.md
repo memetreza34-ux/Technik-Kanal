@@ -1,5 +1,15 @@
 # Wisonaut – Übergabe zum LS-Schalter
 
+## Kanalziel laut Arman · 22.12.2026
+
+Wisonaut erklärt Technik auf Deutsch so einfach und präzise, dass Zuschauer den Vorgang anschließend selbst erklären können. Shorts dauern in der Regel 60–90 Sekunden, YouTube-Langvideos 5–10 Minuten. Die zehn Sekunden zum LS-Schalter sind ein Szenentest.
+
+Vor dem Skript eine konkrete Zuschauerfrage und die Antwort in einem Satz formulieren. Jede Szene soll einen Teil der Antwort sichtbar machen. Je nach Thema zwischen Alltagswelt, Schnittmodell, Makroaufnahme und vereinfachter Animation wechseln. Erfolgreiche Technikvideos auf Instagram, TikTok und YouTube auf Einstieg, Bildführung, Tempo und Auflösung untersuchen. Für Wisonaut eigene Texte, Motive und Inszenierungen entwickeln.
+
+Reichweite, echte Kommentare und langfristige Einnahmen sind Ziele. Nach Veröffentlichung Zuschauerbindung, Absprünge und Rückfragen auswerten. Fachliche Genauigkeit hat Vorrang. Beim LS-Schalter die Vorschauen auch danach beurteilen, ob Laien erkennen, warum beim Öffnen noch ein Lichtbogen entsteht und wie er erlischt.
+
+## Aktueller Produktionsstand
+
 **22.12.2026 · Wisonaut V4.3 – Professional Sound Design & Polish abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `a999c0c` / V4.2 `4b4e1cf`). V3, V4.1, bestehende lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein Full-HD-Produktionsrender.
 
 ## Was in V4.3 umgesetzt und geprüft wurde

@@ -16,8 +16,8 @@
 
 | Format | Auflösung | FPS | Richtwert-Laufzeit | Grundprinzip |
 |---|---|---|---|---|
-| **Short (9:16)** | `1080 × 1920` | **30 fps** | **45–75 s** (Kurz-Stiltests: 15–30 s) | Eine Alltagsfrage, eine klare Ursache-Wirkung-Kette, ein sichtbares Aha-Finale. |
-| **Langvideo (16:9)** | `1920 × 1080` | **30 fps** | **6–10 Min.** (Pilotsequenz: 2–3 Min.) | Mehr-Kapitel-Dramaturgie mit echter technischer Tiefe – keine aneinandergereihten Shorts. |
+| **Short (9:16)** | `1080 × 1920` | **30 fps** | **60–90 s** (Kurz-Stiltests: 15–30 s) | Eine Alltagsfrage, eine klare Ursache-Wirkung-Kette, ein sichtbares Aha-Finale. |
+| **Langvideo (16:9)** | `1920 × 1080` | **30 fps** | **5–10 Min.** (Pilotsequenz: 2–3 Min.) | Mehr-Kapitel-Dramaturgie mit echter technischer Tiefe – keine aneinandergereihten Shorts. |
 
 - **Qualität vor Stoppuhr:** Die konkrete Dauer richtet sich nach der **Erklärqualität und dem Thema**, nicht nach einer starren Sekundenzahl.
 - **Einheitliche 30 FPS** für beide Formate (kompatibel mit `scripts/verify-render.mjs`, `compose.py` und Remotion).

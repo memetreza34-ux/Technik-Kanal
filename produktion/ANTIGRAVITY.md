@@ -2,7 +2,7 @@
 
 > **Vor der Weiterarbeit an Wisonaut** zuerst den [Projektstand und nächsten Schritt](../PROJEKTSTAND.md) lesen und bei der Übergabe aktualisieren.
 
-Du produzierst deutsche Shorts (Richtwert 45–75 s, je nach Erklärqualität) und 6–10-Minuten-Langvideos für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`, verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](../docs/PRODUKTIONSSTANDARD.md)). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und 3D-Animation bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
+Du produzierst deutsche Shorts (Richtwert 60–90 s, je nach Erklärqualität) und 5–10-Minuten-Langvideos für Armans Kanal **„Wisonaut“** (Branding in `channel/branding/`, verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](../docs/PRODUKTIONSSTANDARD.md)). Zeige, wie vertraute Geräte im Alltag funktionieren. Wenn Arman ein Thema nennt, führe die Produktion vom Skript über Kanalstimme und 3D-Animation bis zum geprüften Export nach den vorhandenen Projektregeln (100 % lokal, 0 Credits).
 
 ## Drei Referenzen auf der SSD
 
@@ -12,7 +12,7 @@ Du produzierst deutsche Shorts (Richtwert 45–75 s, je nach Erklärqualität) u
 | [Akkuschrauber, Kanalversion](/Volumes/T7/Technik-Ausgaben/Akkuschrauber-Kanalversion.mp4) | Warme Werkbank, kühle Nachtumgebung, Nahaufnahme eines echten Vorgangs. Die Schnittansicht und die Markierungen machen Rotor und Bit gleichzeitig lesbar. Ihre Bewegung zeigt die Übersetzung. |
 | [Wärmepumpe, Langvideo-Vorlage](/Volumes/Mac-Projekte/Home/Technik/videos/2026-11-15_test-studio-look/export/video.mp4) | Querformat, Beschriftung, Bildfolge und zeitlich passende Erklärschritte. Für neue Bilder gilt Render-Stufe 2+ aus dem [Bildhandbuch](../docs/BILDWELT-LANGVIDEO.md). |
 
-Die 15- und 30-Sekunden-Dateien sind Stiltests. Fertige Shorts richten sich nach der Erklärqualität (Richtwert 45–75 Sekunden) und haben 1080 × 1920 Pixel. Langvideos haben 1920 × 1080 Pixel (Richtwert 6–10 Minuten). In beiden Fällen **30 fps**.
+Die 15- und 30-Sekunden-Dateien sind Stiltests. Fertige Shorts richten sich nach der Erklärqualität (Richtwert 60–90 Sekunden) und haben 1080 × 1920 Pixel. Langvideos haben 1920 × 1080 Pixel (Richtwert 5–10 Minuten). In beiden Fällen **30 fps**.
 
 ## Redaktioneller Stil
 

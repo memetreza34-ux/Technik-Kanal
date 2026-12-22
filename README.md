@@ -7,7 +7,7 @@ Dieses Repository enthält **Shorts im 9:16-Hochformat** (`blender-lib/` + Manim
 ## Produktionsformat
 - Full HD: **1920 × 1080**, **30 FPS**
 - Deutschsprachige Technik-Erklärvideos (nicht nur Elektrotechnik)
-- Als Einstieg meist **6–10 Minuten**, abhängig von Thema und Erklärqualität (verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md))
+- Als Einstieg meist **5–10 Minuten**, abhängig von Thema und Erklärqualität (verbindlicher Gesamtstandard: [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md))
 - Erstes Videobild: echter Inhalt statt Cover oder Intro
 - Fachlich präzise Schaubilder, Infografiken, Geräte, Schnittdarstellungen und punktuelle Prozessanimationen
 - Skript, Bildaussage und Sprache müssen exakt zusammenpassen
@@ -53,8 +53,8 @@ Die Renderprüfung kontrolliert Bildformat, Bildrate, Laufzeit und Audiospur. Vo
 
 Die früheren Dateien bleiben über den Git-Verlauf vor der YouTube-Umstellung wiederherstellbar.
 
-## Shorts (9:16, Richtwert 45–75 s)
-Reguläre Shorts richten sich nach der Erklärqualität (Richtwert **45–75 Sekunden**; siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Kürzere Clips dienen als ausdrücklich gewünschte Produktions- oder Stiltests.
+## Shorts (9:16, Richtwert 60–90 s)
+Reguläre Shorts richten sich nach der Erklärqualität (Richtwert **60–90 Sekunden**; siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Kürzere Clips dienen als ausdrücklich gewünschte Produktions- oder Stiltests.
 
 Jeder Short ist **individuell** und nutzt die beste Methode fürs Thema:
 - **Blender 3D (`kit.py` + `compose.py --hw`)** auf `/Volumes/T7/Technik-Ausgaben/blender-lib/` für neue 3D-Schnittansichten und echte Geräte in dunkler/gedimmter Umgebung (`night_industry` / gedimmter Raum).

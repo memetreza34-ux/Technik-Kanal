@@ -6,8 +6,8 @@ Kanal **„Wisonaut“**: Alltagstechnik, Mechanik, Elektrotechnik und Physik ei
 
 | Format | Größe | Art | Regeln |
 |---|---|---|---|
-| **Short** | 9:16, 1080×1920, 30 fps, Richtwert 45–75 s (nach Erklärqualität) | animierte Szene (oft 3D), Untertitel | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
-| **Langvideo** | 16:9, 1920×1080, 30 fps, Richtwert 6–10 Min. (nach Erklärqualität) | 100 % Pure-Code 3D-Animation (Blender 5.2 `blender-lib/` + `editorial_hud.py`, 0 Credits, **keine KI-Videos**) | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [PRODUKTION.md](PRODUKTION.md), [blender-lib/README.md](blender-lib/README.md) |
+| **Short** | 9:16, 1080×1920, 30 fps, Richtwert 60–90 s (nach Erklärqualität) | animierte Szene (oft 3D), Untertitel | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [CLAUDE.md](CLAUDE.md), [docs/RAHMEN.md](docs/RAHMEN.md) |
+| **Langvideo** | 16:9, 1920×1080, 30 fps, Richtwert 5–10 Min. (nach Erklärqualität) | 100 % Pure-Code 3D-Animation (Blender 5.2 `blender-lib/` + `editorial_hud.py`, 0 Credits, **keine KI-Videos**) | [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md), [PRODUKTION.md](PRODUKTION.md), [blender-lib/README.md](blender-lib/README.md) |
 
 Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Quellen pro Video in `quellen.md`.
 
@@ -44,7 +44,7 @@ Funktioniert für `shorts/…` und `videos/…`. `.wav`/`.mp4` kommen nicht ins 
 
 ## 2. Short bauen
 
-Plane reguläre Shorts nach Erklärqualität (Richtwert **45–75 Sekunden**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Miss die Laufzeit am erzeugten Sprechertext und gib jedem Bildwechsel einen sichtbaren Erklärungsschritt. Die 15–30-Sekunden-Clips sind Stiltests.
+Plane reguläre Shorts nach Erklärqualität (Richtwert **60–90 Sekunden**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)). Miss die Laufzeit am erzeugten Sprechertext und gib jedem Bildwechsel einen sichtbaren Erklärungsschritt. Die 15–30-Sekunden-Clips sind Stiltests.
 
 Vorlagen: `shorts/2026-11-15_waermepumpe/` (3D, Nacht-Welt – **der Maßstab**), weitere in `shorts/`.
 
@@ -94,13 +94,13 @@ Ablauf:
 
 ## 3. Langvideo bauen (100 % Pure Code, 0 Credits – Wisonaut Pro-Standard)
 
-**Verbindliche Strategie (von Arman vorgegeben):** Alle neuen Wisonaut-Langvideos (Richtwert 6–10 Min., 16:9, `1920×1080`, **30 fps**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)) entstehen **ausschließlich lokal aus Code (0 Credits)** in **Blender 5.2 + Manim + `editorial_hud.py`** – **keine** KI-Videogeneratoren (kein Google Flow / Veo / Higgsfield) und keine statischen Bildfolgen für neue Videos!
+**Verbindliche Strategie (von Arman vorgegeben):** Alle neuen Wisonaut-Langvideos (Richtwert 5–10 Min., 16:9, `1920×1080`, **30 fps**, siehe [docs/PRODUKTIONSSTANDARD.md](docs/PRODUKTIONSSTANDARD.md)) entstehen **ausschließlich lokal aus Code (0 Credits)** in **Blender 5.2 + Manim + `editorial_hud.py`** – **keine** KI-Videogeneratoren (kein Google Flow / Veo / Higgsfield) und keine statischen Bildfolgen für neue Videos!
 
 **Qualitäts-Pflichtbausteine für jedes neue 3D-Video (Shorts & Langvideos):**
 1. **`blender-lib/cad_parts.py`** statt primitiver `add_box`-Klötze: echte gefaste Sechskantschrauben + Unterlegscheiben, Gabelgelenke mit Splint, gefräste Trapez-/Profil-Meshes, konische Tellerfedern, Versteifungsrippen, Nadel-Funkenstreifen.
 2. **`blender-lib/pro_materials.py`** statt flachem `kit.make_mat`: Domain-Warped Procedural Cast Steel, anisotrop geschliffener Stahl, satiniertes Eloxal, Ambient-Occlusion-Fugenverdunklung (`ShaderNodeAmbientOcclusion`) & Blender-5.2-Cinema-Compositor (`enable_cinema_compositor` mit selektivem Funken-Glare + Objektiv-Vignette).
 3. **`blender-lib/keyframes.py` + `vfx_fx.py` + `characters.py` + `volumetrics.py` + `kinetic_subs.py`** statt starrer Python-Frame-Schleifen & Pop-Ins: **echte Blender-5.2-F-Curves** (`key_loc`, `animate_mechanical_snap`), **180°-Motion-Blur** (`enable_cinema_motion_blur`), **Shape-Key-Morphs** (`add_morph_lathe`, `key_morph`), **stilisierte 3D-Figuren** (`add_stylized_human`), **kontrollierte Volumen-Effekte** (`volumetrics.py`) und **fachlich motivierte Kamerawechsel** (`bind_camera_cut` nur bei neuem Erklärschritt/Bauteil – nicht nach starrem Timer).
-4. **Dramaturgie-Struktur (für Shorts, Richtwert 45–75 s):** Einstieg mit beobachtbarer Alltagsfrage oder sichtbarem Auslösevorgang → Schritt-für-Schritt-Mechanismus (Ursache-Wirkung-Kette) → klares, sichtbares Aha-Finale. Keine pauschale Sekunden-Schablone; die Länge richtet sich nach Verständlichkeit. Kein 1:1-Klon eines einzelnen Kanals – eigener **Wisonaut-Signature-Look**!
+4. **Dramaturgie-Struktur (für Shorts, Richtwert 60–90 s):** Einstieg mit beobachtbarer Alltagsfrage oder sichtbarem Auslösevorgang → Schritt-für-Schritt-Mechanismus (Ursache-Wirkung-Kette) → klares, sichtbares Aha-Finale. Keine pauschale Sekunden-Schablone; die Länge richtet sich nach Verständlichkeit. Kein 1:1-Klon eines einzelnen Kanals – eigener **Wisonaut-Signature-Look**!
 5. **Blender 5.2 EEVEE Raytracing (`use_raytracing = True`) oder Cycles Metal GPU** + `editorial_hud.py` (Swiss-Editorial `Helvetica Neue Medium/Light` in Sentence Case, hauchfeine 3D-getrackte Haarlinien, null Neon-Boxen).
 
 *(Hinweis: Legacy-`Bildfolge`-Projekte wie `videos/2026-11-29_wie-funktioniert-gps/` bleiben aus Kompatibilitätsgründen im Repo und werden weiterhin von `npm test` geprüft.)*
