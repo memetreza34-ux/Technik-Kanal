@@ -1,40 +1,33 @@
 # Wisonaut – Übergabe zum LS-Schalter
 
-**22.12.2026 · Wisonaut V4.2 – Cinematic Camera & Editing abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `8ec8e94` / V4.1 `d507de9`). V3, bestehende V4-Stills, lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein finaler Produktionsrender.
+**22.12.2026 · Wisonaut V4.3 – Professional Sound Design & Polish abgeschlossen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `a999c0c` / V4.2 `4b4e1cf`). V3, V4.1, bestehende lokale Audioordner und `main` blieben unverändert. Kein Merge in `main`, kein Full-HD-Produktionsrender.
 
-## Was in V4.2 umgesetzt und geprüft wurde
+## Was in V4.3 umgesetzt und geprüft wurde
 
-1. **Überlast-Lichtbogen-Fix (`produktion/ls-schalter-v4/v41_mechanics_and_motion.py`):**
-   - `climb_u` sauber getrennt: bei `scenario="overload"` gilt `climb_u = 0.0`, das kurze Abreiß-Nachglühen bleibt im Kontaktspalt statt in die Löschbleche zu wandern.
-   - `_vtx_bounds_mm()` um `CURVE`-Objekte erweitert; Regressionstest `--mode verify` prüft nun zusätzlich F52–F63 bei Überlast (`Xmin >= -10,5 mm`, `Zmin >= -16,5 mm`) → **`V41_REGRESSION_ALL_PASS`**.
-2. **Vergleichstafel-Beschriftung korrigiert:** `comparison/Wisonaut_LS_V3_vs_V41_Vergleich.jpg` ohne doppelte Präfixe und ohne Textüberlappung in Zeile 2.
-3. **Zusammenhängende 10-s-Kameravorschau (`produktion/ls-schalter-v4/v42_cinematic_preview.py`):**
-   - Nur Kurzschluss-Szenario, **300 Frames @ 30 FPS**, **9:16 (`432×768`)**, ohne Stimme, Musik und Untertitel (`motion_blur = False` gegen Blur-Ghosting über Schnitte).
-   - **Globale Mechanikzeit über alle 7 Einstellungen** (kein Reset an Schnitten; Bimetall kalt & gerade).
-   - 7 Shots: `S1 Sicherungskasten (38 mm)` → `S2 Freilegung (50 mm)` → `S3 Spule/Focus Pull (80 mm, f/3.2)` → `S4 Entriegelung Match Cut (76 mm, f/4.0)` → `S5 Kontakttrennung Makro (88 mm, f/4.5)` → `S6 Löschkammer (78 mm, f/5.0)` → `S7 Abschluss Offen (54 mm, f/8.0)`.
-   - `arm_deg` von `22°` auf `18°` reduziert → sauberer Luftspalt über dem obersten Deion-Blech.
-   - **Alle 6 Schnittübergänge** (`F39/40`, `F78/79`, `F120/121`, `F159/160`, `F210/211`, `F264/265`) und alle 7 Shots bildweise auf T7 geprüft.
+1. **Gezielte visuelle Prüfung & Lichtbogen-Fade-Fix (`produktion/ls-schalter-v4/v42_cinematic_preview.py`):**
+   - `F158–F162` (`v43_polish/qa_f158_162_cut.jpg`): ChatGPT-Befund bestätigt — in `F160` ist der Kontakt bereits minimal angebrochen (Match-on-Action wirkt sauber, optional 2 Frames früher schneiden).
+   - `F264–F270` (`v43_polish/qa_f264_270_fade.jpg` → `qa_v43_f260_270_fade_fixed.jpg`): ChatGPT-Befund bestätigt — `fade` regelte zuvor nur das Punktlicht, die Plasmakurven ploppten bei `F269→F270` abrupt weg. Jetzt werden **tatsächliche Emissionsstärke (`13.5 / 5.5 / 4.0 * fade`) und `bevel_depth` (`0.25 + 0.75 * fade`)** kontinuierlich ausgeblendet. Nur **`F250–F271` (22 Frames, 40 s)** neu gerendert; `278/300` bestehende V4.2-Frames wiederverwendet.
+2. **Wiederverwendbare prozedurale Soundbibliothek (`produktion/ls-schalter-v4/sound_lib_wisonaut.py`):**
+   - 7 lizenzfreie, 100 % eigenständig synthetisierte 48-kHz-Mono-WAVs (`room_tone_tech.wav`, `cover_slide.wav`, `solenoid_strike.wav`, `latch_spring.wav`, `breaker_snap.wav`, `arc_crackle.wav`, `metal_settle.wav`) inkl. `manifest.json` und framegenauem 10,00-s-Mix `mix_sfx_only.wav`.
+   - Keine kostenpflichtigen Dienste, keine dauerhaften Whooshes, keine Hollywood-Explosionen.
+3. **Wisonaut-Stimme & Untertitel (`produktion/ls-schalter-v4/build_v43_previews.py`):**
+   - Generiert mit `scripts/generate-youtube-voice.mjs` (`stickman-user-clone`, natürliches Tempo `0.95x`, `164 WPM`, **Dauer `9,121 s`** — passt natürlich in `10,00 s` ohne Beschleunigung!).
+   - Wort-Alignment über `scripts/short-captions.mjs` (**25 Wörter, 96 % direkt erkannt**).
+   - Text leicht gestrafft (ohne „löscht … Lichtbogen“-Wortwiederholung): *„Bei einem Kurzschluss erzeugt die Spule ein starkes Magnetfeld. Der Schlaganker entriegelt den Schalter. Die Kontakte öffnen sich – und die Löschkammer erstickt den Lichtbogen.“*
+   - Dezentes **`ZEITLUPE`-Label** in Shot 5–6 (`5,30–8,80 s`), ohne unbelegten Zeitlupenfaktor.
+   - SFX in Version B per `sidechaincompress` dezent unter die Stimme geduckt.
 
-## Lokale Vorschau- & QA-Dateien auf T7 (`/Volumes/T7/Technik-Ausgaben/ls-schalter-v4/`)
+## Lokale Vergleichsvorschauen auf T7 (`/Volumes/T7/Technik-Ausgaben/ls-schalter-v4/v43_polish/`)
 
-- **V4.2 Vorschauvideo (`432×768`, 30 fps, 10,00 s, `8,79 MB`, stumm):** `v42_cinematic/V42_Kurzschluss_10s_9x16.mp4`
-- **7 Schlüsselbilder (`540×960`):** `v42_cinematic/keyframes/shot01_*.jpg` .. `shot07_*.jpg`
-- **Schnitt-QA (alle 6 Schnitte davor/danach):** `v42_cinematic/qa_v42_cuts_sheet.jpg`
-- **Timeline-QA (14 Frames über alle 7 Shots):** `v42_cinematic/qa_v42_timeline_sheet.jpg`
-- **3-Wege-Evolution (V3 vs. V4.1 vs. V4.2):** `comparison/Wisonaut_LS_V3_vs_V41_vs_V42_Vergleich.jpg`
-- **Überarbeitete V3/V4.1-Tafel:** `comparison/Wisonaut_LS_V3_vs_V41_Vergleich.jpg`
+- **Version A (Animation + SFX, ohne Sprecher/Untertitel):** `V43_Version_A_SFX_only_10s_9x16.mp4` (`432×768`, 30 fps, `10,00 s`, `9,01 MB`, `I = -31,9 LUFS`, `LRA = 7,8 LU`, `Peak = -5,1 dBFS`)
+- **Version B (Animation + geduckte SFX + Stimme + Untertitel + `ZEITLUPE`):** `V43_Version_B_Voice_SFX_Subs_10s_9x16.mp4` (`432×768`, 30 fps, `10,00 s`, `9,00 MB`, **`I = -17,9 LUFS`, `LRA = 1,6 LU`, `Peak = -0,9 dBFS`**)
+- **Soundbibliothek + Manifest:** `sfx_lib/` (`7 WAVs` + `manifest.json`)
+- **Prüfstreifen:** `qa_f158_162_cut.jpg`, `qa_f264_270_fade.jpg`, `qa_v43_f260_270_fade_fixed.jpg`, `qa_b_t01.jpg`..`qa_b_t04.jpg`
 
-## Offene Schwächen / Nächster Schritt
+## Offene Punkte / Nächster Schritt
 
-1. In Shot 4 (`F121–F159`) liegt der Kipphebel links teilweise außerhalb des engen 9:16-Makro-Ausschnitts (Fokus liegt bewusst auf Klinke & Feder).
-2. `F210/211` (Shot 5 → Shot 6) teilt zwei ähnliche Nahwinkel auf den Kontaktspalt — ein leicht deutlicherer Winkelwechsel Richtung Löschbleche wäre filmisch noch stärker.
-3. In `S3` (`F90–F120`) bleibt der obere weiße Schnittkanten-Steg leicht im Bildhintergrund vor dem oberen Spulenrand.
-4. `V42_Kurzschluss_10s_9x16.mp4` ist eine Vorschau (`432×768`, `10 Samples`) — leichter OIDN-Glättungscharakter auf feinen Metallkanten.
-5. `audio/` (Stimme/SFX) und Untertitel sind im Kameratest bewusst noch nicht eingebunden.
-
-- 22.12.2026 · Arman bewertet V4.2 (4b4e1cf) als besser. Keine finale Renderfreigabe. ChatGPT hat den Code geprüft, die lokale MP4 nicht gesehen.
-- Vorschlag V4.3: F158–162 und F264–270 prüfen. Kontaktarm bewegt sich ab 5,22 s vor dem Schnitt bei 5,30 s. In apply_v42_frame regelt fade nur das Zusatzlicht. Sichtbare Kurven auf abruptes Erlöschen prüfen. Bei Bedarf betroffene Frames korrigieren. Den 18°-Arm in der V4.2-Zeitlinie separat testen.
-- Danach vorhandene Vorschau mit deutscher Stimme, synchronen mechanischen Geräuschen und Untertiteln testen. Erst nach Sichtung über Full HD entscheiden.
+- **Manuelle Hörprüfung offen:** Beide Audiospuren wurden objektiv gemessen (`ffprobe`, `ebur128`, Whisper 96 %), aber noch nicht per Ohr angehört (Klangfarbe des synthetischen Lichtbogens, Lautstärkeverhältnis SFX vs. Stimme auf Handy-Lautsprecher).
+- **Nächster Schritt:** Arman hört und vergleicht Version A und Version B. Erst nach Freigabe startet der finale `1080×1920`-Produktionsrender (höhere Samples, optional 2 Frames früherer Schnitt in Shot 5).
 
 ## Bei jeder Übergabe aktualisieren
 

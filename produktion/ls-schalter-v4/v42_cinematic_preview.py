@@ -235,14 +235,21 @@ def apply_v42_frame(rig: dict, f: int):
     p_fix_face = rig["p_fixed_center"] + Vector((-1.1, 0.0, 0.0))
     if k["arc_active"] > 0.5:
         au = k["arc_u"]
-        fade = _ss(0.0, 0.14, au) * (1.0 - _ss(0.78, 1.0, au))
+        fade = _ss(0.0, 0.14, au) * (1.0 - _ss(0.72, 1.0, au))
         climb_u = _ss(0.32, 0.80, au)
         chute_a = Vector((-8.2, -0.1, -15.6 - 5.2 * au))
         chute_b = Vector((-13.4, -0.2, -16.8 - 6.0 * au))
         a_pt = p_fix_face.lerp(chute_a, climb_u)
         b_pt = p_mov_face.lerp(chute_b, climb_u)
+        base_strengths = (13.5, 5.5, 4.0)
+        base_radii = (0.13, 0.25, 0.14)
         for ai, co in enumerate(rig["arc_curves"]):
-            co.hide_render = False
+            co.hide_render = fade <= 0.01
+            # V4.3-Fix: Echte kontinuierliche Ausblendung von Emission & Dicke (kein Pop-Off!)
+            em_node = co.data.materials[0].node_tree.nodes.get("Emission")
+            if em_node is not None:
+                em_node.inputs["Strength"].default_value = base_strengths[ai] * fade
+            co.data.bevel_depth = base_radii[ai] * (0.25 + 0.75 * fade) * S
             sp = co.data.splines[0]
             n = len(sp.points)
             phase = t * (8.5 + ai * 1.9)
