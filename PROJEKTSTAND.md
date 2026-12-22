@@ -72,6 +72,14 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 - **Hinweis:** Beide Dateien existierten zuvor auf keinem Branch (`git fetch --all` geprüft) und wurden in Phase 01 neu erstellt. Keine vollständige Videoproduktion gestartet.
 - **Nächster Schritt:** Rückmeldung von Arman / ChatGPT zu Phase 01 sowie Hörprüfung der V4.3-Vorschauen (Version A & B).
 
+## Phase 01b – Bereinigung, origin/main-Integration & 14-Methoden-Plan (22.12.2026)
+
+- **`origin/main` geprüft (ohne Merge!):** Konkrete TikTok-/Instagram-URLs, Plattform-KI-Markierungen & QA-Warnungen aus `origin/main:produktion/REFERENZEN-TIKTOK-INSTAGRAM.md` sowie Leitlinien aus `origin/main:produktion/VISUELLE-NEUAUSRICHTUNG.md` vollständig in die beiden Dokumente auf `feat/wisonaut-quality-upgrade` integriert.
+- **Widersprüche in allen 7 Regeldokus bereinigt:** `AGENTS.md`, `docs/PRODUKTIONSSTANDARD.md`, `produktion/ANTIGRAVITY.md`, `docs/RAHMEN.md`, `PRODUKTION.md`, `docs/BILDWELT-LANGVIDEO.md` (als Legacy-Standbild-Archiv markiert) und `CLAUDE.md` — keine verpflichtende Nacht-/Schwarz-Welt, keine erzwungene Dauer-Totale, keine starre 30-Minuten-Grenze, keine reine CAD-Pflicht. Bestehende Welten bleiben als *Optionen* erhalten.
+- **14-Methoden-Entscheidungssystem & 6 getrennte QA-Dimensionen** verankert; einheitliche Audio-Grenzwerte (`-16 bis -14 LUFS`, Toleranz `-20..-12`, `True Peak <= -1,0 dBTP` / Hard-Gate `<= -0,5 dBFS`, SFX-only darf leiser sein).
+- **Entkoppelte Reihenfolge:** Schiene A (technische Grundlagen + 5 Starter-Stil-Prototypen, *nicht* abschließend) läuft unabhängig vor Schiene B (LS-Schalter V4.3 Hörprüfung). Keine vollständige Videoproduktion gestartet.
+- **Nächster Schritt:** Rückmeldung von Arman / ChatGPT zu Phase 01b → danach Phase 02 (wiederverwendbares Hybrid-Kit: generischer `bbox`-Checker, Manim-Alpha-Overlay-Brücke, Ausbau `sound_lib_wisonaut.py`).
+
 ## Bei jeder Übergabe aktualisieren
 
 Wer einen Arbeitsschritt abschließt, aktualisiert diese Datei im selben Branch. Datum, Bearbeiter, letzter geprüfter Produktionscommit, tatsächlich getestete Ergebnisse, lokale Arbeit, offene Probleme und genau den nächsten Schritt festhalten.

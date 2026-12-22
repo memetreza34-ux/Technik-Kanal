@@ -43,8 +43,9 @@ Jede neue Produktion besitzt eine strukturierte `storyboard.json` (kompatibel mi
 
 ---
 
-## 5. 3D-Animation, Bildwelt & Kameraführung
-- **Prioritätenfolge (Blender `blender-lib/`):**
+## 5. Visuelle Vielfalt, 3D-Animation & Kameraführung
+- **Keine Einheits-Welt / keine Nacht- oder CAD-Pflicht:** Wähle pro Thema und Szene aus dem [14-Methoden-Entscheidungssystem](../produktion/VISUELLE-NEUAUSRICHTUNG.md) (fotorealistisch, stilisiert, Miniatur/Diorama, Schnittmodell, 2D, Charakter, Physiksimulation, prozedural, Isometrie, Makro/Mikro, Infografik, Hybrid). Bestehende Welten (`worlds.py`, `add_black_stage`) bleiben als *Optionen* erhalten.
+- **Prioritätenfolge für technische Schnittmodelle (`Build123d` + `blender-lib/`):**
   1. Plausible technische Geometrie (`cad_parts.py`, `parts.py`, echte Profile/Schrauben/Federn statt primitiver Klötze)
   2. Saubere, mechanisch korrekte Bewegungen (`keyframes.py` mit echten F-Curves, `animate_mechanical_snap`)
   3. Verständliche Schnittansichten (`add_live_cutaway`, saubere Gehäuseöffnung)
@@ -52,13 +53,13 @@ Jede neue Produktion besitzt eine strukturierte `storyboard.json` (kompatibel mi
   5. Fachlich motivierte Kamerafahrten & Schnitte (Wechsel **nur** bei neuem Erklärschritt, neuem Bauteil oder Ebenenwechsel – **nie** bloß weil ein Zeitintervall abgelaufen ist)
   6. Lesbare Bauteilmarkierungen (`TrackRecorder` / `editorial_hud.py`)
   7. Klare visuelle Hierarchie & wiederverwendbare Baugruppen
-- **Bühne & Hintergrund:** Jedes Video wählt die zum Thema passende reale Umgebung (`worlds.py` – z. B. Hausverteilung, Werkstatt, Küche). Reines Studio-Schwarz (`add_black_stage`) wird **gezielt** für isolierte Explosions- oder Mechanik-Details genutzt, niemals als gedankenlose Einheits-Schablone für ganze Videos.
+- **Bühne & Hintergrund:** Immer passend zur Aussage der Szene – hell, Tageslicht, reale Umgebung, stilisierte Miniatur, neutrales Studio oder gezielt dunkel. Reines Studio-Schwarz ist nur eine Option für isolierte Detail-Schnitte, niemals Pflicht.
 
 ---
 
 ## 6. Sprecher, Audio & Sounddesign
 - **Stimme:** Lokales Qwen3-TTS mit Armans Master-Referenz (`config/voice-policy.json`, 0,95× Tempo, natürliche Satzpausen). Ziel-Dateiname im Projektordner: `audio/voiceover.wav` (mit Rückwärtskompatibilität zu `voiceover-final.wav`).
-- **Lautheit & Verständlichkeit:** Ziel-Lautheit ca. **−16 bis −14 LUFS** (integriert), True Peak **≤ −1,0 dBTP**, kein Clipping.
+- **Lautheit & Verständlichkeit (einheitlicher Zielwert):** Gemixte Videos mit Sprache: Ziel **`-16 bis -14 LUFS`** (akzeptabler Toleranzkorridor: **`-20 bis -12 LUFS`**), True Peak Ziel **`<= -1,0 dBTP`**, automatischer Hard-Gate in `qa-render.mjs`: **`<= -0,5 dBFS`**, kein Clipping. SFX-only-Vorschauen (ohne Sprecher) dürfen leiser sein, solange `True Peak <= -0,5 dBFS`.
 - **Zeitgesteuerte Soundevents:** Mechanische und elektrische Geräusche (`public/sfx/`) werden über `sound_events` direkt an die echten Animationszeitpunkte gekoppelt (z. B. Klicken beim Auslösen, elektrisches Brummen, Lichtbogen-Knall).
 - **Ducking:** Raum-Ambient und eventuelle Hintergrundmusik bleiben dezent im Hintergrund und dürfen die Sprecherstimme niemals überdecken.
 
@@ -74,11 +75,12 @@ Jede neue Produktion besitzt eine strukturierte `storyboard.json` (kompatibel mi
 
 ---
 
-## 8. Render- & Qualitätskontrolle
-1. **Vorabprüfung (vor teurem Vollrender):** `storyboard.json` + Textabgleich + `npm run check` + Vorschaurender (`compose.py --check-frames` und günstiger Draft-Rohschnitt in voller Länge).
-2. **Automatische Prüfungen:** Storyboard-Vollständigkeit, Narration-/Szenenabgleich, CC0-Asset-/Lizenzprüfung, Erkennung fehlender Render-Frames, `ffprobe`-Format/FPS/Dauer, Audio-LUFS & True-Peak, Safe-Zone-Check.
-3. **Manuelle Endabnahme (Pflicht, ausdrücklich nicht durch Code-Tests ersetzbar):**
-   - Fachliche Korrektheit der sichtbaren Mechanik und Reihenfolge
-   - Verständlichkeit ohne Ton (Blickführung) und mit Ton (Synchronisation)
-   - Aussprache, Betonung und Natürlichkeit der deutschen Stimme
-   - Visuelle Ruhe, Lesbarkeit auf dem Handy und Gesamtwirkung
+## 8. Render- & Qualitätskontrolle (6 getrennte Dimensionen)
+> Ein grünes `npm run check` oder `npm test` beweist **ausschließlich technische Funktionsfähigkeit** (Punkt 1) – niemals automatisch hohe Animationsqualität!
+
+1. **Technische Funktionsfähigkeit (automatisiert):** Storyboard/Timeline-Sync, Textabgleich, `npm run check`, `npm test`, `qa-render.mjs` (Frames, FPS, Auflösung, Audio-LUFS/Peak), Geometrie-/Kontakt-Checks.
+2. **Fachliche Korrektheit (manuell + Quellen):** `quellen.md`, reale Normen/Mechanismen, keine KI-Clips als Fachquelle, ehrliche Vereinfachungen.
+3. **Visuelle Qualität (manuell an echten Frames):** Licht, Material, Kanten, Schatten, keine Artefakte/Durchdringungen, Handy-Lesbarkeit.
+4. **Verständlichkeit (manuell, auch ohne Ton):** Blickführung, Ursache → Wirkung, kann ein Laie den Vorgang nacherklären?
+5. **Unterhaltungswert (manuell):** Einstiegs-Hook, Abwechslung, Tempo ohne Hektik, befriedigende Auflösung.
+6. **Erzählerische Qualität (manuell + Hörprüfung):** Natürliche deutsche Aussprache, Betonung, Pausen und kausale SFX-Balance auf Smartphone-Lautsprecher.

@@ -1,53 +1,67 @@
 # Wisonaut – Referenzen & Konkurrenzanalyse (TikTok, Instagram, YouTube)
 
-> **Stand:** 22.12.2026 · Phase 01 (Visuelle & technische Neuausrichtung)
-> **Quellenhinweis:** Einträge unterscheiden strikt zwischen *(A) von Arman bereitgestellten Screenshots*, *(B) öffentlich recherchierten Kanalbeschreibungen* und *(C) noch ausstehenden Video-Sichtungen mit Zeitmarken*. Keine erfundenen Like-Zahlen, keine ungeprüften Behauptungen über Schnittfrequenzen.
+> **Stand:** 22.12.2026 · Phase 01b (integriert `origin/main:produktion/REFERENZEN-TIKTOK-INSTAGRAM.md` + Armans Screenshots + YouTube-Vorbilder; **kein** Merge von `main`).
+> **Quellenhinweis:** Strikte Trennung zwischen *(A) direkt geöffneten Clips / einzelnen sichtbaren Frames*, *(B) von Arman bereitgestellten Screenshots*, *(C) Such-/Profilresultaten (noch nicht vollständig gesichtet)* und *(D) Negativbeispielen mit Plattform-KI-Markierung*. Like-Zahlen stammen nur aus `origin/main`-Momentaufnahmen und sind keine Views oder Erfolgsgarantien.
 
 ---
 
-## 1. Kern-Referenzen (von Arman benannt)
+## 1. Priorität A: Konkrete TikTok- & Instagram-Fundstellen (aus `origin/main`, einzelne Frames geprüft)
 
-| Creator | Plattform(en) | Stil- & Technikprofil | Was Wisonaut **adaptiert** (als Prinzip, keine Kopie) | Noch zu prüfen (Original-Video) |
-| --- | --- | --- | --- | --- |
-| **`@sparethoughtstudios`** | Instagram | Alltagssituation → unsichtbares technisches Prinzip (Screenshot: *„How do the supermarket gates work?“*, dunkle Atmosphäre mit rot leuchtenden EAS-Tor-Feldern & hervorgehobenem Schlüsselwort im Untertitel). | **Alltags-Einstieg + Feldvisualisierung:** Vertrautes Objekt in echter Umgebung zeigen, dann unsichtbare Felder (Magnet/Funk/IR) halbtransparent direkt in die reale Szene legen. | Zeitmarke des Übergangs Alltag → Feld-Overlay; Ton/SFX-Einsatz. |
-| **`@so.thats.how`** | TikTok / Instagram | Reduzierte, kontrastreiche 3D-Explainer mit klarer Typografie oben links (Screenshot: *„HOW IT ACTUALLY WORKS / SNOWBOARD.“*, weiße Schneewelt, blaue Figur, klares 2-Wort-Vergleichsprinzip *„easier / faster“* in den Untertiteln). | **Typografische Klarheit & Direktvergleich:** Starke, kurze Eyebrow + Haupttitel nur am Anfang; zwei Zustände/Geschwindigkeiten direkt visuell gegenüberstellen. | Exakte Schnittfrequenz und Übergänge zwischen Kamera-Winkeln. |
-| **`@zekoshows`** / **`@zekoexplains`** | Instagram / TikTok | Große technische Infrastruktur verständlich aufgeteilt (Screenshot: *„HOW DO YOU FIX A CABLE 4 KM UNDER THE OCEAN?“*, Schnittdarstellung des gerissenen Tiefseekabels mit Kupfer-/Glasfaser-Innenleben & Luftblasen). | **Räumliche Kontinuität über Größenordnungen:** Von der Großaufnahme (Ozean/Haus/Straße) zielsicher in den Mikro-Querschnitt zoomen, ohne die Orientierung zu verlieren. | Wie die Skalensprünge (4 km → Millimeter-Glasfaser) visuell überbrückt werden. |
-| **`@inside_decoded`** | Instagram / YouTube | Saubere 3D-Rekonstruktionen technischer Mechanismen, Luftfahrt, KI & Fahrzeugphysik (Screenshot: *„3D RECREATION – …is upside down“*, weißes Studio-Testrig mit umgedrehtem Fahrzeug). | **Überraschendes Startbild (Visual Hook):** Eine scheinbar unmögliche oder überraschende Situation im ersten Frame zeigen – die Erklärung folgt unmittelbar visuell. | Zeitpunkt der ersten Ursache-Wirkungs-Auflösung. |
-| **`@baultro3d`** | Instagram / TikTok | Assoziiert mit 3D-Modeling, Hard-Surface-Assets & Motion-Design-Workflows (öffentliche Datenlage in der Websuche begrenzt). | *Noch offen:* Vor konkreten Stil-Ableitungen 3–5 Original-Reels direkt in der App sichten (Beleuchtung, Kamera-Easing, Materialwahl). | Original-Videos & Posting-Format verifizieren. |
-| **`Hidden By Design`** (`@HiddenByDesignOfficial`) | YouTube / Shorts | Zerlegt Alltagsgegenstände & Infrastruktur in animierte Diagramme und Schnittbilder (z. B. *warum Maßbänder wackeln*, Ampel-Sicherheitsüberwachung). | **Versteckte Ingenieurs-Details enthüllen:** Genau die eine winzige Schraube, Kerbe oder Sicherheitslogik isolieren, die Laien sonst übersehen. | Übergänge zwischen Real-Referenz/Schema und 3D-Diagramm. |
-| **`Mildly Elsewhere`** (`@MildlyElsewhere`) | YouTube / Shorts | Flüssige 3D-Animationen zu Straßenverkehr, Leitplanken, Fahrzeugphysik und Unfallsicherheit. | **Physikalische Konsequenz sichtbar machen:** Kräfte, Verformung, Bremswege und Sicherheitsmechanismen in ruhigen, nachvollziehbaren 3D-Abläufen zeigen (statt Hektik). | Beleuchtungs-Setup bei großen Außen-/Straßenszenen. |
-| **`Simpleclub`** | YouTube / App | Deutsche Wissens-Erklärung mit *Hook → Problem → Mechanismus → Payoff*, klaren visuellen Metaphern, 2.5D-Ebenen, kinetischer Typografie & präzisem Audio-Timing. | **Erzählrhythmus & Pädagogik auf Deutsch:** Keine trockene Definition am Anfang, sondern Alltagsrätsel → verständliche Metapher → Auflösung → klares Aha. **Ohne** hektisches Neon-/Pop-up-Übermaß. | Eigene ruhigere Wisonaut-Balance zwischen Tempo und technischer Tiefe definieren. |
+| Plattform / Creator | Konkreter Link | Beobachtung & Transfer für Wisonaut | KI / Code-Status |
+| --- | --- | --- | --- |
+| **Instagram – `@baultro3d`** | [Turbine blade cooling](https://www.instagram.com/baultro3d/reel/DgqQxKxRrqT/) | Hochwertiges metallisches Triebwerk im Querschnitt; fokussierte Beschriftung mit farbig hervorgehobenem Wort. Caption beschreibt Kühlkanäle & Schutzschicht; Kommentar lobt Luftstrom-Darstellung. **Transfer:** eigenes Bauteil als Schnittmodell, Gesamtsystem → Detail, Flussweg gezielt einfärben. | 3D sichtbar, Herstellungsworkflow nicht belegt. |
+| **TikTok – `Hidden By Design` (`@1hidden_by_design`)** | [Where Does the Water Go When Your Street Floods?](https://www.tiktok.com/@1hidden_by_design/video/7700738191388658974) | Erdquerschnitt unter einer Straße mit Rohrsystem & Wasser; Alltagsszene und verborgene Technik gleichzeitig sichtbar (`497,1 Tsd. Likes` laut `origin/main`-Momentaufnahme). **Transfer:** Stromnetz, Erdung, Kabeltrassen oder Gebäudetechnik erst im Alltag, dann als verborgene Ebene zeigen. | KI/Code nicht verifiziert. |
+| **TikTok – `Mildly Elsewhere` (`@mildly.elsewhere`)** | [How a Hole by the Sea Becomes a Dry Dock](https://www.tiktok.com/@mildly.elsewhere/video/7708420858909314317) | Räumliche Baustelle, Meer und Schiff aus verständlicher Perspektive (`410,8 Tsd. Likes` laut `origin/main`-Momentaufnahme). **Transfer:** Aufbauprozesse schrittweise visualisieren (z. B. Transformator / Umspannwerk) – konkrete Handlung statt abstrakter Folien. | KI/Code nicht verifiziert. |
 
 ---
 
-## 2. Zusätzliche Qualitätsvorbilder (YouTube / 3D / Code-basiert)
+## 2. Priorität A+: Armans vier bevorzugte Kurzvideo-Referenzen (Screenshots gesichtet)
 
-| Kanal | Stärke / Werkzeug-Prinzip | Relevanz für Wisonaut |
+| Creator | Titel / Screenshot-Motiv | Beobachtung & Transfer | Noch zu prüfen (Original-Video) |
+| --- | --- | --- | --- |
+| **`@sparethoughtstudios`** (Instagram) | *„How do the supermarket gates work?“* | Dunkle Alltagsumgebung an der Supermarkt-Kasse mit rot leuchtenden EAS-Tor-Feldern & hervorgehobenem Schlüsselwort im Untertitel. **Transfer:** vertrautes Objekt → unsichtbares Feld direkt in die Szene legen. | Original-Reel inkl. Zeitmarke des Übergangs & SFX noch nicht vollständig gesichtet. |
+| **`@so.thats.how`** (TikTok/IG) | *„Snowboard – Why faster feels easier?“* | Helle Schneewelt, blaue Figur, klare Eyebrow + großer Titel oben links, 2-Wort-Vergleich (*„easier / faster“*). **Transfer:** Direktvergleich zweier Zustände/Geschwindigkeiten mit ruhiger Typo. | Schnittfrequenz & Kamerabewegungen im Original-Reel offen. |
+| **`@zekoshows` / `@zekoexplains`** (IG/TikTok) | *„How do you fix a cable 4 km under the ocean?“* | Sauberer Querschnitt eines gerissenen Tiefseekabels mit Kupfer-/Glasfaser-Innenleben & Blasen. **Transfer:** räumliche Orientierung über enorme Skalensprünge (4 km → Millimeter). | Wie die Skalensprünge zeitlich überbrückt werden. |
+| **`@inside_decoded`** (IG/YouTube) | *„3D RECREATION – …is upside down“* | Weißes Studio-Testrig mit umgedrehtem Fahrzeug (Abtrieb/Aerodynamik). **Transfer:** überraschendes Startbild als sofortiger visueller Hook. | Zeitpunkt der ersten Ursache-Wirkungs-Auflösung. |
+
+---
+
+## 3. Priorität B: Eindeutig KI-markierte Clips (Inspiration mit Grenzen + QA-Warnung)
+
+- **Instagram – `Engi-Mation`:** [Reverted Gear Train](https://www.instagram.com/engimation/reel/DY0F1a4KUmW/) *(Instagram-Hinweis: „KI-Inhalte“)* – filmische goldene Maschinenwelt, farbige Lichtakzente, Untertitel. Interessant für einen kurzen Einstieg, **keine** Referenz für mechanische Genauigkeit.
+- **TikTok – `Ai Engine` (`@aimechanicvibes`):** [Hydraulic clutch](https://www.tiktok.com/@aimechanicvibes/video/7669638152084032798) *(TikTok-Hinweis: „Enthält KI-generierte Medien“, `229,6 Tsd. Likes` laut `origin/main`)* – visuell sauber freigestelltes 3D-Bauteil (~10 s), **Negativbeispiel für fachliche QA:** Mehrere Kommentare beanstanden u. a. eine falsch bewegte Druckplatte (Kommentare = Hinweise, keine bestätigte Fehleranalyse). **Regel:** Niemals als Fachquelle nutzen; Bewegungen, Achsen & Kraftfluss immer deterministisch selbst prüfen!
+
+---
+
+## 4. Weitere konkrete Fundstellen (aus `origin/main`, noch nicht vollständig gesichtet)
+
+- **Instagram `Engi-Mation`:** [PLC vs. Arduino](https://www.instagram.com/engimation/reel/DYP_WYCqlKX/), [Elevator 2-speed control](https://www.instagram.com/engimation/reel/DY1eQfJq5zI/) *(relevante Elektro-/Steuerungsthemen; KI-Hashtag allein belegt keinen Workflow).*
+- **TikTok `Mildly Elsewhere`:** [Earth house](https://www.tiktok.com/@mildly.elsewhere/video/7706897962105916685).
+- **TikTok `Build From Zero`:** [Tsunami tower](https://www.tiktok.com/@buildfromzero3d/video/7704754180962929934).
+- **TikTok `thequietbuilder1`:** [Weather-responsive building](https://www.tiktok.com/@thequietbuilder1/video/7716962953551039783).
+- **TikTok `Unnecessary Engineering`:** [Raincoat invention](https://www.tiktok.com/@unnecessaryengineering/video/7702894571469966625) *(Dramaturgie-Idee: Problem + ungewöhnlicher Lösungsversuch).*
+- **TikTok `Architecture Timmy`:** [Mountain Dwellings](https://www.tiktok.com/@architecturetimmy/video/7720046518522137886).
+
+---
+
+## 5. Erzähl- & Qualitätsvorbilder (YouTube / 3D / Code)
+
+| Kanal | Stärke / Prinzip | Relevanz für Wisonaut |
 | --- | --- | --- |
-| **`Animagraffs`** | Ultradetaillierte 3D-Schnittmodelle komplexer Maschinen, saubere Studio-/Blueprint-Beleuchtung, modulare Einzelteile. | Referenz für **mechanische & industrielle Glaubwürdigkeit** (z. B. LS-Schalter V4, Motoren, Schlösser). |
-| **`Jared Owen`** | Ruhige, didaktisch perfekte 3D-Erklärungen; klare Kameraführung, hohe räumliche Disziplin bei mechanischen Übergängen. | Referenz für **Kameraruhe & Nachvollziehbarkeit** (z. B. Schloss-/Klinken-Interaktion am gleichen Ausschnitt). |
-| **`Branch Education`** | Präzise 3D-Hardware-Erklärungen bis auf Mikro-Ebene (Transistoren, Akkus, Touchscreens) mit hochwertigem PBR-Look. | Referenz für **Ebenenwechsel Makro → Mikro** und saubere Materialdifferenzierung. |
-| **`Polyfjord`** | Blender-Spezialist für prozedurale Mechanik, Rigging, Geometry Nodes & befriedigende kinetische Animationen. | Referenz für **codebasierte Blender-Automation** ohne starre Klötze. |
-| **`3Blue1Brown`** | Erfinder von **Manim** (Mathematik, Physik, Algorithmen in präziser Vektor-/3D-Animation). | Referenz für **unsichtbare Physik-Overlays** (Felder, Wellen, Vektoren, Kennlinien). |
-| **`Primer`** | Prozedurale Simulationen & einfache, charmante visuelle Modelle für komplexe Systeme (Spieltheorie, Wirtschaft, Informatik). | Referenz für **Miniaturwelten & Experiment-Animationen** abseits von reinem Maschinenbau. |
-| **`The Engineering Mindset`** | Schematische Wicklungs-, Strom- und Feldfluss-Darstellungen (HLK, Pumpen, Elektrotechnik). | Referenz für **präzise Elektrotechnik-Schemata**, bevor die Kamera ins reale 3D-Bauteil zurückkehrt. |
-| **`Real Engineering`** | Große Infrastruktur- & Luftfahrt-Systeme kombiniert mit klaren 3D-Struktur-Schnittbildern. | Referenz für **16:9-Langvideo-Dramaturgie** (5–10 Min.). |
+| **`Simpleclub`** | Deutsche Didaktik (*Hook → Problem → Mechanismus → Payoff*), visuelle Metaphern, 2.5D-Ebenen, kinetische Typo. | Erzählrhythmus & Verständlichkeit (ohne hektisches Neon-Übermaß). |
+| **`Animagraffs`** | Ultradetaillierte modulare 3D-Schnittmodelle & Studio-Beleuchtung. | Mechanische & industrielle Glaubwürdigkeit. |
+| **`Jared Owen`** | Ruhige, räumlich disziplinierte 3D-Erklärungen ([Schloss-Beispiel](https://www.youtube.com/watch?v=smIdInCQ-kU)). | Nachvollziehbare Klinken-/Bauteil-Übergänge. |
+| **`Branch Education`** | Präzise Hardware-Erklärungen bis Mikro-Ebene ([Touchscreen-Beispiel](https://www.youtube.com/watch?v=cFvh7qM6LdA)). | Ebenenwechsel Makro → Mikro. |
+| **`Polyfjord`** | Prozedurale Blender-Mechanik, Rigging & Geometry Nodes. | Codebasierte Blender-Automation. |
+| **`3Blue1Brown`** | Erfinder von **Manim** (Mathematik, Physik, Algorithmen). | Unsichtbare Physik-Overlays (Felder, Wellen, Vektoren). |
+| **`Primer`** | Prozedurale Simulationen & charmante Miniaturmodelle. | Miniaturwelten & Experiment-Animationen abseits von Maschinenbau. |
+| **`The Engineering Mindset`** | Klare Wicklungs-, Strom- & Feldfluss-Schemata ([Pumpenmotor](https://theengineeringmindset.com/how-multispeed-pumps-work/)). | Schematische Zwischen-Ebenen für Elektrotechnik. |
+| **`Real Engineering`** | Große Infrastruktur- & Luftfahrt-Systeme in 16:9. | Dramaturgie für 5–10-Min.-Langvideos. |
 
 ---
 
-## 3. Gemeinsame Erfolgsprinzipien (Destillat für Wisonaut)
+## 6. Ehrlicher Sichtungsstand & Grenzen
 
-1. **Frame-1-Hook ohne Vorlauf:** Erstes Bild zeigt das sichtbare Phänomen, die Überraschung oder das Problem – nie ein leeres Logo-Cover.
-2. **Starke visuelle Übersetzung von Unsichtbarem:** Magnetfelder, Kräfte, Ströme, Wärme oder Druck werden direkt *im* Objekt oder als klares Schema sichtbar gemacht.
-3. **Konsequente Orientierung:** Egal ob 4 km Tiefsee oder 1 mm Bimetall – der Zuschauer weiß in jedem Schnitt, *wo* er sich befindet.
-4. **Kontrolliertes Tempo:** Wechsel entstehen durch *neue Erklärschritte*, nicht durch nervöse Timer-Schnitte.
-5. **Kausales Sounddesign:** Jedes Geräusch hat eine sichtbare Ursache (Klick, Feder, Brummen, Knistern) – sparsam, dynamisch, smartphone-tauglich.
-
----
-
-## 4. Bewusste Abgrenzung (Was wir **nicht** kopieren)
-
-- Keine fremden Marken, Logos, Texte oder 1:1-Schnittpläne übernehmen.
-- Kein künstliches Dauer-Schwarz als Einheits-Schablone.
-- Kein überladenes „KI-Slop“-Neon/Glow oder unruhiges Dauer-Zoomen.
-- Keine erfundenen Zeitlupen- oder Messfaktoren zur Dramatisierung.
+- **Tatsächlich geprüft:** 5 Social-Clips in `origin/main` (einzelne sichtbare Frames, Plattformtexte & teils Kommentare) + 4 Screenshots von Arman (`@sparethoughtstudios`, `@so.thats.how`, `@zekoshows`, `@inside_decoded`).
+- **Noch nicht vollständig gesichtet:** Durchgängige Bild-für-Bild- oder Tonanalysen dieser Social-Clips sowie die 7 unter Abschnitt 4 gelisteten Fundstellen.
+- **Keine Behauptungen über unbekannte Workflows:** Kein Social-Clip oben hat hier einen verifizierten konkreten Code-Workflow.

@@ -1,6 +1,9 @@
-# Bildwelt für Langvideos (16:9) – Handbuch
+# Bildwelt für Langvideos (16:9) – Legacy-Handbuch (Standbild-Archiv)
 
-Stand 21.11.2026. Langvideos bestehen aus **Standbildern** (keine Animation wie bei den Shorts). Jedes Bild muss deshalb allein die Aussage tragen: sofort verständlich, unterhaltsam, sauber – kein KI-Slop.
+> [!NOTE]
+> **Aktualisierung 22.12.2026 (Phase 01b):** Dieses Dokument beschreibt das **Legacy-Standbild-/Bildfolge-Format** (z. B. `videos/2026-11-29_wie-funktioniert-gps/`). Alle **neuen** Wisonaut-Langvideos und -Shorts entstehen **100 % codebasiert & animiert** (0 Credits, kein `flow_generate`) und folgen der flexiblen Stilauswahl in [produktion/VISUELLE-NEUAUSRICHTUNG.md](../produktion/VISUELLE-NEUAUSRICHTUNG.md) sowie [docs/PRODUKTIONSSTANDARD.md](PRODUKTIONSSTANDARD.md).
+
+Stand 21.11.2026. Legacy-Langvideos bestehen aus **Standbildern** (keine Animation wie bei den Shorts). Jedes Bild muss deshalb allein die Aussage tragen: sofort verständlich, unterhaltsam, sauber – kein KI-Slop.
 
 ## 1. Fester Kern (gleich in jedem Video)
 Entscheidung 16.11.2026 nach Moodboard echter Kanäle: **„Technik + Schema“** (Richtung The Engineering Mindset – eigene Version, keine Kopie).

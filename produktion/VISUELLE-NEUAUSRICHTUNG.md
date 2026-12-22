@@ -1,111 +1,93 @@
-# Wisonaut – Phase 01: Visuelle und technische Neuausrichtung (Entwicklungsplan)
+# Wisonaut – Phase 01b: Visuelle Neuausrichtung & Entwicklungsplan
 
-> **Stand:** 22.12.2026 · Branch: `feat/wisonaut-quality-upgrade` (letzter Produktionscommit: `5b7e084` / Doku-Stand: `45e3ff4`)
-> **Scope:** Strategischer & technischer Entwicklungsplan **vor** einer vollständigen neuen Videoproduktion. Bestehende V3-, V4-, Audio- und Legacy-Bestände bleiben unverändert erhalten.
-
-> [!NOTE]
-> Die im Auftrag genannten Dateien `produktion/VISUELLE-NEUAUSRICHTUNG.md` und `produktion/REFERENZEN-TIKTOK-INSTAGRAM.md` existierten vor Phase 01 auf keinem Branch des Repos (`git fetch --all` geprüft). Sie werden mit diesem Commit als dauerhafte Referenz angelegt (Hinweis: Dateinamen bewusst vertauscht? Nein – diese Datei enthält den **Masterplan / Neuausrichtung**, und [REFERENZEN-TIKTOK-INSTAGRAM.md](REFERENZEN-TIKTOK-INSTAGRAM.md) enthält die **Konkurrenzanalyse**; beide wurden direkt parallel erzeugt!).
+> **Stand:** 22.12.2026 · Branch: `feat/wisonaut-quality-upgrade` (integriert wertvolle Inhalte aus `origin/main:produktion/VISUELLE-NEUAUSRICHTUNG.md`, **kein** Merge von `main`).
+> **Status:** Grundsatz- & Architekturplan **vor** neuer vollständiger Videoproduktion. Bestehende Projekte (inkl. LS-Schalter V3/V4/V4.3, `audio/` und Legacy-Archiv) bleiben unverändert erhalten.
 
 ---
 
-## 1. Bestandsaufnahme des bestehenden Produktionssystems
+## 1. Kernprinzip: Optik folgt Inhalt (keine Schablone!)
 
-### 1.1 Code- & Medienbestand im Repository
-- **Projekte:** `35` Ordner in `produktion/` (darunter `ls-schalter-v2`, `ls-schalter-rebuild-v3`, `ls-schalter-v4`, `ls-schalter-langvideo-pilot`, `zylinderschloss-cad`, `rauchmelder`, `nfc-bezahlen`, `einparkhilfe`, `mikrowelle`, `anc-kopfhoerer`, `kuehlschrank`, `airbag`, `wlan-router`, `fi-schutzschalter` u. a.), `10` in `shorts/`, `3` in `videos/`.
-- **`blender-lib/` (19 Python-Module):**
-  - *Starke Bausteine (behalten!):* `cad_parts.py`, `pro_materials.py`, `compose.py` (inkl. Hex-Akzentfarben & 16:9-Fix), `storyboard_bridge.py`, `keyframes.py`, `editorial_hud.py`, `geonodes_mograph.py`, `volumetrics.py`, `worlds.py`, `fetch_cc0_assets.py`.
-  - *Bewährte Tests & Gates:* `npm run check`, `npm test` (`13/13` Tests inkl. reihenfolgetreuem Textabgleich & Timeline-Sync), `scripts/check-production.mjs`, `scripts/qa-render.mjs`, `scripts/verify-render.mjs`.
-- **Lokal installierte kostenlose Werkzeuge (0 Credits):**
-  - **Blender `5.2.2 LTS`** (Apple M4 Metal GPU Cycles + EEVEE Raytracing + OpenImageDenoise + AgX)
-  - **Build123d `0.12.0`** + **OpenCASCADE `7.9.3.1.1`** + **Trimesh `5.1.1`** + **Manifold3D `3.5.4`**
-  - **Manim Community `v0.22.1`**
-  - **Remotion + React Three Fiber (`@react-three/fiber`, `drei`, `postprocessing`, `three`)**
-  - **FFmpeg `9.0.2`** (`h264_videotoolbox`, `ebur128`, `sidechaincompress`, `alimiter`)
-  - **Qwen3-TTS 1.7B MLX** (`stickman-user-clone`) + **Whisper.cpp** (`short:captions`)
-  - **Prozedurale Soundbibliothek** (`produktion/ls-schalter-v4/sound_lib_wisonaut.py`, 7 eigene 48-kHz-WAVs)
+Wisonaut beschränkt sich **nicht** auf einen einzelnen Stil, **keine** verpflichtende Nachtwelt, **kein** erzwungenes Schwarz, **keine** feste Kameraperspektive, **keine** 30-Minuten-Stoppuhr und **keine** reine CAD-/Maschinenbau-Optik.
 
-### 1.2 Konkrete technische Schwächen (aus V2 → V4.3 gelernt)
-1. **Build123d `.scale()`-Offset-Falle:** Top-Level-`Location`-Verschiebungen auf Einzel-Solids wurden nicht mitskaliert (`coil_core +650 mm`, `striker -1301 mm`, `stirrup ±84 mm`). → *Lösung:* Immer vor dem Export prüfen (`|bbox|`) und geometrisch in Blender/CAD-Wrapper verifizieren.
-2. **Alte Primitiv-Geometrie & Shading-Artefakte:** `electro_parts.py` und ältere `kit.py`-Szenen nutzen glatt-geschattete Würfel (`use_smooth=True` ohne `EdgeSplit`/Weighted Normals) → „Wurst-Look“. → *Lösung:* Neue Szenen standardmäßig mit `Build123d`-CAD + `EdgeSplit` (`34°–38°`) oder echten Bevel-/Weighted-Normal-Stacks bauen.
-3. **Untergenutzte Hybrid-Stärken (Manim + Remotion + Blender):** Manim `v0.22.1` und Remotion/R3F sind voll installiert, werden aber in den neuen Blender-Szenen kaum systematisch für unsichtbare Physik, Diagramme, Kennlinien oder schnelle 2D/UI-Erklärsequenzen kombiniert.
-4. **Fehlende zentrale Welt-/Szenen-Bibliothek für *Nicht*-Maschinenbau-Themen:** Der Fokus lag zuletzt stark auf Elektromechanik (LS-Schalter, Zylinderschloss). Es fehlen modulare Templates für Alltagsumgebungen, stilisierte Miniaturwelten, Physikexperimente und Infrastruktur-Übersichten.
-5. **Automatisierte Geometrie-/Kinematik-Checks nur im LS-Schalter V4.1:** Noch nicht als wiederverwendbarer Helper für *alle* künftigen mechanischen Blender-Projekte extrahiert.
-6. **Fehlende echte Hörprüfung im Agenten-Loop:** Technische Audio-Metriken (`LUFS`, `True Peak`, Whisper-Alignment) sind stark, ersetzen aber kein kurzes Gegenhören durch Arman (Smartphone-Lautsprecher, Natürlichkeit des Lichtbogens/SFX).
+Ein wiedererkennbarer Kanal entsteht durch **Neugier, erzählerische Klarheit, fachliche Genauigkeit, saubere Typografie und hohe handwerkliche Qualität** – nicht durch immer denselben Hintergrund.
 
 ---
 
-## 2. Unsere Vision: Individuelle Welten statt Einheits-Schablone
+## 2. Das 14-Methoden-Entscheidungssystem (Auswahl pro Thema & Szene)
 
-Wisonaut bekommt **keine starre Einheits-Welt**, sondern eine **wiedererkennbare Erzählhaltung** (neugierig, präzise, verständlich, unterhaltsam, eine klare Akzentfarbe pro Video, sauberes Swiss-Editorial-/Sub-System) kombiniert mit der **jeweils besten visuellen Welt pro Szene**:
-
-- **Realistische 3D-Alltagswelten** (Küche, Flur, Auto, Supermarkt-Kasse, Werkstatt) – für *Einstieg & Wiedererkennung*.
-- **Technische Schnittmodelle & Explosionsansichten** (Build123d + Cycles) – für *Mechanik & Innenleben*.
-- **Stilisierte Miniatur- & Diorama-Welten** (Primer-/Polyfjord-Prinzip) – für *Prozesse, Logistik & große Systeme*.
-- **Infrastruktur & Skalensprünge** (Haus → Straße → Kraftwerk → Glasfaser) – für *räumliche Kontinuität*.
-- **Physik- & Experiment-Animationen** (Rigid Body, Felder, Wärme, Wellen, Druck, Strömung) – für *Ursache → Wirkung*.
-- **Bewegliche stilisierte Figuren & Alltagsobjekte** (`characters.py` + einfache Requisiten) – für *Humor & sofortigen Maßstab*.
-- **2D/3D-Kombinationen & Manim-Overlays** – für *unsichtbare Physik (Vektoren, Magnetfelder, Kennlinien, Bandlücken)*.
-- **Hochwertige Motion Graphics & UI/Diagramme** (Remotion) – für *Software, Netzwerke, Vergleiche & Kapitelkarten*.
-
-**Grundsatz:** Jedes Bild und jede Bewegung muss einen **konkreten Erklärwert** liefern. Keine Deko-Partikel, keine Dauer-Zooms, kein generisches Einheits-Schwarz.
-
----
-
-## 3. Kostenlose, codebasierte Werkzeug-Matrix (0 Credits)
-
-| Aufgabe | Bestes Werkzeug (lokal installiert) | Warum genau hier? |
-| --- | --- | --- |
-| Präzise Gehäuse, Schrauben, Klemmen, Schnittkanten | **Build123d `0.12.0` + OpenCASCADE** | Exakte Fasen, Kavitäten, Bohrungen, wasserdichte STLs. |
-| Organische Kurven, Spulen, Federn, Litzen, Lichtbögen, Animation | **Blender `5.2.2 LTS` (Python + Geometry Nodes)** | Flexible Deformation, Shape-Keys, F-Curves, HDRI-Reflexionen. |
-| Fotorealistische Stills, Cover & Produkt-Makros | **Blender Cycles (Apple M4 Metal GPU + OIDN + AgX)** | Physikalisch glaubwürdige Schatten, Metalle & Glas. |
-| Schnelle Bewegungs- & Timing-Vorschauen | **Blender EEVEE (Draft `432×768`)** | Schnelle Iteration für Schnitt- & Tempo-Checks. |
-| Unsichtbare Physik, Felder, Diagramme, Formeln | **Manim Community `v0.22.1`** | Messerscharfe Vektor-/3D-Overlays mit Transparenz. |
-| Daten-Visualisierungen, UI, Schaltpläne, Typo-Sequenzen | **Remotion + Three.js / R3F** | Deterministische React-Komponenten & schnelle 2D/UI-Renders. |
-| Kausales Sounddesign (Klick, Feder, Brummen, Knistern) | **`sound_lib_wisonaut.py` (Python/NumPy) + `public/sfx/`** | 100 % lizenzfrei, framegenau, smartphone-optimiert. |
-| Stimme, Wort-Timing, Ducking & Export | **Qwen3-TTS + Whisper.cpp + FFmpeg `9.0.2`** | Lokale Kanalstimme, exakte Untertitel, `ebur128`-Zielkorridor. |
-
-**Ergänzende kostenlose Optionen (noch zu prüfen bei Bedarf):**
-- **Poly Haven CC0** (bereits über `fetch_cc0_assets.py` angebunden – HDRIs, PBR-Texturen, einzelne Requisiten).
-- **Godot / MuJoCo / Taichi** (optional nur für komplexe Echtzeit-Physik-/Strömungssimulationen, falls Blender-Modifier nicht reichen – *nicht* vorschnell einbauen).
-
----
-
-## 4. Priorisierte Entwicklungsphasen
-
-| Phase | Fokus | Konkreter Output | Abnahmekriterium |
+| # | Visuelle Methode | Wann ideal? | Primäres Werkzeug (0 Credits) |
 | --- | --- | --- | --- |
-| **Phase 01** *(jetzt)* | Bestandsaufnahme, Konkurrenzanalyse & Architekturplan | `REFERENZEN-TIKTOK-INSTAGRAM.md`, `VISUELLE-NEUAUSRICHTUNG.md`, aktualisierte `PROJEKTSTAND.md` | Vollständig, ehrlich, keine erfundenen Messwerte, auf GitHub gepusht. |
-| **Phase 02** | **LS-Schalter V4.4 (Pilot-Abschluss)** | Kurzer Hörcheck V4.3 → optional 2-Frame-Schnitt-Polish → **1× Finaler 1080×1920-Short (60–90 s)** inkl. Manim-Feldschema & Story-Einstieg (*„Kontakte schon offen – warum fließt noch Strom?“*) | Laie kann danach erklären, wie Überlast & Kurzschluss trennen + warum ein Lichtbogen entsteht/erlischt. |
-| **Phase 03** | **Wiederverwendbares Hybrid-Kit** | Generischer Blender-Regression-Helper (`bbox`-, Kontakt- & `.scale()`-Check), einheitliches **Manim-Overlay-Template** (`alpha`-MOV/PNG), Ausbau `sound_lib_wisonaut.py` (Kategorien: Mechanik, Fluid, Elektronik, UI) | In >= 2 unterschiedlichen Themen wiederverwendbar ohne Copy-Paste-Bloat. |
-| **Phase 04** | **Stil-Prototypen für 3 neue Bildwelten** | Je 1 kurzer `5–10 s`-Stiltest (keine Vollproduktion!) in völlig *anderen* Welten (siehe Abschnitt 5) | Klare Entscheidung, welche Welt für welches Thema am stärksten trägt. |
-| **Phase 05** | **16:9-Langvideo-Pipeline (5–10 Min.)** | 1 vollständiger Pilot (Kapitel-Dramaturgie, Mix aus Alltagswelt → Schnitt → Manim-Schema → Finale, `editorial_hud.py`) | Saubere Retention-Struktur, `verify-render.mjs` + `qa-render.mjs` grün, manuelle Hör-/Sichtprüfung. |
+| 1 | **Fotorealistische 3D-Animation** | Alltagsgeräte, Materialien, reale Räume, Produkt-Hooks | Blender Cycles + CC0-HDRIs/PBRs |
+| 2 | **Stilisierte 3D-Welten** | Ruhige, klare Abstraktion komplexer Umgebungen (`@so.thats.how`) | Blender EEVEE / Cycles, reduzierte Shader |
+| 3 | **Miniatur- & Diorama-Welten** | Baustellen, Städte, Logistik, Infrastruktur (`Mildly Elsewhere`, `Primer`) | Blender + Geometry Nodes |
+| 4 | **Cinematische Darstellungen** | Starke Einstiegshooks, Dramatik, Fehlerfälle | Blender Cycles, AgX, gezielte Schärfentiefe |
+| 5 | **Technische Schnittmodelle** | Gehäuse-Innenleben, Mechanik, Elektromechanik (`Animagraffs`, `Jared Owen`) | Build123d-CAD + Blender |
+| 6 | **2D-Erkläranimationen** | Regeln, Schaltlogik, Vergleiche, schnelle Ablaufketten | Remotion / Manim |
+| 7 | **Charakteranimationen** | Humor, Alltagsszenen, Maßstab, menschliche Perspektive | `blender-lib/characters.py` / 2D-Rigs |
+| 8 | **Physiksimulationen** | Kräfte, Verformung, Strömung, Fallen, Wärme | Blender Rigid Body / Shape Keys / Python |
+| 9 | **Prozedurale Animationen** | Wiederholende Muster, Felder, Netzwerke, Partikelflüsse | Blender Geometry Nodes (`geonodes_mograph.py`) |
+| 10 | **Abstrakte Motion Graphics** | Digitale Systeme, KI, Algorithmen, Konzepte (`Simpleclub`) | Remotion + Manim |
+| 11 | **Isometrische Welten** | Übersichten ganzer Anlagen, Gebäude, Produktionsketten | Orthografische Blender-Kamera / R3F |
+| 12 | **Makro- & Mikrowelten** | Transistoren, Glasfaser, Atome, Oberflächen (`Branch Education`) | Blender Makro-Lens + Manim-Ebenen |
+| 13 | **Dynamische Infografiken** | Kennlinien, Balkenvergleiche, Zeitleisten, Messwerte | Remotion / Manim (nur belegte Zahlen!) |
+| 14 | **Hybrid-Kombinationen** | Reale 3D-Szene + unsichtbare Felder/Pfeile (`@sparethoughtstudios`) | Blender-Render + Manim-Alpha-Overlay + Remotion |
+
+**Entscheidungsregel pro Szene (Pflicht vor dem Modellieren):**
+1. *Welches konkrete Lernziel hat diese Szene?*
+2. *Welche sichtbare Handlung beweist die Antwort?*
+3. *Welche der 14 Methoden macht es für einen Laien in 2 Sekunden klar?*
+4. *Welche Helligkeit, Farbe & Kamera dient der Sache (hell/dunkel/Makro/Totale/Split)?*
 
 ---
 
-## 5. Konkrete visuelle Prototypen (Phase 04 – bewusst verschieden!)
+## 3. Technische Bestandsaufnahme & konkrete Lücken
 
-Um die Einheits-Optik endgültig zu durchbrechen, planen wir **5 kompakte Stil-Prototypen** (erst *nach* Freigabe starten!):
-
-1. **Alltag + unsichtbares Feld (`@sparethoughtstudios`-Prinzip):** *Supermarkt-Diebstahlsicherung (EAS)* – helle Ladenkasse in 3D + transparentes Manim-/Shader-Magnetfeld, das beim Durchgehen sichtbar reagiert.
-2. **Direktvergleich in Bewegung (`@so.thats.how`-Prinzip):** *Wie funktioniert ein Induktionskochfeld (Topf vs. Glasplatte)?* – Split-View in einer realistischen Küchenszene mit Echtzeit-Wirbelstrom-Visualisierung.
-3. **Skalensprung Infrastruktur (`@zekoshows`-Prinzip):** *Wie wird ein Tiefseekabel geortet und gespleißt?* – Kontinuierlicher Wechsel von stilisierter Meeres-Diorama-Welt zum präzisen Build123d-Kabelquerschnitt.
-4. **Physik & Sicherheit (`Mildly Elsewhere`-Prinzip):** *Wie bremst eine Airbag- oder Gurtstraffer-Einheit in Millisekunden?* – Ruhige 3D-Simulation mit sauberem Timing und klarer Kraftvektor-Anzeige.
-5. **2D/3D-Hybrid (`Simpleclub` × `3Blue1Brown`-Prinzip):** *Warum braucht WLAN 2,4 GHz und 5 GHz?* – Modernes Wohnzimmer in 3D (Wanddämpfung) kombiniert mit gestochen scharfen Manim-Wellen-/Frequenz-Overlays.
+- **Vorhanden & bewährt:** `19` Module in `blender-lib/`, `35` Ordner in `produktion/`, `10` in `shorts/`, `3` in `videos/`. Lokal installiert (0 Credits): Blender `5.2.2 LTS` (Apple M4 Metal GPU), Build123d `0.12.0` (OpenCASCADE `7.9.3.1.1`), Manim Community `v0.22.1`, Remotion + Three.js/R3F, FFmpeg `9.0.2`, Qwen3-TTS (`stickman-user-clone`), Whisper.cpp, `sound_lib_wisonaut.py`.
+- **Konkrete Schwächen, die als Nächstes behoben werden:**
+  1. Build123d `.scale()`-Offset-Falle bei Top-Level-`Location` (`coil_core +650 mm`, `striker -1301 mm`, `stirrup ±84 mm`) → generischen `bbox`- & Kontaktspalt-Regression-Helper bauen.
+  2. Legacy-Shading (`use_smooth=True` ohne `EdgeSplit`) → konsequent `EdgeSplit` / Weighted Normals.
+  3. **Manim + Remotion + Blender** noch kaum zu nahtlosen Hybrid-Overlays verbunden → einheitliche Alpha-Overlay-Brücke definieren.
+  4. Bisher zu einseitige Konzentration auf Elektromechanik → neue modulare Welt-Templates für Alltag, Infrastruktur, Diorama & Physik.
 
 ---
 
-## 6. Überprüfbare Qualitätskriterien (Checkliste für jedes Video)
+## 4. Entkoppelte Entwicklungsreihenfolge (LS-Schalter blockiert **nicht**!)
 
-### Automatisch / technisch prüfbar
-- [ ] `npm run check` + `npm test` (inkl. reihenfolgetreuer Skriptabgleich & Timeline-Sync) grün.
-- [ ] `qa-render.mjs`: vollständige Frame-Sequenz (keine Lücken), `30 FPS`, Zielauflösung (`1080×1920` oder `1920×1080`).
-- [ ] Build123d-/Blender-Geometrie-Check: keine Ausreißer-Offsets (`|bbox|` plausibel), `0,00 mm` Kontaktspalt wo Bauteile schließen, keine Durchdringungen.
-- [ ] Audio: Ziel-Lautheit **`−16` bis `−14 LUFS`** (Toleranz `−20..−12`), `True Peak ≤ −0,5 dBFS`, keine unerwarteten Stillelücken.
-- [ ] Keine bezahlten APIs / KI-Video-Credits verwendet; Lizenzen in `quellen.md` / `manifest.json` dokumentiert.
+- **Schiene A – Plattform & Stil-Evolution (PRIORITÄT 1):**
+  1. **Phase 01b (jetzt):** Referenzen aus `origin/main` integriert, alte Regeldokus widerspruchsfrei gemacht, 14-Methoden-System & 6 QA-Dimensionen verankert.
+  2. **Phase 02 (Technische Grundlagen):** Wiederverwendbarer Geometrie-/`bbox`-Checker, sauberes **Manim-Alpha-Overlay-Template** (`prores`/PNG-Alpha in `compose.py`), modularer Ausbau von `sound_lib_wisonaut.py` (Mechanik, Fluid, Elektronik, UI).
+  3. **Phase 03 (Praktische Stil-Prototypen – 5 Starter-Tests, *nicht* abschließend!):** Kurze `5–10 s`-Tests in völlig verschiedenen Methoden (siehe Abschnitt 5), bevor eine Vollproduktion startet.
+  4. **Phase 04 (Erweiterbare Stilbibliothek + 16:9-Langvideo-Test):** Weitere Methoden aus Abschnitt 2 (Isometrie, Charakter, 2D-Infografik, Diorama) gezielt ergänzen & einen Langvideo-Pilot aufbauen.
+- **Schiene B – Bestehende Produktionen (unabhängig & parallel bei Bedarf):**
+  - **LS-Schalter V4.3 (`5b7e084`):** Wartet unabhängig auf Armans Hörprüfung (Version A vs. B). Ein offener LS-Schalter-Punkt **blockiert keine** Weiterentwicklung von Schiene A!
 
-### Redaktionell & manuell prüfbar (nicht durch Code ersetzbar!)
-- [ ] **Verständlichkeit ohne Ton:** Startbild, Ursache → Wirkung und Aha-Ende sind rein visuell lesbar.
-- [ ] **Zuschauerfrage beantwortet:** Ein Laie kann den Kernmechanismus nach dem Video in 2 Sätzen selbst erklären.
-- [ ] **Erklärwert je Einstellung:** Keine Füll-Animation, kein sinnloser Dauer-Zoom, keine Wiederholungs-Schleife.
-- [ ] **Hörprüfung:** Natürliche deutsche Aussprache, Betonung, Pausen und SFX-Balance auf Smartphone-Lautsprecher.
-- [ ] **Schnitt- & Bewegungsfluss:** Keine Geisterbilder/Artefakte an Schnitten, ruhige Kameraführung, lesbare Untertitel in den Safe-Zones.
+---
+
+## 5. Fünf Starter-Stil-Prototypen (Anfang, keine Begrenzung!)
+
+| Test | Getestete Methode | Thema (kurzer `5–10 s`-Test) | Ziel |
+| --- | --- | --- | --- |
+| P1 | **Alltag + unsichtbares Feld (Hybrid)** | Supermarkt-Diebstahlsicherung (EAS) | Reale Kasse + transparentes Feld-Overlay |
+| P2 | **Direktvergleich in Bewegung** | Induktionskochfeld (Topf vs. Glas) | Split-View / zwei Zustände gleichzeitig lesbar |
+| P3 | **Skalensprung Infrastruktur / Diorama** | Tiefseekabel-Querschnitt & Ortung | Orientierung über große Distanzen |
+| P4 | **Physik & Sicherheit** | Gurtstraffer / Airbag-Auslösung | Kräfte & Zeitverlauf ruhig und glaubwürdig |
+| P5 | **3D + Manim-Vektor-Hybrid** | WLAN 2,4 GHz vs. 5 GHz durch Wand | Reales Zimmer + scharfe Wellen-/Dämpfungs-Grafik |
+
+*(Weitere Prototypen – z. B. isometrische Anlage, Charakter-Miniatur, dynamische 2D-Infografik – folgen bedarfsorientiert.)*
+
+---
+
+## 6. Einheitliche Audio-Ziele & die 6 getrennten QA-Dimensionen
+
+### Einheitliche Audio-Grenzwerte (Single Source of Truth)
+- **Ziel-Lautheit (gemixtes Video mit Sprache):** **`-16 bis -14 LUFS`** (akzeptabler Toleranzkorridor: **`-20 bis -12 LUFS`**)
+- **True Peak:** Ziel **`<= -1,0 dBTP`**, automatischer Hard-Gate in `qa-render.mjs`: **`<= -0,5 dBFS`**
+- **SFX-only-Vorschauen (ohne Sprecher):** niedrigere integrierte Lautheit erlaubt (natürliche Dynamik / Raumton), solange **True Peak `<= -0,5 dBFS`**.
+
+### Die 6 QA-Dimensionen (ein grünes `npm run check` deckt NUR Punkt 1 ab!)
+1. **Technische Funktionsfähigkeit (automatisiert):** `npm run check`, `npm test`, `qa-render.mjs` (Frames, FPS, Auflösung, Audio-LUFS/Peak), Geometrie-Bounds.
+2. **Fachliche Korrektheit (manuell + Quellen):** `quellen.md`, reale Normen/Mechanismen, keine KI-Clips als Fachquelle, ehrliche Vereinfachungen.
+3. **Visuelle Qualität (manuell an echten Frames):** Materialrealismus, Licht, Schatten, Kantenschärfe, keine Durchdringungen/Artefakte, Lesbarkeit am Handy.
+4. **Verständlichkeit (manuell, auch ohne Ton):** Kann ein Laie den Vorgang nach einmaligem Sehen erklären?
+5. **Unterhaltungswert (manuell):** Überraschender Einstieg, visuelle Abwechslung, Tempo ohne Hektik, befriedigende Auflösung.
+6. **Erzählerische Qualität (manuell + Hörprüfung):** Natürliche deutsche Sprache, Betonung, Wort-Bild-Timing, kausales Sounddesign.

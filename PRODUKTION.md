@@ -23,7 +23,7 @@ Anonymer deutschsprachiger Technik-Kanal mit gut recherchierten, verständlichen
 - Ein dominantes Motiv je Aussage, gut lesbar auf Mobilgeräten.
 - Abwechslung zwischen nachvollziehbaren technischen Diagrammen, Geräteaufnahmen, Schnittbildern, Vergleichen und animierten Abläufen.
 - Die verwendeten Komponenten müssen plausibel sein. Bei Schutzschaltern z. B. nicht nur abstrakte Magnet-Icons oder drehende Balken als Ersatz für echte Mechanismen.
-- Farblogik: Cyan für normalen Signal-/Stromfluss, Orange für Erwärmung, Rot für Fehler, dunkler Hintergrund.
+- Farblogik: Cyan für normalen Signal-/Stromfluss, Orange für Erwärmung, Rot für Fehler; Hintergrund je nach Szene hell, natürlich oder dunkel (keine Pflicht zu dunklen Hintergründen).
 - Beschriftungen präzise und möglichst im Videoeditor setzen, nicht unkontrolliert in generierte Bilder schreiben lassen.
 - Keine erfundenen Messwerte, kein dekorativer Dauer-Zoom, keine repetitiven Folien.
 - Bei öffentlichen Fotos Rechte und Attribution prüfen.
