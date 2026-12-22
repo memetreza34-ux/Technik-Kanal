@@ -1,27 +1,23 @@
 # Wisonaut – Übergabe zum LS-Schalter
 
-**22.12.2026 · V4 in Arbeit bei Claude laut Arman.** Letzter geprüfter Produktionscommit [1e88c09](https://github.com/memetreza34-ux/Technik-Kanal/commit/1e88c09). Der lokale V4-Fortschritt ist noch ungeprüft.
+**22.12.2026 · V4-Einzelbilder von Arman angesehen und als deutlich besser bewertet.** [Produktionscommit 9216613](https://github.com/memetreza34-ux/Technik-Kanal/commit/9216613) auf `feat/wisonaut-quality-upgrade` geprüft. Keine Freigabe für einen vollständigen Render. Vor der Weiterarbeit Remote und lokalen Arbeitsbaum abgleichen, laufende Arbeiten schützen. V3, lokale Audioordner und main unangetastet lassen.
 
-## Hier weiterarbeiten
+## Was vorliegt
 
-1. Auf `feat/wisonaut-quality-upgrade` zuerst aktuelle Commits, Arbeitsbaum und vorhandene V4-Dateien prüfen. Claude arbeitet parallel. Keine zweite V4 anfangen oder lokale Änderungen überschreiben. Vor dem Push neue Remote-Commits einbeziehen. Kein Force-Push, kein Merge nach `main`.
-2. Falls Claude noch arbeitet, seine Ergebnisse für den Review abwarten. Liegen Änderungen vor, zuerst den Diff, den Prüfbericht und die Vergleichsbilder prüfen. Fehlen Bilder im Chat, die lokalen Pfade aus dem Bericht nutzen oder Arman um die Vergleichstafel bitten. Aus Code allein lässt sich die Bildqualität nicht beurteilen.
-3. Nächste Entscheidung mit Arman anhand der V3/V4-Bilder treffen. Erst danach kurze Bewegungstests einzelner Mechanismen. Noch keinen vollständigen Film rendern.
+[CAD und Stills](produktion/ls-schalter-v4/) enthalten zwei Szenarien, Kontaktarm, Litze und drei Lichtbogenstadien. Laut Claude wurden 32 V3-Frames ausgewertet und acht V4-Stills in 1280 × 720 erstellt. ChatGPT hat den Code geprüft, die lokalen Bilder selbst nicht gesehen. Noch keine durchgehende Bewegung nachgewiesen.
 
-## Gesicherter Stand
+Unter `/Volumes/T7/Technik-Ausgaben/ls-schalter-v4/` liegen laut Bericht die Stills in `renders_v4/` und die Tafeln `comparison/Wisonaut_LS_V3_vs_V4_Vergleich.jpg` und `comparison/Wisonaut_LS_V4_8_Stills_Uebersicht.jpg`. Helle Bildwelt beibehalten. Offene Details sind der Steg in Aufnahme 04, kantige Lichtbogenlinien und doppelte Präfixe auf der Vergleichstafel.
 
-Arman gefällt V3 deutlich besser. Die helle Unterverteilung und der realistische technische Stil bleiben. Ziel ist eine Vorlage für weitere Wisonaut-Erklärvideos. Der 10-Sekunden-Test im Hochformat dient der Qualitätsprüfung.
+## Nächster Schritt für Claude oder Antigravity – Kontaktgeometrie prüfen und korrigieren
 
-In [V3](produktion/ls-schalter-rebuild-v3/) liegen `build_mcb_cad.py` (Build123d), `render_prototypes.py` (Blender Cycles) und `render_short_10s.py` (Animation). Laut Übergabe bestand der Python-Syntaxcheck. MP4 und große Render liegen lokal auf `/Volumes/T7/`. Die beiden ungetrackten Audioordner unangetastet lassen.
+In `render_v4_stills.py` bei `trip_progress=0` liegen die AgNi-Mitten auf X bei −4,9 und −0,5 mm. Beide Zylinder sind entlang X je 2,2 mm tief. Damit bleiben 4,4 − 2,2 = 2,2 mm Luft. In Blender an den ausgewerteten Flächen nachmessen, Sitz an den Trägern und Achsen prüfen, korrigieren und einen Regressionstest hinzufügen.
 
-## V4-Auftrag und Prüfkriterien
+## Danach vorgeschlagene Bewegungstests
 
-- V3 erhalten, V4 separat entwickeln. Zuerst mindestens 30 Frames aus dem lokalen V3-Video prüfen und mit realen Bauteilen abgleichen. Keine kostenpflichtigen Dienste.
-- In V3 folgen Bimetallbiegung und Schlaganker direkt aufeinander. Überlast und Kurzschluss separat erklären. Im ersten Test nur Kurzschluss zeigen. Schlaganker, Entriegelung, Feder, Kontaktarm und flexible Litze mechanisch koppeln. Kontaktabstände und Kollisionen prüfen.
-- Der V3-Lichtbogen skaliert als Gruppe. In V4 an den Kontaktpunkten beginnen, entlang der Leitbleche führen, in der Löschkammer aufteilen und erlöschen lassen. Zeitlupe kenntlich machen.
-- CAD-Details, Kunststoffstruktur, Metallreflexe und Makrofokus verbessern. Keine ausgebrannten weißen Flächen. Bei jedem Schnitt Bildkontinuität und Bewegungsunschärfe prüfen.
-- Geplanter Ablauf in Sekunden: 0–1,3 Verteiler, bis 2,6 Schnittmodell, bis 4 Spule, bis 5,3 Entriegelung, bis 7 Kontakttrennung, bis 8,8 Löschkammer, bis 10 Endzustand.
-- Ausstehend sind acht direkt vergleichbare V3/V4-Ansichten von Verteiler, Außenansicht, Querschnitt, Spule, Schloss, Kontakttrennung, Lichtbogen und Löschkammer. Dazu Prüfbericht mit Fehlern, Ursachen, Änderungen, offenen Punkten, lokalen Pfaden und Commit.
+- Getrennte Zeitverläufe für Antrieb, Entriegelung, Kontaktarm und Hebel. Überlast und Kurzschluss einzeln testen. Geschlossen Kontakt ohne Durchdringung, dann freie Öffnung. Litze, Feder und Abstände über alle Frames prüfen.
+- Lichtbogen ab Kontakttrennung an Oberflächen starten, kontinuierlich über die Schienen in die Kammer führen und löschen. Keine harten Sprünge zwischen ignite, climb und split. Zeitlupe ohne unbelegten Faktor.
+- Zwei kurze Vorschauen à 2–3 s bei 30 fps im Zielformat 9:16. Fixe Makrokamera je Test, kurze Sichtprüfung der Übergänge und je ein Vorher/Nachher-Bild. Keine kostenpflichtigen Dienste. Vor dem 10-s-Test mit sieben Einstellungen Armans Urteil einholen.
+- Bericht mit Messwerten, Testresultaten, offenen Fehlern, lokalen Vorschaupfaden und Commit. Große Render auf T7 belassen.
 
 ## Bei jeder Übergabe aktualisieren
 
