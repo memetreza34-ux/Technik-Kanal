@@ -64,6 +64,14 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 - **Manuelle Hörprüfung offen:** Beide Audiospuren wurden objektiv gemessen (`ffprobe`, `ebur128`, Whisper 96 %), aber noch nicht per Ohr angehört (Klangfarbe des synthetischen Lichtbogens, Lautstärkeverhältnis SFX vs. Stimme auf Handy-Lautsprecher).
 - **Nächster Schritt:** Arman hört und vergleicht Version A und Version B. Erst nach Freigabe startet der finale `1080×1920`-Produktionsrender (höhere Samples, optional 2 Frames früherer Schnitt in Shot 5).
 
+## Phase 01 – Visuelle & technische Neuausrichtung (22.12.2026)
+
+- **Neu angelegt (dauerhaft im Repo):**
+  - [produktion/REFERENZEN-TIKTOK-INSTAGRAM.md](produktion/REFERENZEN-TIKTOK-INSTAGRAM.md) – Konkurrenzanalyse der 8 Kern-Creator (`@sparethoughtstudios`, `@so.thats.how`, `@zekoshows`/`@zekoexplains`, `@inside_decoded`, `@baultro3d`, `Hidden By Design`, `Mildly Elsewhere`, `Simpleclub`) + 8 Qualitätsvorbilder (YouTube/3D/Manim), klar getrennt nach Screenshot-/Recherche-Status und noch offenen Video-Sichtungen.
+  - [produktion/VISUELLE-NEUAUSRICHTUNG.md](produktion/VISUELLE-NEUAUSRICHTUNG.md) – Bestandsaufnahme (`19` `blender-lib`-Module, `35` `produktion/`-Ordner, installierte Tools), konkrete Schwächen & Lösungen, kostenlose Tool-Matrix (0 Credits), 5 Entwicklungsphasen, 5 bewusste Stil-Prototypen (verschiedene Welten statt Einheits-Look) und überprüfbare Qualitätskriterien.
+- **Hinweis:** Beide Dateien existierten zuvor auf keinem Branch (`git fetch --all` geprüft) und wurden in Phase 01 neu erstellt. Keine vollständige Videoproduktion gestartet.
+- **Nächster Schritt:** Rückmeldung von Arman / ChatGPT zu Phase 01 sowie Hörprüfung der V4.3-Vorschauen (Version A & B).
+
 ## Bei jeder Übergabe aktualisieren
 
 Wer einen Arbeitsschritt abschließt, aktualisiert diese Datei im selben Branch. Datum, Bearbeiter, letzter geprüfter Produktionscommit, tatsächlich getestete Ergebnisse, lokale Arbeit, offene Probleme und genau den nächsten Schritt festhalten.
