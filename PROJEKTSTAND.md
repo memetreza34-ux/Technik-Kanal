@@ -35,6 +35,18 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · Phase 03b – Zwei neue High-End-Cycles-Bildwelten (6× `1080×1920`, Lookdev vor Animation).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `0399d67`). Phase 03 wurde vom Nutzer und ChatGPT visuell abgelehnt (Blockout-Optik). Statt Oberflächenkosmetik wurden zwei grundverschiedene Bildwelten in **Blender 5.2 Cycles Metal GPU + HDRI + prozeduralem PBR + OpenImageDenoise + AgX + DoF** neu gebaut. Keine Videos gerendert, kein Merge in `main`, 0 Credits.
+
+- **Übersichtstafel:** `/Volumes/T7/Technik-Ausgaben/phase03b-lookdev/phase03b_overview_6x.jpg` (`501 KB`)
+- **Konzept A – Tiefseekabel** ([world_a_subsea_cycles.py](produktion/phase03b-lookdev/world_a_subsea_cycles.py)): `A1_tiefsee_establishing.jpg`, `A2_querschnitt_hero.jpg` (18 massiv gefüllte helikale Stahldrähte, Bitumen-Garn, gebürstetes Kupfer, Alu-Barriere, Gel-Hülle), `A3_glasfaser_makro.jpg` (82 mm, `f/2.8`, farbcodierte Glasfasern im Bokeh).
+- **Konzept B – Design-Küche Induktion** ([world_b_induction_cycles.py](produktion/phase03b-lookdev/world_b_induction_cycles.py)): `B1_kueche_establishing.jpg` (Granit, Quer-Fliesen, LED-Streifen, Edelstahl vs. Borosilikat), `B2_spulen_schnitt_vergleich.jpg` (archimedische 8,5-W.-Kupferspulen auf Ferrit), `B3_induktionsspule_makro.jpg`.
+- **Doku & Selbstkritik:** [produktion/phase03b-lookdev/README.md](produktion/phase03b-lookdev/README.md).
+- **Nächster Schritt:** Ausdrückliche visuelle Freigabe von Arman und ChatGPT zu den 6 Bildern abwarten — erst danach beginnt die Animation dieser Welten.
+
+---
+
+### Archiv: Phase 03 – Technische Restkorrekturen + 5 Stil-Prototypen (23.12.2026, visuell abgelehnt)
+
 **23.12.2026 · Phase 03 – Technische Restkorrekturen + fünf individuelle Stil-Prototypen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `78bfd1f`). Kein Merge in `main`, keine vollständige Videoproduktion, keine kostenpflichtigen Credits, keine Überarbeitung bestehender Videos.
 
 ### 1. Technische Restkorrekturen nach ChatGPT-Prüfung (`78bfd1f`)
