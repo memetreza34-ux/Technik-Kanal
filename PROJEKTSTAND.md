@@ -35,6 +35,18 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · Phase 03c – Zwei überarbeitete Storytelling-Hero-Stills (`1080×1920`, Cycles 96 Samples).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `2716e3c`). Noch **keine** Animationen gestartet, keine neuen Themen, kein Merge in `main`, 0 Credits.
+
+- **Hero A – Tiefseekabel:** `/Volumes/T7/Technik-Ausgaben/phase03c-heroes/Hero_A_Tiefseekabel_Story.jpg` (`329 KB`) — fein geriffeltes Silt-Sediment, eingesunkenes Kabel mit Verdrängungswülsten & Geröll, begrenzte `VolumeScatter`-Atmosphäre, warmes ROV-Streiflicht über 18 helikalen Stahldrähten.
+- **Hero B – Induktionsküche:** `/Volumes/T7/Technik-Ausgaben/phase03c-heroes/Hero_B_Induktion_Story.jpg` (`306 KB`) — geschlossener dunkler Unterschrank + Induktions-Chassis, geschnittene Glaskeramik-Kante, keine Neon-Torus-Ringe mehr, 128-Segment-Edelstahl- vs. Borosilikat-Topf, dezente Magnetfeld-Bögen.
+- **Vorher-Nachher-Tafel (03b vs. 03c):** `/Volumes/T7/Technik-Ausgaben/phase03c-heroes/Phase03b_vs_03c_Vergleich.jpg` (`382 KB`).
+- **Doku & ehrliche Restkritik:** [produktion/phase03c-heroes/README.md](produktion/phase03c-heroes/README.md).
+- **Nächster Schritt:** Ausdrückliche visuelle Freigabe von Arman und ChatGPT abwarten.
+
+---
+
+### Archiv: Phase 03b – 6× Cycles-Lookdev-Stills (23.12.2026)
+
 **23.12.2026 · Phase 03b – Zwei neue High-End-Cycles-Bildwelten (6× `1080×1920`, Lookdev vor Animation).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `0399d67`). Phase 03 wurde vom Nutzer und ChatGPT visuell abgelehnt (Blockout-Optik). Statt Oberflächenkosmetik wurden zwei grundverschiedene Bildwelten in **Blender 5.2 Cycles Metal GPU + HDRI + prozeduralem PBR + OpenImageDenoise + AgX + DoF** neu gebaut. Keine Videos gerendert, kein Merge in `main`, 0 Credits.
 
 - **Übersichtstafel:** `/Volumes/T7/Technik-Ausgaben/phase03b-lookdev/phase03b_overview_6x.jpg` (`501 KB`)
