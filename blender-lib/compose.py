@@ -138,7 +138,13 @@ def resolve_overlay_window(ov_cfg: dict, fps: float, total_frames: int) -> tuple
 
 
 def resolve_overlay_local_index(ov_cfg: dict, frame_num: int, fps: float, total_frames: int) -> int | None:
-    """Löst das aktive Overlay-Frame FPS-unabhängig auf (unterstützt `source_fps` != Video-`fps`)."""
+    """Löst das aktive Overlay-Frame FPS-unabhängig auf (unterstützt `source_fps` != Video-`fps`).
+
+    Verhindert Überlauf über den letzten Quellframe (z. B. 1 s 30-fps-Overlay auf 60-fps-Video
+    liefert am Frame 60 exakt Quellframe 30 statt 31).
+    """
+    import math
+
     s_f, e_f = resolve_overlay_window(ov_cfg, fps, total_frames)
     if not (s_f <= frame_num <= e_f):
         return None
@@ -147,9 +153,17 @@ def resolve_overlay_local_index(ov_cfg: dict, frame_num: int, fps: float, total_
     if src_fps <= 0 or fps <= 0:
         raise ValueError(f"Ungültige Overlay-FPS: source_fps={src_fps}, video_fps={fps}")
     if abs(src_fps - fps) < 1e-6:
-        return frame_num - s_f + offset
-    elapsed_s = (frame_num - s_f) / float(fps)
-    return int(round(elapsed_s * src_fps)) + offset
+        raw_idx = frame_num - s_f + offset
+    else:
+        elapsed_s = (frame_num - s_f) / float(fps)
+        raw_idx = int(math.floor(elapsed_s * src_fps + 1e-9)) + offset
+
+    if "source_frames" in ov_cfg:
+        max_idx = offset + max(0, int(ov_cfg["source_frames"]) - 1)
+    else:
+        win_dur_s = (e_f - s_f + 1) / float(fps)
+        max_idx = offset + max(0, int(round(win_dur_s * src_fps)) - 1)
+    return min(raw_idx, max_idx)
 
 
 def resolve_tracked_marker(marker: dict, tracks: dict, frame_num: int) -> dict:

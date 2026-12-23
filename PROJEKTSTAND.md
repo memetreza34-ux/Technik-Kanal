@@ -35,6 +35,36 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · Phase 03 – Technische Restkorrekturen + fünf individuelle Stil-Prototypen.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `78bfd1f`). Kein Merge in `main`, keine vollständige Videoproduktion, keine kostenpflichtigen Credits, keine Überarbeitung bestehender Videos.
+
+### 1. Technische Restkorrekturen nach ChatGPT-Prüfung (`78bfd1f`)
+
+- **`blender-lib/geometry_qa.py` (`run_sequence_qa`):**
+  - Erkennt fehlende Frames (`missing_frame`, deaktivierbar via `allow_frame_gaps=True`).
+  - Erkennt unbemerkt verschwundene Bauteile zwischen Frames (`part_disappeared`, konfigurierbar via `allow_dynamic_parts` / `allow_disappear_parts`).
+- **`blender-lib/compose.py` (`resolve_overlay_local_index`):**
+  - Nutzt `math.floor()` + Obergrenzen-Clamping (`source_frames` oder Fensterdauer): ein 1-sekündiges 30-FPS-Overlay auf einem 60-FPS-Video liefert am letzten Frame 60 exakt Quellframe **30** statt 31.
+- **Tests:** `blender-lib/test_phase02.py` **19/19 PASS** (`0.118 s`).
+
+### 2. Fünf individuelle Stil-Prototypen (`produktion/phase03-prototypes/`)
+
+Alle gerendert als echte `5,00 s`-MP4-Vorschauen (`540×960`, 30 fps, H.264/AAC, 0 Credits) auf `/Volumes/T7/Technik-Ausgaben/phase03-prototypes/`:
+
+- **P1 Supermarkt-Diebstahlsicherung** (`p1_supermarket_eas.mp4`): Helle Alltagswelt, Fliesenboden, Alu/Acryl-Tore mit Kupfer-Antenne, 8,2-MHz-Feld + Tag-Resonanz-Echo + LED-Alarmwechsel.
+- **P2 Induktionskochfeld** (`p2_induction_compare.mp4`): Dunkles Labor-Studio, A/B-Direktvergleich Stahltopf (Wirbelströme + Glühen + Dampf) vs. Glastopf (kühl).
+- **P3 Tiefseekabel** (`p3_subsea_cable.mp4`): Blaue Tiefsee-Miniatur + teleskopischer 5-Schicht-Kabelquerschnitt (PE, Stahlbewehrung, Kupferrohr, Gel-Hülle, Glasfasern mit Lichtpuls).
+- **P4 Airbag und Gurtstraffer** (`p4_airbag_tensioner.mp4`): Graphit-Crashtest-Studio, kausale Zeitlupe (Vorverlagerung → Gurtstraffer → Airbag-Entfaltung → Abfangen).
+- **P5 WLAN-Wohnung** (`p5_wifi_hybrid.mp4`): Helle Wohnungs-Isometrie + transparentes Manim-CE-v0.22.1-Overlay (`WLAN · Dämpfung durch Wand`, `compose.apply_overlays()`).
+- **5er-Vergleichstafel:** `phase03_comparison_sheet.jpg` (visuell geprüft via `read_file`). Details & 7-Dimensionen-Bewertung siehe [produktion/phase03-prototypes/README.md](produktion/phase03-prototypes/README.md).
+
+### Nächster Schritt
+
+- ChatGPT-/Arman-Feedback zu den fünf Stil-Prototypen abwarten; anschließend gezieltes Qualitäts-Polish (z. B. `shade_smooth()`, P2-Volumendampf, P3-Framing, P5-Overlay-Position) oder erste echte 60–90-s-Produktion im stärksten ausgewählten Stil.
+
+---
+
+### Archiv: Phase 02b – Korrekturen nach unabhängiger ChatGPT-Prüfung (22.12.2026)
+
 **22.12.2026 · Phase 02b – Korrekturen nach unabhängiger ChatGPT-Prüfung (Commit `d30b5ec`).** Bearbeitet auf `feat/wisonaut-quality-upgrade`. Kein Merge in `main`, keine vollständige Videoproduktion, keine LS-Schalter-Überarbeitung.
 
 ### Behobene Gegenproben & Erweiterungen

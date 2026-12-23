@@ -650,7 +650,8 @@ def run_sequence_qa(
     config: Optional[Dict[str, object]] = None,
     max_step_per_frame: Optional[float] = None,
 ) -> QAReport:
-    """Prüft eine ganze Frame-Sequenz (nicht nur einzelne Standbilder!) inkl. Trajektorien."""
+    """Prüft eine ganze Frame-Sequenz (nicht nur einzelne Standbilder!) inkl. Trajektorien,
+    Frame-Lücken und unbemerkt verschwundener Bauteile."""
     cfg = dict(config or {})
     report = QAReport()
     if not frames_parts:
@@ -667,11 +668,49 @@ def run_sequence_qa(
     sorted_frames = sorted(frames_parts.keys())
     report.metrics["frame_count"] = len(sorted_frames)
     report.metrics["frame_range"] = [sorted_frames[0], sorted_frames[-1]]
+
+    # 1. Fehlende Frames erkennen (sofern nicht explizit erlaubt)
+    if not bool(cfg.get("allow_frame_gaps", False)):
+        expected_range = range(
+            int(cfg.get("expected_start_frame", sorted_frames[0])),
+            int(cfg.get("expected_end_frame", sorted_frames[-1])) + 1,
+        )
+        present = set(sorted_frames)
+        missing = [f for f in expected_range if f not in present]
+        if missing:
+            report.metrics["missing_frames"] = missing
+            for mf in missing:
+                report.issues.append(
+                    QAIssue(
+                        check="missing_frame",
+                        severity="error",
+                        part=f"F{mf}",
+                        message=f"Frame F{mf} fehlt in der Sequenz",
+                    )
+                )
+
+    allow_dynamic = set(cfg.get("allow_dynamic_parts", ())) | set(cfg.get("allow_disappear_parts", ()))
     trajectories: Dict[str, Dict[int, Vec3]] = {}
     total_cleared = 0
+    prev_names: Optional[set[str]] = None
 
     for f_num in sorted_frames:
         parts = frames_parts[f_num]
+        cur_names = {p.name for p in parts}
+        # 2. Unbemerkt verschwundene Bauteile zwischen Frames erkennen
+        if prev_names is not None:
+            disappeared = sorted(n for n in (prev_names - cur_names) if n not in allow_dynamic)
+            for name in disappeared:
+                report.issues.append(
+                    QAIssue(
+                        check="part_disappeared",
+                        severity="error",
+                        part=f"F{f_num}:{name}",
+                        message=f"Bauteil '{name}' ist in Frame F{f_num} ohne Freigabe verschwunden",
+                    )
+                )
+        prev_names = cur_names
+
         for p in parts:
             trajectories.setdefault(p.name, {})[f_num] = p.center
         frame_cfg = dict(cfg)

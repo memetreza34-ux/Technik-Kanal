@@ -151,6 +151,27 @@ class TestGeometryQA(unittest.TestCase):
         self.assertEqual(len(issues_hit), 1)
         self.assertIn("OBB/SAT", issues_hit[0].message)
 
+    def test_sequence_qa_catches_missing_frame_and_disappeared_part(self):
+        # 1. Fehlender Frame F2 muss Fehler auslösen (außer allow_frame_gaps=True)
+        gapped = {
+            1: [gqa.PartBox("arm", (0, 0, 0), (1, 1, 1))],
+            3: [gqa.PartBox("arm", (0.2, 0, 0), (1.2, 1, 1))],
+        }
+        rep_gap = gqa.run_sequence_qa(gapped)
+        self.assertFalse(rep_gap.passed)
+        self.assertTrue(any(i.check == "missing_frame" and i.part == "F2" for i in rep_gap.issues))
+        self.assertTrue(gqa.run_sequence_qa(gapped, {"allow_frame_gaps": True}).passed)
+
+        # 2. Unbemerkt verschwundenes Bauteil muss Fehler auslösen (außer allow_dynamic_parts)
+        vanish = {
+            1: [gqa.PartBox("arm", (0, 0, 0), (1, 1, 1)), gqa.PartBox("bolt", (2, 0, 0), (3, 1, 1))],
+            2: [gqa.PartBox("arm", (0.2, 0, 0), (1.2, 1, 1))],
+        }
+        rep_vanish = gqa.run_sequence_qa(vanish)
+        self.assertFalse(rep_vanish.passed)
+        self.assertTrue(any(i.check == "part_disappeared" and "bolt" in i.part for i in rep_vanish.issues))
+        self.assertTrue(gqa.run_sequence_qa(vanish, {"allow_dynamic_parts": ["bolt"]}).passed)
+
     def test_sequence_qa_catches_mid_frame_jump(self):
         frames = {
             1: [gqa.PartBox("arm", (0, 0, 0), (1, 1, 1))],
@@ -225,9 +246,13 @@ class TestComposeOverlays(unittest.TestCase):
         self.assertEqual(compose.resolve_overlay_local_index(ov_60, frame_num=1, fps=30.0, total_frames=30), 1)
         self.assertEqual(compose.resolve_overlay_local_index(ov_60, frame_num=2, fps=30.0, total_frames=30), 3)
         self.assertEqual(compose.resolve_overlay_local_index(ov_60, frame_num=3, fps=30.0, total_frames=30), 5)
-        # 24-fps-Overlay auf 30-fps-Video: Frame 16 (0.5 s) -> ~13
+        # 24-fps-Overlay auf 30-fps-Video: Frame 16 (0.5 s) -> 13
         ov_24 = {"dir": "/tmp", "start_s": 0.0, "end_s": 1.0, "source_fps": 24.0, "offset": 1}
         self.assertEqual(compose.resolve_overlay_local_index(ov_24, frame_num=16, fps=30.0, total_frames=30), 13)
+        # 1 s 30-fps-Overlay auf 60-fps-Video: am letzten Frame 60 darf NIEMALS Quellframe 31 angefordert werden!
+        ov_30_on_60 = {"dir": "/tmp", "start_frame": 1, "end_frame": 60, "source_fps": 30.0, "offset": 1}
+        self.assertEqual(compose.resolve_overlay_local_index(ov_30_on_60, frame_num=1, fps=60.0, total_frames=60), 1)
+        self.assertEqual(compose.resolve_overlay_local_index(ov_30_on_60, frame_num=60, fps=60.0, total_frames=60), 30)
 
     def test_overlay_config_validation_catches_bad_values(self):
         bad_cfg = {
