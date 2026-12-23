@@ -12,6 +12,7 @@ import {Kuehlschrank} from './demos/Kuehlschrank';
 import {Wendeschuetz} from './demos/Wendeschuetz';
 import {Drehfeld} from './demos/Drehfeld';
 import {Motor3D} from './demos/Motor3D';
+import {Doppler3D} from './demos/Doppler3D';
 import {TechnikWeltDemo, TECHNIK_WELT_FRAMES} from './demos/TechnikWeltDemo';
 import {ZoneGuide} from './frame/Frame';
 import {Illustration, type IllustrationProps} from './illustration/Illustration';
@@ -39,6 +40,7 @@ export const Root:React.FC=()=>(<>
   <Composition id="DemoWendeschuetz" component={Wendeschuetz} durationInFrames={300} fps={SHORT_FPS} width={SHORT_WIDTH} height={SHORT_HEIGHT}/>
   <Composition id="DemoDrehfeld" component={Drehfeld} durationInFrames={450} fps={SHORT_FPS} width={SHORT_WIDTH} height={SHORT_HEIGHT}/>
   <Composition id="DemoMotor3D" component={Motor3D} durationInFrames={450} fps={SHORT_FPS} width={SHORT_WIDTH} height={SHORT_HEIGHT}/>
+  <Composition id="DemoDoppler3D" component={Doppler3D} durationInFrames={270} fps={30} width={1080} height={1920}/>
   <Composition id="TechnikWeltDemo" component={TechnikWeltDemo} durationInFrames={TECHNIK_WELT_FRAMES} fps={SHORT_FPS} width={SHORT_WIDTH} height={SHORT_HEIGHT}/>
   {/* Langvideo: KI-Bild + eigene Beschriftung (Standbild) */}
   <Composition id="Illustration" component={Illustration} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={illuDefaults} />
