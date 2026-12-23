@@ -35,6 +35,21 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · `@so.thats.how`-Analyse (12 Originalvideos) + neue eigenständige Kurzanimation `REISSVERSCHLUSS.` (7 s, 0 Credits).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `14e7928`). Kein Merge in `main`, keine Induktions-Tests mehr, keine KI-Video-Credits.
+
+- **Analyse `@so.thats.how` (12 Reels direkt im Browser geprüft):** [produktion/sothatshow-analyse.md](produktion/sothatshow-analyse.md)
+  - **Zentrale Erkenntnis:** Instagram markiert die geprüften Reels offiziell als **`KI-Inhalte`**, Profil-Bio nennt **`Made on @higgsfield.ai`**.
+  - **Unsere kostenlose Übertragung:** Radikale Klarheit, 3-Farben-Harmonie, ein einziger mechanischer Kern, Editorial-Titelkarte (gelbes Eyebrow + fetter weißer Titel mit gelbem Punkt + Ein-Satz-Hook) und ruhige Bewegung — **100 % deterministisch & fachlich exakt in Blender 5.2**.
+- **Neue eigenständige Animation:** [produktion/reissverschluss-short/](produktion/reissverschluss-short/)
+  - **MP4 (`540×960`, 30 fps, `7,00 s`, H.264/AAC, `3,3 MB`):** `/Volumes/T7/Technik-Ausgaben/reissverschluss-short/wisonaut_reissverschluss_7s.mp4`
+  - **Storyboard-Strip (`205 KB`):** `/Volumes/T7/Technik-Ausgaben/reissverschluss-short/reissverschluss_storyboard_strip.jpg` (visuell geprüft via `read_file`).
+  - **Ehrliche Restkritik:** Im geschlossenen Zustand ist zwischen linker und rechter Zahnreihe noch ein kleiner Spalt (besser echte Haken-/Mulden-Verzahnung); `tape_l/r`-Segmente und 3-teiliger Y-Keil können für ein Finale zu durchgehenden Bändern & einem einteiligen gefrästen Y-Körper verfeinert werden.
+- **Nächster Schritt:** Feedback von Arman und ChatGPT abwarten — erst danach Verfeinerung oder Full-HD-Ausbau.
+
+---
+
+### Archiv: Phase 04 – Drei Produktionsansätze (A / B / C, 23.12.2026)
+
 **23.12.2026 · Phase 04 – Drei Produktionsansätze (A: Blender 3D, B: Manim 2D-Motion-Graphics, C: Hybrid) als echte 6-s-Bewegungsproben.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `dda2f6c`). Kein Merge in `main`, keine vollständigen Videos, 0 Credits.
 
 - **Referenzen geprüft:** `goinsidemachines/blender-shorts-agent` (MIT, GitHub), `sparethoughtstudios.com`; `Qw_G8p-e4ds` war nicht indexiert (nicht fantasiert).
