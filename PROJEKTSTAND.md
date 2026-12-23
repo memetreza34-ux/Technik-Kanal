@@ -35,6 +35,21 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · Phase 04 – Drei Produktionsansätze (A: Blender 3D, B: Manim 2D-Motion-Graphics, C: Hybrid) als echte 6-s-Bewegungsproben.** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `dda2f6c`). Kein Merge in `main`, keine vollständigen Videos, 0 Credits.
+
+- **Referenzen geprüft:** `goinsidemachines/blender-shorts-agent` (MIT, GitHub), `sparethoughtstudios.com`; `Qw_G8p-e4ds` war nicht indexiert (nicht fantasiert).
+- **Gemeinsamer Erklärschritt (6,0 s, `540×960`, 30 fps, H.264/AAC):** „Warum wird auf Induktion nur der Stahltopf heiß?“
+  - **Ansatz A:** `/Volumes/T7/Technik-Ausgaben/phase04-approaches/approach_a_blender3d.mp4` (`1,8 MB`) — animierte Glaskeramik-Freilegung, Kupferspulen, Wechselfeld, Wirbelströme, Siedeblasen, 3-Phasen-Kamera.
+  - **Ansatz B:** `/Volumes/T7/Technik-Ausgaben/phase04-approaches/approach_b_manim_mograph.mp4` (`200 KB`) — redaktionelle 2D-Motion-Graphics (A/B-Split, rotierende Wirbelströme, AC-Sinuswelle, Live-Temperaturbalken `22 °C → 100 °C`).
+  - **Ansatz C:** `/Volumes/T7/Technik-Ausgaben/phase04-approaches/approach_c_hybrid.mp4` (`1,8 MB`) — Blender 3D + transparentes Manim-HUD über `compose.apply_overlays()`.
+  - **Vergleichstafel:** `/Volumes/T7/Technik-Ausgaben/phase04-approaches/phase04_comparison_sheet.jpg` (`163 KB`, visuell geprüft via `read_file`).
+- **Details & ehrliche Schwächen:** [produktion/phase04-approaches/README.md](produktion/phase04-approaches/README.md).
+- **Nächster Schritt:** Entscheidung mit Arman und ChatGPT, welcher Ansatz (A, B, C oder gezielte Kombination) für das nächste echte Erklärvideo gewählt wird.
+
+---
+
+### Archiv: Phase 03c – Zwei überarbeitete Storytelling-Hero-Stills (23.12.2026)
+
 **23.12.2026 · Phase 03c – Zwei überarbeitete Storytelling-Hero-Stills (`1080×1920`, Cycles 96 Samples).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `2716e3c`). Noch **keine** Animationen gestartet, keine neuen Themen, kein Merge in `main`, 0 Credits.
 
 - **Hero A – Tiefseekabel:** `/Volumes/T7/Technik-Ausgaben/phase03c-heroes/Hero_A_Tiefseekabel_Story.jpg` (`329 KB`) — fein geriffeltes Silt-Sediment, eingesunkenes Kabel mit Verdrängungswülsten & Geröll, begrenzte `VolumeScatter`-Atmosphäre, warmes ROV-Streiflicht über 18 helikalen Stahldrähten.
