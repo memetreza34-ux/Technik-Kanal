@@ -35,6 +35,21 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
+**23.12.2026 · Phase 05 – Neuer Produktionsworkflow (Poly Haven CC0-Assets + Remotion/R3F vs. Blender vs. Hybrid).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `6e46125`). Kein Merge in `main`, keine KI-Video-Credits, keine bestehenden Videos verändert.
+
+- **Wichtigste Erkenntnis:** Auf unserem **MacBook Air M4 (16 GB RAM)** sind lokale Image-to-3D-/Video-Modelle (`trellis2mlx`, `trellis-mac`, `mlx-video`) speicher-/zeitkritisch. Die **Poly Haven CC0 API** (`522` kostenlose, kommerziell freie GLTF-Modelle, PBR-Texturen & HDRIs) liefert dagegen sofort fotorealistische Alltagsgegenstände (`lightbulb_01`, `lightbulb_led` in `< 0,2 s` geladen!).
+- **Drei echte 9,0-s-Vergleichsvorschauen (`540×960`, 30 fps, H.264/AAC) auf `/Volumes/T7/Technik-Ausgaben/phase05-workflow/`:**
+  - **Test A (`test_a_remotion_r3f.mp4`, `1,3 MB`):** Three.js + React Three Fiber + Remotion + CC0-GLTF — **`11,9 s` Renderzeit** (14× schneller als Blender!), helle Editorial-Bühne + scharfe React-Motion-Design-Karten.
+  - **Test B (`test_b_blender_cc0.mp4`, `1,3 MB`):** Blender 5.2 + Studio-HDRI + CC0-GLTF (`2m 42s`) — stärkste Glasreflexionen & warmes Glühen.
+  - **Test C (`test_c_hybrid_cc0_manim.mp4`, `1,3 MB`):** Hybrid aus Blender CC0 + transparentem Manim-Energiefluss-Overlay (`95 % Hitze / 5 % Licht` vs. `80 % Licht / 20 % Wärme`).
+  - **Vergleichstafel (`155 KB`):** `phase05_comparison_sheet.jpg` (visuell geprüft via `read_file`).
+- **Doku, Recherche & Workflow-Empfehlung:** [produktion/phase05-workflow/README.md](produktion/phase05-workflow/README.md).
+- **Nächster Schritt:** Feedback von Arman & ChatGPT zu Test A vs. B vs. C — Empfehlung: **Test A (Remotion + R3F + CC0-GLTF)** als schneller Hauptstack, **Test B/C** gezielt für fotorealistische Glas-/Metall-Hero-Szenen.
+
+---
+
+### Archiv: `@so.thats.how`-Analyse + `REISSVERSCHLUSS.` (23.12.2026)
+
 **23.12.2026 · `@so.thats.how`-Analyse (12 Originalvideos) + neue eigenständige Kurzanimation `REISSVERSCHLUSS.` (7 s, 0 Credits).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `14e7928`). Kein Merge in `main`, keine Induktions-Tests mehr, keine KI-Video-Credits.
 
 - **Analyse `@so.thats.how` (12 Reels direkt im Browser geprüft):** [produktion/sothatshow-analyse.md](produktion/sothatshow-analyse.md)
