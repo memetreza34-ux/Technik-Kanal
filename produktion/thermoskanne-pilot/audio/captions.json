@@ -1,0 +1,1157 @@
+[
+ {
+  "text": "Gleicher",
+  "startMs": 290,
+  "endMs": 560,
+  "timestampMs": 425,
+  "confidence": 1
+ },
+ {
+  "text": " Kaffee,",
+  "startMs": 560,
+  "endMs": 1030,
+  "timestampMs": 795,
+  "confidence": 1
+ },
+ {
+  "text": " neunzig",
+  "startMs": 1030,
+  "endMs": 1540,
+  "timestampMs": 1285,
+  "confidence": 0
+ },
+ {
+  "text": " Grad",
+  "startMs": 1540,
+  "endMs": 1820,
+  "timestampMs": 1680,
+  "confidence": 1
+ },
+ {
+  "text": " heiß,",
+  "startMs": 1820,
+  "endMs": 2260,
+  "timestampMs": 2040,
+  "confidence": 1
+ },
+ {
+  "text": " zur",
+  "startMs": 2510,
+  "endMs": 2511,
+  "timestampMs": 2510,
+  "confidence": 1
+ },
+ {
+  "text": " selben",
+  "startMs": 2570,
+  "endMs": 2890,
+  "timestampMs": 2730,
+  "confidence": 1
+ },
+ {
+  "text": " Zeit",
+  "startMs": 2890,
+  "endMs": 3050,
+  "timestampMs": 2970,
+  "confidence": 1
+ },
+ {
+  "text": " eingeschenkt.",
+  "startMs": 3150,
+  "endMs": 3920,
+  "timestampMs": 3535,
+  "confidence": 1
+ },
+ {
+  "text": " Nach",
+  "startMs": 4000,
+  "endMs": 4140,
+  "timestampMs": 4070,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 4210,
+  "endMs": 4360,
+  "timestampMs": 4285,
+  "confidence": 1
+ },
+ {
+  "text": " Stunden",
+  "startMs": 4360,
+  "endMs": 4740,
+  "timestampMs": 4550,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 4740,
+  "endMs": 4890,
+  "timestampMs": 4815,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 4940,
+  "endMs": 5090,
+  "timestampMs": 5015,
+  "confidence": 1
+ },
+ {
+  "text": " Tasse",
+  "startMs": 5090,
+  "endMs": 5360,
+  "timestampMs": 5225,
+  "confidence": 1
+ },
+ {
+  "text": " eiskalt,",
+  "startMs": 5360,
+  "endMs": 5920,
+  "timestampMs": 5640,
+  "confidence": 1
+ },
+ {
+  "text": " aber",
+  "startMs": 6020,
+  "endMs": 6100,
+  "timestampMs": 6060,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 6110,
+  "endMs": 6250,
+  "timestampMs": 6180,
+  "confidence": 1
+ },
+ {
+  "text": " Thermoskanne",
+  "startMs": 6250,
+  "endMs": 6810,
+  "timestampMs": 6530,
+  "confidence": 1
+ },
+ {
+  "text": " dampft",
+  "startMs": 6810,
+  "endMs": 7090,
+  "timestampMs": 6950,
+  "confidence": 1
+ },
+ {
+  "text": " immer",
+  "startMs": 7090,
+  "endMs": 7330,
+  "timestampMs": 7210,
+  "confidence": 1
+ },
+ {
+  "text": " noch.",
+  "startMs": 7330,
+  "endMs": 7590,
+  "timestampMs": 7460,
+  "confidence": 1
+ },
+ {
+  "text": " Wie",
+  "startMs": 7860,
+  "endMs": 7910,
+  "timestampMs": 7885,
+  "confidence": 1
+ },
+ {
+  "text": " hält",
+  "startMs": 7910,
+  "endMs": 8160,
+  "timestampMs": 8035,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 8160,
+  "endMs": 8300,
+  "timestampMs": 8230,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 8310,
+  "endMs": 8450,
+  "timestampMs": 8380,
+  "confidence": 1
+ },
+ {
+  "text": " Wärme",
+  "startMs": 8480,
+  "endMs": 8710,
+  "timestampMs": 8595,
+  "confidence": 1
+ },
+ {
+  "text": " fest,",
+  "startMs": 8820,
+  "endMs": 8980,
+  "timestampMs": 8900,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 9270,
+  "endMs": 9410,
+  "timestampMs": 9340,
+  "confidence": 1
+ },
+ {
+  "text": " ohne",
+  "startMs": 9410,
+  "endMs": 9660,
+  "timestampMs": 9535,
+  "confidence": 1
+ },
+ {
+  "text": " Strom?",
+  "startMs": 9660,
+  "endMs": 10320,
+  "timestampMs": 9990,
+  "confidence": 0
+ },
+ {
+  "text": " Schauen",
+  "startMs": 10320,
+  "endMs": 10530,
+  "timestampMs": 10425,
+  "confidence": 1
+ },
+ {
+  "text": " wir",
+  "startMs": 10530,
+  "endMs": 10690,
+  "timestampMs": 10610,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 10690,
+  "endMs": 10790,
+  "timestampMs": 10740,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 10790,
+  "endMs": 10950,
+  "timestampMs": 10870,
+  "confidence": 1
+ },
+ {
+  "text": " Wand:",
+  "startMs": 10950,
+  "endMs": 11190,
+  "timestampMs": 11070,
+  "confidence": 1
+ },
+ {
+  "text": " Eine",
+  "startMs": 11460,
+  "endMs": 11550,
+  "timestampMs": 11505,
+  "confidence": 1
+ },
+ {
+  "text": " Thermoskanne",
+  "startMs": 11550,
+  "endMs": 12110,
+  "timestampMs": 11830,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 12110,
+  "endMs": 12250,
+  "timestampMs": 12180,
+  "confidence": 1
+ },
+ {
+  "text": " eigentlich",
+  "startMs": 12250,
+  "endMs": 12730,
+  "timestampMs": 12490,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 12730,
+  "endMs": 12920,
+  "timestampMs": 12825,
+  "confidence": 1
+ },
+ {
+  "text": " Flasche",
+  "startMs": 12920,
+  "endMs": 13230,
+  "timestampMs": 13075,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 13260,
+  "endMs": 13330,
+  "timestampMs": 13295,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 13330,
+  "endMs": 13570,
+  "timestampMs": 13450,
+  "confidence": 1
+ },
+ {
+  "text": " zweiten",
+  "startMs": 13570,
+  "endMs": 13880,
+  "timestampMs": 13725,
+  "confidence": 1
+ },
+ {
+  "text": " Flasche.",
+  "startMs": 13940,
+  "endMs": 14360,
+  "timestampMs": 14150,
+  "confidence": 1
+ },
+ {
+  "text": " Dazwischen",
+  "startMs": 14490,
+  "endMs": 14940,
+  "timestampMs": 14715,
+  "confidence": 1
+ },
+ {
+  "text": " liegt",
+  "startMs": 14970,
+  "endMs": 15160,
+  "timestampMs": 15065,
+  "confidence": 1
+ },
+ {
+  "text": " kein",
+  "startMs": 15250,
+  "endMs": 15420,
+  "timestampMs": 15335,
+  "confidence": 1
+ },
+ {
+  "text": " Schaumstoff",
+  "startMs": 15420,
+  "endMs": 15940,
+  "timestampMs": 15680,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 16020,
+  "endMs": 16130,
+  "timestampMs": 16075,
+  "confidence": 1
+ },
+ {
+  "text": " keine",
+  "startMs": 16190,
+  "endMs": 16410,
+  "timestampMs": 16300,
+  "confidence": 1
+ },
+ {
+  "text": " normale",
+  "startMs": 16410,
+  "endMs": 16780,
+  "timestampMs": 16595,
+  "confidence": 1
+ },
+ {
+  "text": " Luft,",
+  "startMs": 16780,
+  "endMs": 17160,
+  "timestampMs": 16970,
+  "confidence": 1
+ },
+ {
+  "text": " sondern",
+  "startMs": 17310,
+  "endMs": 17630,
+  "timestampMs": 17470,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 17640,
+  "endMs": 17830,
+  "timestampMs": 17735,
+  "confidence": 1
+ },
+ {
+  "text": " Vakuum.",
+  "startMs": 17840,
+  "endMs": 18350,
+  "timestampMs": 18095,
+  "confidence": 1
+ },
+ {
+  "text": " Mit",
+  "startMs": 18650,
+  "endMs": 18651,
+  "timestampMs": 18650,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 18650,
+  "endMs": 18880,
+  "timestampMs": 18765,
+  "confidence": 1
+ },
+ {
+  "text": " dazwischen",
+  "startMs": 18880,
+  "endMs": 19430,
+  "timestampMs": 19155,
+  "confidence": 1
+ },
+ {
+  "text": " stoßen",
+  "startMs": 19450,
+  "endMs": 19780,
+  "timestampMs": 19615,
+  "confidence": 1
+ },
+ {
+  "text": " Moleküle",
+  "startMs": 19860,
+  "endMs": 20340,
+  "timestampMs": 20100,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 20340,
+  "endMs": 20510,
+  "timestampMs": 20425,
+  "confidence": 1
+ },
+ {
+  "text": " Billardkugeln",
+  "startMs": 20510,
+  "endMs": 21240,
+  "timestampMs": 20875,
+  "confidence": 1
+ },
+ {
+  "text": " aneinander",
+  "startMs": 21240,
+  "endMs": 21860,
+  "timestampMs": 21550,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 22130,
+  "endMs": 22131,
+  "timestampMs": 22130,
+  "confidence": 1
+ },
+ {
+  "text": " tragen",
+  "startMs": 22140,
+  "endMs": 22470,
+  "timestampMs": 22305,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 22470,
+  "endMs": 22610,
+  "timestampMs": 22540,
+  "confidence": 1
+ },
+ {
+  "text": " Hitze",
+  "startMs": 22640,
+  "endMs": 22880,
+  "timestampMs": 22760,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 23000,
+  "endMs": 23090,
+  "timestampMs": 23045,
+  "confidence": 1
+ },
+ {
+  "text": " Wärmeleitung",
+  "startMs": 23090,
+  "endMs": 23810,
+  "timestampMs": 23450,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 23810,
+  "endMs": 23980,
+  "timestampMs": 23895,
+  "confidence": 1
+ },
+ {
+  "text": " Wärmeströmung",
+  "startMs": 23980,
+  "endMs": 24810,
+  "timestampMs": 24395,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 24810,
+  "endMs": 25210,
+  "timestampMs": 25010,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 25210,
+  "endMs": 25390,
+  "timestampMs": 25300,
+  "confidence": 1
+ },
+ {
+  "text": " außen.",
+  "startMs": 25450,
+  "endMs": 25990,
+  "timestampMs": 25720,
+  "confidence": 1
+ },
+ {
+  "text": " Saugt",
+  "startMs": 26200,
+  "endMs": 26380,
+  "timestampMs": 26290,
+  "confidence": 1
+ },
+ {
+  "text": " man",
+  "startMs": 26380,
+  "endMs": 26490,
+  "timestampMs": 26435,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 26580,
+  "endMs": 26730,
+  "timestampMs": 26655,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 26740,
+  "endMs": 26930,
+  "timestampMs": 26835,
+  "confidence": 1
+ },
+ {
+  "text": " ab,",
+  "startMs": 27050,
+  "endMs": 27190,
+  "timestampMs": 27120,
+  "confidence": 1
+ },
+ {
+  "text": " stehen",
+  "startMs": 27250,
+  "endMs": 27580,
+  "timestampMs": 27415,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 27580,
+  "endMs": 27760,
+  "timestampMs": 27670,
+  "confidence": 1
+ },
+ {
+  "text": " Moleküle",
+  "startMs": 27760,
+  "endMs": 28300,
+  "timestampMs": 28030,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 28300,
+  "endMs": 28420,
+  "timestampMs": 28360,
+  "confidence": 1
+ },
+ {
+  "text": " Leeren",
+  "startMs": 28420,
+  "endMs": 28900,
+  "timestampMs": 28660,
+  "confidence": 1
+ },
+ {
+  "text": " —",
+  "startMs": 28900,
+  "endMs": 29150,
+  "timestampMs": 29025,
+  "confidence": 0
+ },
+ {
+  "text": " Leitung",
+  "startMs": 29150,
+  "endMs": 29410,
+  "timestampMs": 29280,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 29490,
+  "endMs": 29590,
+  "timestampMs": 29540,
+  "confidence": 1
+ },
+ {
+  "text": " Strömung",
+  "startMs": 29590,
+  "endMs": 30110,
+  "timestampMs": 29850,
+  "confidence": 1
+ },
+ {
+  "text": " brechen",
+  "startMs": 30110,
+  "endMs": 30450,
+  "timestampMs": 30280,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 30520,
+  "endMs": 30840,
+  "timestampMs": 30680,
+  "confidence": 1
+ },
+ {
+  "text": " ab.",
+  "startMs": 30840,
+  "endMs": 31070,
+  "timestampMs": 30955,
+  "confidence": 1
+ },
+ {
+  "text": " Doch",
+  "startMs": 31330,
+  "endMs": 31420,
+  "timestampMs": 31375,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 31420,
+  "endMs": 31610,
+  "timestampMs": 31515,
+  "confidence": 1
+ },
+ {
+  "text": " Weg",
+  "startMs": 31610,
+  "endMs": 31800,
+  "timestampMs": 31705,
+  "confidence": 1
+ },
+ {
+  "text": " bleibt",
+  "startMs": 31800,
+  "endMs": 32110,
+  "timestampMs": 31955,
+  "confidence": 1
+ },
+ {
+  "text": " selbst",
+  "startMs": 32250,
+  "endMs": 32530,
+  "timestampMs": 32390,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 32650,
+  "endMs": 32710,
+  "timestampMs": 32680,
+  "confidence": 1
+ },
+ {
+  "text": " Vakuum",
+  "startMs": 32710,
+  "endMs": 33090,
+  "timestampMs": 32900,
+  "confidence": 1
+ },
+ {
+  "text": " offen:",
+  "startMs": 33090,
+  "endMs": 33590,
+  "timestampMs": 33340,
+  "confidence": 1
+ },
+ {
+  "text": " unsichtbare",
+  "startMs": 33840,
+  "endMs": 34260,
+  "timestampMs": 34050,
+  "confidence": 1
+ },
+ {
+  "text": " Wärmestrahlung",
+  "startMs": 34260,
+  "endMs": 35050,
+  "timestampMs": 34655,
+  "confidence": 1
+ },
+ {
+  "text": " fliegt",
+  "startMs": 35050,
+  "endMs": 35350,
+  "timestampMs": 35200,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 35350,
+  "endMs": 35730,
+  "timestampMs": 35540,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 35730,
+  "endMs": 36000,
+  "timestampMs": 35865,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 36000,
+  "endMs": 36160,
+  "timestampMs": 36080,
+  "confidence": 1
+ },
+ {
+  "text": " Nichts",
+  "startMs": 36160,
+  "endMs": 36470,
+  "timestampMs": 36315,
+  "confidence": 1
+ },
+ {
+  "text": " hindurch.",
+  "startMs": 36510,
+  "endMs": 37060,
+  "timestampMs": 36785,
+  "confidence": 1
+ },
+ {
+  "text": " Deshalb",
+  "startMs": 37340,
+  "endMs": 37520,
+  "timestampMs": 37430,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 37540,
+  "endMs": 37660,
+  "timestampMs": 37600,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 37720,
+  "endMs": 37850,
+  "timestampMs": 37785,
+  "confidence": 1
+ },
+ {
+  "text": " Innenwand",
+  "startMs": 37850,
+  "endMs": 38330,
+  "timestampMs": 38090,
+  "confidence": 1
+ },
+ {
+  "text": " spiegelglatt",
+  "startMs": 38330,
+  "endMs": 38950,
+  "timestampMs": 38640,
+  "confidence": 1
+ },
+ {
+  "text": " beschichtet",
+  "startMs": 38950,
+  "endMs": 39490,
+  "timestampMs": 39220,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 39760,
+  "endMs": 39761,
+  "timestampMs": 39760,
+  "confidence": 1
+ },
+ {
+  "text": " wirft",
+  "startMs": 39790,
+  "endMs": 40020,
+  "timestampMs": 39905,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 40020,
+  "endMs": 40090,
+  "timestampMs": 40055,
+  "confidence": 1
+ },
+ {
+  "text": " Strahlung",
+  "startMs": 40210,
+  "endMs": 40650,
+  "timestampMs": 40430,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 40650,
+  "endMs": 40800,
+  "timestampMs": 40725,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 40830,
+  "endMs": 40960,
+  "timestampMs": 40895,
+  "confidence": 1
+ },
+ {
+  "text": " Spiegel",
+  "startMs": 40970,
+  "endMs": 41330,
+  "timestampMs": 41150,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 41330,
+  "endMs": 41650,
+  "timestampMs": 41490,
+  "confidence": 1
+ },
+ {
+  "text": " zurück",
+  "startMs": 41650,
+  "endMs": 42030,
+  "timestampMs": 41840,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 42030,
+  "endMs": 42130,
+  "timestampMs": 42080,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 42130,
+  "endMs": 42290,
+  "timestampMs": 42210,
+  "confidence": 1
+ },
+ {
+  "text": " Kaffee.",
+  "startMs": 42290,
+  "endMs": 42720,
+  "timestampMs": 42505,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 42880,
+  "endMs": 42881,
+  "timestampMs": 42880,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 42900,
+  "endMs": 43010,
+  "timestampMs": 42955,
+  "confidence": 1
+ },
+ {
+  "text": " dichtet",
+  "startMs": 43150,
+  "endMs": 43460,
+  "timestampMs": 43305,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 43500,
+  "endMs": 43570,
+  "timestampMs": 43535,
+  "confidence": 1
+ },
+ {
+  "text": " isolierte",
+  "startMs": 43680,
+  "endMs": 44130,
+  "timestampMs": 43905,
+  "confidence": 1
+ },
+ {
+  "text": " Schraubdeckel",
+  "startMs": 44130,
+  "endMs": 44820,
+  "timestampMs": 44475,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 44890,
+  "endMs": 44980,
+  "timestampMs": 44935,
+  "confidence": 1
+ },
+ {
+  "text": " heißen",
+  "startMs": 45000,
+  "endMs": 45350,
+  "timestampMs": 45175,
+  "confidence": 1
+ },
+ {
+  "text": " Dampf",
+  "startMs": 45380,
+  "endMs": 45630,
+  "timestampMs": 45505,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 45630,
+  "endMs": 45970,
+  "timestampMs": 45800,
+  "confidence": 1
+ },
+ {
+  "text": " —",
+  "startMs": 45970,
+  "endMs": 46180,
+  "timestampMs": 46075,
+  "confidence": 0
+ },
+ {
+  "text": " nur",
+  "startMs": 46180,
+  "endMs": 46200,
+  "timestampMs": 46190,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 46200,
+  "endMs": 46310,
+  "timestampMs": 46255,
+  "confidence": 1
+ },
+ {
+  "text": " dünnen",
+  "startMs": 46310,
+  "endMs": 46680,
+  "timestampMs": 46495,
+  "confidence": 1
+ },
+ {
+  "text": " Metallhals",
+  "startMs": 46680,
+  "endMs": 47220,
+  "timestampMs": 46950,
+  "confidence": 1
+ },
+ {
+  "text": " entweicht",
+  "startMs": 47220,
+  "endMs": 47710,
+  "timestampMs": 47465,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 47710,
+  "endMs": 47860,
+  "timestampMs": 47785,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 47940,
+  "endMs": 48090,
+  "timestampMs": 48015,
+  "confidence": 1
+ },
+ {
+  "text": " winziger",
+  "startMs": 48090,
+  "endMs": 48510,
+  "timestampMs": 48300,
+  "confidence": 1
+ },
+ {
+  "text": " Rest.",
+  "startMs": 48510,
+  "endMs": 48900,
+  "timestampMs": 48705,
+  "confidence": 1
+ },
+ {
+  "text": " Drei",
+  "startMs": 49010,
+  "endMs": 49180,
+  "timestampMs": 49095,
+  "confidence": 1
+ },
+ {
+  "text": " unsichtbare",
+  "startMs": 49180,
+  "endMs": 49810,
+  "timestampMs": 49495,
+  "confidence": 1
+ },
+ {
+  "text": " Barrieren",
+  "startMs": 49810,
+  "endMs": 50310,
+  "timestampMs": 50060,
+  "confidence": 1
+ },
+ {
+  "text": " arbeiten",
+  "startMs": 50310,
+  "endMs": 50780,
+  "timestampMs": 50545,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen",
+  "startMs": 50780,
+  "endMs": 51360,
+  "timestampMs": 51070,
+  "confidence": 1
+ },
+ {
+  "text": " —",
+  "startMs": 51360,
+  "endMs": 51600,
+  "timestampMs": 51480,
+  "confidence": 0
+ },
+ {
+  "text": " genau",
+  "startMs": 51600,
+  "endMs": 51700,
+  "timestampMs": 51650,
+  "confidence": 1
+ },
+ {
+  "text": " deshalb",
+  "startMs": 51700,
+  "endMs": 51990,
+  "timestampMs": 51845,
+  "confidence": 1
+ },
+ {
+  "text": " schmeckt",
+  "startMs": 52050,
+  "endMs": 52470,
+  "timestampMs": 52260,
+  "confidence": 1
+ },
+ {
+  "text": " dein",
+  "startMs": 52470,
+  "endMs": 52630,
+  "timestampMs": 52550,
+  "confidence": 1
+ },
+ {
+  "text": " Kaffee",
+  "startMs": 52730,
+  "endMs": 52950,
+  "timestampMs": 52840,
+  "confidence": 1
+ },
+ {
+  "text": " auch",
+  "startMs": 53000,
+  "endMs": 53100,
+  "timestampMs": 53050,
+  "confidence": 1
+ },
+ {
+  "text": " Stunden",
+  "startMs": 53190,
+  "endMs": 53480,
+  "timestampMs": 53335,
+  "confidence": 1
+ },
+ {
+  "text": " später",
+  "startMs": 53550,
+  "endMs": 53840,
+  "timestampMs": 53695,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 53920,
+  "endMs": 54120,
+  "timestampMs": 54020,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 54120,
+  "endMs": 54270,
+  "timestampMs": 54195,
+  "confidence": 1
+ },
+ {
+  "text": " frisch",
+  "startMs": 54270,
+  "endMs": 54560,
+  "timestampMs": 54415,
+  "confidence": 1
+ },
+ {
+  "text": " gebrüht.",
+  "startMs": 54610,
+  "endMs": 55190,
+  "timestampMs": 54900,
+  "confidence": 1
+ }
+]

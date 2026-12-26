@@ -15,16 +15,13 @@ Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Qu
 
 ## Verbindlicher Produktionsentscheid (26.12.2026)
 
-- **Produktionsgrundlage:** Rückkehr zum bewährten **ursprünglichen Wisonaut-Stil** (Referenzen: `Kugelschreiber`, `Türschloss` und stabiler Stand `4ce4981` auf `main`) mit gezielten Qualitätsverbesserungen. **Kein** pauschaler Reset des Repositories.
-- **Optionale Verbesserungen auf `feat/wisonaut-quality-upgrade` bleiben vollständig erhalten:** Geometrie- & Kinematikprüfungen (`geometry_qa.py`), verbesserte Materialien/Bevels/Beleuchtung, prozedurales Sounddesign (`sound_library.py`), Three.js & GLSL (`Doppler3D.tsx`), Remotion & Manim, Planetengetriebe (`build_planetary.py`) sowie flexible Bildwelten und Kameramethoden.
-- **Grundsätze für alle kommenden Folgen:**
-  - Jede Folge wird individuell gestaltet.
-  - **Ausschließlich codebasierte visuelle Produktion** (Blender, Three.js/GLSL, Remotion, Manim, Python).
-  - **Keine KI-generierten Bilder oder Videos.**
-  - **Keine kostenpflichtigen Generierungscredits.**
-  - Keine starre Farbpalette, Umgebung oder Rendering-Engine.
-  - Verständlichkeit, Fachlichkeit und Unterhaltungswert haben Vorrang.
-  - Kontinuierliche Verbesserung anhand **echter Videoproduktionen** statt isolierter Endlos-Prototypen.
+- **Eigenständiges Animationsstudio:** Verbindliche Methode in [docs/WISONAUT-STUDIO-METHODE.md](docs/WISONAUT-STUDIO-METHODE.md). Keine endlosen Einzel-Experimente mehr — jede neue Folge folgt dem 5-Stufen-Ablauf (**Recherche & Regie → Stimme → vollständiger bewegter Animatic zur Freigabe → getrennte visuelle Ausarbeitung mit unabhängiger Kritik → Final-Export**).
+- **Bewährte Werkzeuge bleiben erhalten:** Zustandsbehafteter Blender-MCP-Workflow (`blender_studio_render`), Blender Python / Build123d / Geometry Nodes, Three.js & GLSL, Remotion, Manim, prozedurales Sounddesign (`sound_library.py`) und Geometrie-QA (`geometry_qa.py`). Keine unnötigen Systemumstellungen oder Paket-Installationen.
+- **Unverhandelbare Grundsätze:**
+  - Jede Folge erhält eine individuell gestaltete Bildwelt; jede Einstellung hat einen konkreten erzählerischen oder erklärenden Zweck.
+  - Wir kombinieren 3D, Makro, Schnittmodelle, 2D/2.5D, Simulationen und Maßstabssprünge je nach Thema — verständlich auch ohne unnötige Texteinblendungen.
+  - **Ausschließlich 100 % codebasierte visuelle Produktion** — **keine KI-generierten Bilder oder Videos**, **keine kostenpflichtigen Generierungsdienste**.
+  - Fachliche Korrektheit, Unterhaltung und sichtbare Ursache-Wirkung haben Vorrang.
 
 ---
 
