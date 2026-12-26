@@ -13,6 +13,21 @@ Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Qu
 
 ---
 
+## Verbindlicher Produktionsentscheid (26.12.2026)
+
+- **Produktionsgrundlage:** Rückkehr zum bewährten **ursprünglichen Wisonaut-Stil** (Referenzen: `Kugelschreiber`, `Türschloss` und stabiler Stand `4ce4981` auf `main`) mit gezielten Qualitätsverbesserungen. **Kein** pauschaler Reset des Repositories.
+- **Optionale Verbesserungen auf `feat/wisonaut-quality-upgrade` bleiben vollständig erhalten:** Geometrie- & Kinematikprüfungen (`geometry_qa.py`), verbesserte Materialien/Bevels/Beleuchtung, prozedurales Sounddesign (`sound_library.py`), Three.js & GLSL (`Doppler3D.tsx`), Remotion & Manim, Planetengetriebe (`build_planetary.py`) sowie flexible Bildwelten und Kameramethoden.
+- **Grundsätze für alle kommenden Folgen:**
+  - Jede Folge wird individuell gestaltet.
+  - **Ausschließlich codebasierte visuelle Produktion** (Blender, Three.js/GLSL, Remotion, Manim, Python).
+  - **Keine KI-generierten Bilder oder Videos.**
+  - **Keine kostenpflichtigen Generierungscredits.**
+  - Keine starre Farbpalette, Umgebung oder Rendering-Engine.
+  - Verständlichkeit, Fachlichkeit und Unterhaltungswert haben Vorrang.
+  - Kontinuierliche Verbesserung anhand **echter Videoproduktionen** statt isolierter Endlos-Prototypen.
+
+---
+
 ## Produktionsübergabe für Antigravity
 
 Für Shorts und Langvideos zuerst die [Referenzclips und Produktionsentscheidungen](produktion/ANTIGRAVITY.md) zur Bildwelt, zum Fließtext und zur Kameraführung lesen.
@@ -126,7 +141,7 @@ Für Wisonaut-Shorts und -Langvideos werden **keine** externen KI-Video-Credits 
 - **Alle Dateien auf der SSD**, nie auf dem Mac-Speicher.
 - **Text kommt nie aus der KI** – alle Beschriftungen und Untertitel setzt Remotion.
 - Eigener Kanalname **„Wisonaut“** (Branding in `channel/branding/`) – keine fremden Marken oder Kanäle kopieren.
-- **Stil & Qualität:** Wähle pro Thema und Szene aus dem [14-Methoden-Entscheidungssystem](produktion/VISUELLE-NEUAUSRICHTUNG.md) (fotorealistisch, stilisiert, Miniatur/Diorama, Schnittmodell, 2D, Charakter, Physiksimulation, Hybrid usw.). CAD-Detailgeometrie (`Build123d` / `cad_parts.py`) ist das Mittel für technische Schnittmodelle – **nicht** die einzige erlaubte Optik. Verworfen bleiben nur ungeprüfte KI-Slop-Clips, billige Primitiv-Klötze ohne Detail und Deko-Effekte ohne Erklärwert.
+- **Stil & Qualität:** Bewährter ursprünglicher Wisonaut-Stil (`Kugelschreiber`, `Türschloss`, `4ce4981`) als Ausgangspunkt, gezielt veredelt durch optionale Module (`geometry_qa.py`, `pro_materials.py`, `sound_library.py`, Three.js/GLSL, Manim, Remotion). Ausschließlich **100 % codebasierte visuelle Produktion**, **keine** KI-generierten Bilder oder Videos, **keine** kostenpflichtigen Credits. Verworfen bleiben ungeprüfte KI-Slop-Clips, billige Primitiv-Klötze ohne Detail und Deko-Effekte ohne Erklärwert.
 - **Jedes Video individuell & kein Dauer-Schwarz / keine Nachtwelt-Pflicht:** Hell, Tageslicht, Technikraum, Natur, Studio oder gezielt dunkel – immer so, wie die jeweilige Szene am besten verständlich und sehenswert wird.
 - **3-Wochen-Aufräumregel (T7):** Arbeitsdateien, Roh-Frames (`frames_draft/`, `frames_final/`, `frames_check/`) und erledigte Ausgaben unter `/Volumes/T7/Technik-Ausgaben/`, die **älter als 21 Tage (3 Wochen)** sind, dürfen gelöscht werden, damit die SSD frei bleibt. **Niemals** löschen: `blender-lib/`, `Branding-Wisonaut/` und die im Repo gesicherten Skripte (`produktion/`).
 - Bestehende Videos nur auf ausdrücklichen Wunsch umbauen.

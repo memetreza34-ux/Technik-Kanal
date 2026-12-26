@@ -35,7 +35,23 @@ Vor einer Stilanalyse Originale oder lokale Kopien suchen. Mit Zeitmarken Einsti
 
 ## Aktueller Produktionsstand
 
-**23.12.2026 · Phase 05 – Neuer Produktionsworkflow (Poly Haven CC0-Assets + Remotion/R3F vs. Blender vs. Hybrid).** Bearbeitet auf `feat/wisonaut-quality-upgrade` (bisheriger Stand: `6e46125`). Kein Merge in `main`, keine KI-Video-Credits, keine bestehenden Videos verändert.
+**26.12.2026 · Rückkehr zum ursprünglichen Wisonaut-Stil (mit gezielten Code-Only-Upgrades) bestätigt.** Branch: `feat/wisonaut-quality-upgrade` (kein Reset, kein ungeprüfter Merge in `main`, alle bisherigen Experimente erhalten).
+
+- **Visuelle Grundlage:** Ursprüngliche erfolgreiche Videos (`Kugelschreiber-35s.mp4`, `Tuerschloss-58s.mp4`) sowie stabiler `main`-Stand **`4ce4981`** (`Zylinderschloss CAD` + 8 Blender-Pro-Module).
+- **Verbindliche Grundsätze** dauerhaft in [AGENTS.md](AGENTS.md) verankert: jede Folge individuell · ausschließlich codebasierte visuelle Produktion · **keine KI-generierten Bilder oder Videos** · **0 Credits** · keine starre Farbpalette/Umgebung/Engine · Verständlichkeit, Fachlichkeit & Unterhaltungswert zuerst · kontinuierliche Verbesserung an echten Videoproduktionen.
+- **Erhaltene optionale Verbesserungen auf `feat/wisonaut-quality-upgrade` (`4ce4981..HEAD`):**
+  - `blender-lib/geometry_qa.py` + `blender-lib/test_phase02.py` (Geometrie-, Kontakt-, OBB/SAT- & Kinematik-Prüfungen)
+  - `blender-lib/sound_library.py` (kausales prozedurales Sounddesign)
+  - `blender-lib/compose.py` (erweiterte transparente Overlay-Brücke inkl. Cross-FPS-Clamping)
+  - `blender-lib/electro_parts.py`, `scripts/qa-render.mjs`, `scripts/check-production.mjs`, `scripts/lib/storyboard.mjs`
+  - `produktion/code-only-experiments/build_planetary.py` (Blender 5.2 Cycles, 20°-Involuten-Zahnräder, studio-lit)
+  - `src/demos/Doppler3D.tsx` + `produktion/code-only-experiments/build_doppler_audio.py` (Three.js + GLSL-Wellenfeld-Shader + Remotion + Live-Oszilloskop)
+- **Vergleichstafel (T7):** `/Volumes/T7/Technik-Ausgaben/fallback-vergleich/Wisonaut_Original_vs_CodeOnly_Vergleich.jpg`.
+- **Nächster Schritt:** Themenfreigabe von Arman abwarten (5 neue Vorschläge im Abschlussbericht vom 26.12.2026) — **noch keine vollständige Videoproduktion starten**.
+
+---
+
+### Archiv: Phase 05 – Poly Haven CC0 GLTF Workflow (23.12.2026)
 
 - **Wichtigste Erkenntnis:** Auf unserem **MacBook Air M4 (16 GB RAM)** sind lokale Image-to-3D-/Video-Modelle (`trellis2mlx`, `trellis-mac`, `mlx-video`) speicher-/zeitkritisch. Die **Poly Haven CC0 API** (`522` kostenlose, kommerziell freie GLTF-Modelle, PBR-Texturen & HDRIs) liefert dagegen sofort fotorealistische Alltagsgegenstände (`lightbulb_01`, `lightbulb_led` in `< 0,2 s` geladen!).
 - **Drei echte 9,0-s-Vergleichsvorschauen (`540×960`, 30 fps, H.264/AAC) auf `/Volumes/T7/Technik-Ausgaben/phase05-workflow/`:**
