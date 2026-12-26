@@ -299,43 +299,77 @@ def build_split_pipe_shell(name: str, pts, r_out: float, r_in: float, phi_start:
     return obj
 
 
-def build_trapped_water(name: str, pts, r_water: float, mat_water, parent=None):
-    """Exact U-bend water volume strictly inside pipe wall + animated Z-clipping for evaporation!"""
-    w_pts = [p.copy() for p in pts if p.z <= WEIR_Z - 0.015 and p.x <= 0.142]
-    mesh = bpy.data.meshes.new(name)
-    obj = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(obj)
+def update_water_mesh_for_level(obj, pts, r_water: float, z_level: float, t: float):
+    """Rebuild the REAL 3D water mesh dynamically for exact hydraulic level z_level (NO Boolean hack!)."""
+    # Collect centerline segments where p.z <= z_level, with exact interpolated left & right meniscus crossings!
+    w_pts = []
+    for i in range(len(pts) - 1):
+        p0, p1 = pts[i], pts[i + 1]
+        in0, in1 = p0.z <= z_level, p1.z <= z_level
+        if in0 and not in1:
+            u = (z_level - p0.z) / max(1e-6, p1.z - p0.z)
+            w_pts.append(p0.copy())
+            w_pts.append(p0.lerp(p1, u))
+        elif not in0 and in1:
+            u = (z_level - p0.z) / max(1e-6, p1.z - p0.z)
+            w_pts.append(p0.lerp(p1, u))
+        elif in0 and in1:
+            w_pts.append(p0.copy())
+    if pts[-1].z <= z_level:
+        w_pts.append(pts[-1].copy())
+
     bm = bmesh.new()
-    segs = 28
-    rings = []
-    n = len(w_pts)
-    for idx in range(n):
-        tan = (w_pts[1] - w_pts[0]).normalized() if idx == 0 else (w_pts[-1] - w_pts[-2]).normalized() if idx == n - 1 else (w_pts[idx + 1] - w_pts[idx - 1]).normalized()
-        b_vec = Vector((0.0, 1.0, 0.0))
-        n_vec = b_vec.cross(tan).normalized()
-        ring = []
-        for s in range(segs):
-            phi = 2.0 * math.pi * s / segs
-            radial = b_vec * math.cos(phi) + n_vec * math.sin(phi)
-            pos = w_pts[idx] + radial * r_water
-            if pos.y < SIPHON_Y + 0.0005:
-                pos.y = SIPHON_Y + 0.0005
-            ring.append(bm.verts.new(pos))
-        rings.append(ring)
-    for i in range(n - 1):
-        for s in range(segs):
-            sn = (s + 1) % segs
-            bm.faces.new((rings[i][s], rings[i + 1][s], rings[i + 1][sn], rings[i][sn]))
-    bm.faces.new(list(reversed(rings[0])))
-    bm.faces.new(rings[-1])
-    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-    bm.to_mesh(mesh)
+    if len(w_pts) >= 2:
+        segs = 28
+        rings = []
+        n = len(w_pts)
+        # Subtle living ripple on the two meniscus ends!
+        ripple = 0.0014 * math.sin(t * 9.0) * max(0.0, 1.0 - max(0.0, t - 4.5) * 0.12)
+        for idx in range(n):
+            tan = (w_pts[1] - w_pts[0]).normalized() if idx == 0 else (w_pts[-1] - w_pts[-2]).normalized() if idx == n - 1 else (w_pts[idx + 1] - w_pts[idx - 1]).normalized()
+            b_vec = Vector((0.0, 1.0, 0.0))
+            n_vec = b_vec.cross(tan).normalized()
+            is_end = (idx == 0 or idx == n - 1)
+            ring = []
+            for s in range(segs):
+                phi = 2.0 * math.pi * s / segs
+                radial = b_vec * math.cos(phi) + n_vec * math.sin(phi)
+                pos = w_pts[idx] + radial * r_water
+                # Flatten front face cleanly at cutaway plane
+                if pos.y < SIPHON_Y + 0.0006:
+                    pos.y = SIPHON_Y + 0.0006
+                # Clamp upper surface horizontally at exact hydraulic water level z_level + ripple!
+                if is_end:
+                    pos.z = min(pos.z, z_level + ripple * (1.0 if idx == 0 else -1.0))
+                else:
+                    pos.z = min(pos.z, z_level)
+                ring.append(bm.verts.new(pos))
+            rings.append(ring)
+
+        for i in range(n - 1):
+            for s in range(segs):
+                sn = (s + 1) % segs
+                bm.faces.new((rings[i][s], rings[i + 1][s], rings[i + 1][sn], rings[i][sn]))
+        bm.faces.new(list(reversed(rings[0])))
+        bm.faces.new(rings[-1])
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+
+    bm.to_mesh(obj.data)
     bm.free()
     for p in obj.data.polygons:
         p.use_smooth = True
+    obj.data.update()
+
+
+def build_trapped_water(name: str, pts, r_water: float, mat_water, parent=None):
+    """Create the dynamic water object whose real 3D geometry updates cleanly every frame."""
+    mesh = bpy.data.meshes.new(name)
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
     obj.data.materials.append(mat_water)
     if parent:
         obj.parent = parent
+    update_water_mesh_for_level(obj, pts, r_water, WEIR_Z - 0.015, 0.0)
     return obj
 
 
@@ -462,47 +496,37 @@ def build_scene():
     esc.data.materials.append(mats["brass"])
     esc.parent = siphon_grp
 
-    # Trapped water + Boolean Z-evaporation cutter (smoothly lowers the water level in Beat 5!)
+    # Dynamic real-geometry water seal (NO Boolean hack — updated geometrically per frame!)
     water_seal = build_trapped_water("WaterSeal", pts, PIPE_R_IN - 0.0012, mats["water"], parent=siphon_grp)
-    bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0.08, SIPHON_Y, WEIR_Z + 0.30))
-    evap_box = bpy.context.active_object
-    evap_box.name = "EvapCutter"
-    evap_box.scale = (0.45, 0.20, 0.60)
-    bpy.ops.object.transform_apply(scale=True)
-    evap_box.hide_render = True
-    evap_box.hide_viewport = True
-    wb = water_seal.modifiers.new("EvapBool", "BOOLEAN")
-    wb.operation = "DIFFERENCE"
-    wb.object = evap_box
 
     # Flowing faucet stream
     water_stream = add_curve_pipe("FaucetStream", [(0.0, 0.002, COUNTER_Z + 0.22), (0.0, 0.001, COUNTER_Z + 0.11), (0.0, 0.0, SINK_DRAIN_Z + 0.005)], 0.0055, mats["water"])
 
-    # TWO sculpted organic 3D Vapor Ribbons (smooth tapered curves — ZERO spheres!):
-    # 1) Blocked vapor ribbon curling inside right outlet & bouncing off water seal!
+    # TWO sculpted organic 3D Vapor Ribbons:
+    # 1) Blocked vapor ribbon stays STRICTLY above/right of the water surface (x >= 0.172, z >= 0.618 — NEVER enters water!)
     blocked_pts = [
-        (0.34, SIPHON_Y, WEIR_Z + 0.002),
-        (0.27, SIPHON_Y + 0.003, WEIR_Z - 0.004),
-        (0.20, SIPHON_Y - 0.002, WEIR_Z + 0.005),
-        (0.155, SIPHON_Y + 0.001, WEIR_Z - 0.006),
-        (0.185, SIPHON_Y + 0.003, WEIR_Z + 0.007),
+        (0.35, SIPHON_Y, WEIR_Z + 0.002),
+        (0.28, SIPHON_Y + 0.002, WEIR_Z - 0.003),
+        (0.22, SIPHON_Y - 0.001, WEIR_Z + 0.004),
+        (0.175, SIPHON_Y + 0.001, WEIR_Z - 0.002),
+        (0.205, SIPHON_Y + 0.002, WEIR_Z + 0.008),
     ]
-    ribbon_blocked = add_curve_pipe("GasRibbonBlocked", blocked_pts, 0.0065, mats["vapor"], bevel_res=8)
+    ribbon_blocked = add_curve_pipe("GasRibbonBlocked", blocked_pts, 0.0058, mats["vapor"], bevel_res=8)
     ribbon_blocked.data.bevel_factor_start = 0.0
     ribbon_blocked.data.bevel_factor_end = 0.0
 
-    # 2) Dry-breakthrough vapor ribbon sweeping ALL the way under the dry U-bend and rising up into the sink!
+    # 2) Dry-breakthrough vapor ribbon passes STRICTLY through the open air tunnel (z = 0.503, ABOVE dry puddle z = 0.488!)
     dry_pts = [
-        (0.34, SIPHON_Y, WEIR_Z),
+        (0.35, SIPHON_Y, WEIR_Z),
         (0.22, SIPHON_Y, WEIR_Z),
         (0.136, SIPHON_Y, 0.575),
-        (0.068, SIPHON_Y, 0.495),
+        (0.068, SIPHON_Y, 0.503),
         (0.0, SIPHON_Y, 0.575),
         (0.0, SIPHON_Y, 0.74),
         (0.0, SIPHON_Y, 0.92),
         (0.015, SIPHON_Y - 0.01, 1.05),
     ]
-    ribbon_dry = add_curve_pipe("GasRibbonDry", dry_pts, 0.0072, mats["vapor"], bevel_res=8)
+    ribbon_dry = add_curve_pipe("GasRibbonDry", dry_pts, 0.0064, mats["vapor"], bevel_res=8)
     ribbon_dry.data.bevel_factor_start = 0.0
     ribbon_dry.data.bevel_factor_end = 0.0
 
@@ -539,21 +563,16 @@ def build_scene():
         front_half.scale = (max(0.001, 1.0 - ease((t - 4.7) / 0.3)),) * 3
         front_half.keyframe_insert("scale", frame=f)
 
-        # Evaporation box descends smoothly during Beat 5 (7.5..8.9 s) BELOW inner bend crest (z=0.494) to open a clear air gap!
-        u_evap = ease((t - 7.5) / 1.35)
-        evap_box.location.z = lerp(WEIR_Z + 0.32, 0.494 + 0.30, u_evap)
-        evap_box.keyframe_insert("location", frame=f)
-
-        # Blocked gas ribbon curls in (5.4..7.8 s), then retracts as dry breakthrough takes over!
-        b_in = ease((t - 5.4) / 1.0)
-        b_out = ease((t - 7.8) / 0.5)
-        ribbon_blocked.data.bevel_factor_start = 0.0 + 0.95 * b_out
+        # Blocked gas ribbon curls in (5.4..7.4 s), then retracts cleanly BEFORE evaporation starts!
+        b_in = ease((t - 5.4) / 0.9)
+        b_out = ease((t - 7.3) / 0.45)
+        ribbon_blocked.data.bevel_factor_start = 0.0 + 0.98 * b_out
         ribbon_blocked.data.bevel_factor_end = b_in
         ribbon_blocked.data.keyframe_insert("bevel_factor_start", frame=f)
         ribbon_blocked.data.keyframe_insert("bevel_factor_end", frame=f)
 
-        # Dry breakthrough ribbon surges through the empty U-bend right up into the sink (8.7..11.2 s)!
-        d_in = ease((t - 8.7) / 1.8)
+        # Dry breakthrough ribbon starts ONLY AFTER water has evaporated below z = 0.490 (t >= 8.9 s)!
+        d_in = ease((t - 8.9) / 1.7)
         ribbon_dry.data.bevel_factor_end = d_in
         ribbon_dry.data.keyframe_insert("bevel_factor_end", frame=f)
 
@@ -587,6 +606,16 @@ def build_scene():
         cam.data.dof.focus_distance = (Vector(cam.location) - Vector(target.location)).length
         cam.data.dof.keyframe_insert("focus_distance", frame=f)
 
+    # Register real-time per-frame hydraulic water geometry updater (runs on frame_set AND animation render!)
+    def water_frame_handler(sc):
+        t_now = (sc.frame_current - 1) / FPS
+        u_ev = ease((t_now - 7.4) / 1.4)
+        # Water level drops smoothly from WEIR_Z - 0.015 (0.610) down to 0.486 (leaving a real open air gap!)
+        z_lvl = lerp(WEIR_Z - 0.015, 0.486, u_ev)
+        update_water_mesh_for_level(water_seal, pts, PIPE_R_IN - 0.0012, z_lvl, t_now)
+
+    bpy.app.handlers.frame_change_pre.clear()
+    bpy.app.handlers.frame_change_pre.append(water_frame_handler)
     return scene
 
 
@@ -616,10 +645,10 @@ def setup_render(scene, mode: str, samples: int):
     else:
         scene.render.engine = "BLENDER_EEVEE"
         scene.eevee.taa_render_samples = 24
-        scene.render.resolution_x = 540
-        scene.render.resolution_y = 960
+        scene.render.resolution_x = 1080
+        scene.render.resolution_y = 1920
         scene.render.image_settings.file_format = "JPEG"
-        scene.render.image_settings.quality = 90
+        scene.render.image_settings.quality = 91
 
 
 def main():

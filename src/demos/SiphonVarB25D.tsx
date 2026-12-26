@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 
 /**
  * Phase 03 – Variante B: Moderne 2.5D-/3D-Motion-Animation (Siphon / Geruchsverschluss).
@@ -143,11 +143,13 @@ export const SiphonVarB25D: React.FC = () => {
   const gasVis = ease((t - 6.1) / 0.5);
   const dryBreak = ease((t - 9.25) / 1.45);
 
-  // Crisp minimal state pill (appears ONLY when proving the two contrasting states — zero permanent HUD!)
-  const sealedBadgeOp = ease((t - 6.7) / 0.35) * ease((8.65 - t) / 0.3);
-  const dryBadgeOp = ease((t - 9.7) / 0.35);
-
-  const springPop = spring({frame: Math.max(0, frame - 200), fps, config: {damping: 14, stiffness: 180}});
+  // Subtle tactile rebound pulse when sewer gas hits the water seal (purely visual — NO text pills!)
+  const reboundPulse = gasVis > 0.1 && dryBreak < 0.05 ? 0.5 + 0.5 * Math.sin(t * 7.5) : 0;
+  // Physical top-to-bottom cutaway peel height (replaces simple opacity fade!)
+  const peelHeight = cutaway * 1120;
+  // 2.5D parallax offset for background wall vs foreground sink
+  const bgParallaxY = camY * 0.72;
+  const fgParallaxY = camY * 1.06;
 
   return (
     <AbsoluteFill style={{background: '#F4EFE6', fontFamily: 'Avenir Next, -apple-system, sans-serif'}}>
@@ -198,19 +200,25 @@ export const SiphonVarB25D: React.FC = () => {
               strokeLinejoin="round"
             />
           </mask>
+
+          {/* Animated surgical cutaway peel mask (peels pipe front wall open smoothly from top to bottom!) */}
+          <clipPath id="cutawayPeelClip">
+            <rect x="0" y="750" width="1200" height={peelHeight.toFixed(1)} />
+          </clipPath>
         </defs>
 
         {/* Subtle warm editorial background */}
         <rect width="1080" height="1920" fill="#EAE2D4" />
 
-        {/* Transformed camera scene */}
-        <g transform={`translate(540, 960) scale(${camScale.toFixed(4)}) translate(-540, ${(-960 + camY).toFixed(1)})`}>
-          {/* Architectural tiled wall above vanity */}
+        {/* Background layer with slower 2.5D parallax depth */}
+        <g transform={`translate(540, 960) scale(${(camScale * 0.99).toFixed(4)}) translate(-540, ${(-960 + bgParallaxY).toFixed(1)})`}>
           <rect x="-120" y="0" width="1320" height="820" fill="url(#tiles)" />
-          {/* Deep architectural slate-petrol recessed cabinet zone below vanity (high contrast for brass/water!) */}
           <rect x="-120" y="820" width="1320" height="1220" fill="#18242E" />
-          {/* Subtle cabinet vertical shadow line */}
           <line x1="940" y1="820" x2="940" y2="1960" stroke="#263645" strokeWidth="3" />
+        </g>
+
+        {/* Main midground + foreground scene */}
+        <g transform={`translate(540, 960) scale(${camScale.toFixed(4)}) translate(-540, ${(-960 + fgParallaxY).toFixed(1)})`}>
 
           {/* Warm Walnut Vanity Countertop (single crisp architectural slab with bevel highlight) */}
           <g filter="url(#depthShadow)">
@@ -302,8 +310,8 @@ export const SiphonVarB25D: React.FC = () => {
             <path d={PIPE_PATH} fill="none" stroke="#0F172A" strokeWidth={132} strokeLinejoin="round" />
             <path d={PIPE_PATH} fill="none" stroke="url(#brassGrad)" strokeWidth={122} strokeLinejoin="round" />
 
-            {/* Cutaway interior cavity (fades in smoothly as front pipe wall opens!) */}
-            <g opacity={cutaway}>
+            {/* Cutaway interior cavity (peels open physically from top to bottom via clipPath!) */}
+            <g clipPath="url(#cutawayPeelClip)">
               <path d={PIPE_PATH} fill="none" stroke="url(#pipeInner)" strokeWidth={94} strokeLinejoin="round" />
 
               {/* Animated falling water droplets inside left tailpiece while faucet runs */}
@@ -374,6 +382,19 @@ export const SiphonVarB25D: React.FC = () => {
                 </g>
               )}
 
+              {/* Tactile water-barrier rebound ripple right where gas hits the sealed water surface (zero text needed!) */}
+              {reboundPulse > 0.05 && (
+                <g opacity={reboundPulse * 0.85}>
+                  <path
+                    d={`M 632 ${yWaterSurf - 4} Q 675 ${yWaterSurf - 18 * reboundPulse}, 718 ${yWaterSurf - 4}`}
+                    fill="none"
+                    stroke="#E0F2FE"
+                    strokeWidth="4.5"
+                    strokeLinecap="round"
+                  />
+                </g>
+              )}
+
               {/* ORGANIC SINUOUS SEWER-GAS RIBBONS (blocked at water seal -> surges through when dry!) */}
               {gasVis > 0.01 && (
                 <g opacity={gasVis}>
@@ -405,24 +426,6 @@ export const SiphonVarB25D: React.FC = () => {
             {/* Wall flange collar on right */}
             <rect x="930" y="942" width="28" height="156" rx="8" fill="url(#brassGrad)" stroke="#0F172A" strokeWidth="4" />
           </g>
-
-          {/* Minimal floating state cue (NO permanent HUD, NO clutter — appears ONLY at the two contrasting payoffs!) */}
-          {sealedBadgeOp > 0.01 && (
-            <g transform={`translate(515, 1595) scale(${(0.92 + 0.08 * springPop).toFixed(3)})`} opacity={sealedBadgeOp}>
-              <rect x="-275" y="-36" width="550" height="72" rx="36" fill="#0F2937" stroke="#38BDF8" strokeWidth="3.5" />
-              <text x="0" y="9" textAnchor="middle" fill="#E0F2FE" fontSize="26" fontWeight="800" letterSpacing="2">
-                WASSERVERSCHLUSS DICHT
-              </text>
-            </g>
-          )}
-          {dryBadgeOp > 0.01 && (
-            <g transform="translate(515, 1595)" opacity={dryBadgeOp}>
-              <rect x="-305" y="-36" width="610" height="72" rx="36" fill="#3B1D14" stroke="#F59E0B" strokeWidth="3.5" />
-              <text x="0" y="9" textAnchor="middle" fill="#FEF3C7" fontSize="26" fontWeight="800" letterSpacing="2">
-                AUSGETROCKNET · GERUCH FREI
-              </text>
-            </g>
-          )}
         </g>
       </svg>
     </AbsoluteFill>

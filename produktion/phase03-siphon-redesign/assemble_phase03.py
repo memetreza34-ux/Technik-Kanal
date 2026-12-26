@@ -117,15 +117,15 @@ def main():
     # Mux Variant B (full 1080x1920!)
     raw_b = OUT / "var_b_motion25d/var_b_raw.mp4"
     if raw_b.exists():
-        out_b = OUT / "Siphon_Phase03_Variante_B_Motion25D_1080x1920.mp4"
+        out_b = OUT / "Siphon_Phase03b_Variante_B_Motion25D_1080x1920.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw_b), "-i", str(wav), "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out_b)], check=True)
         print("FINAL_B_DONE:", out_b)
 
-    # Mux Variant A (540x960 EEVEE motion sample)
+    # Mux Variant A (full 1080x1920!)
     fr_a = OUT / "var_a_stylized3d/frames"
     if (fr_a / "frame_0001.jpg").exists():
-        out_a = OUT / "Siphon_Phase03_Variante_A_Stylized3D_540x960.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", str(fr_a / "frame_%04d.jpg"), "-i", str(wav), "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out_a)], check=True)
+        out_a = OUT / "Siphon_Phase03b_Variante_A_Stylized3D_1080x1920.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", str(fr_a / "frame_%04d.jpg"), "-i", str(wav), "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out_a)], check=True)
         print("FINAL_A_DONE:", out_a)
 
     build_sheets()
