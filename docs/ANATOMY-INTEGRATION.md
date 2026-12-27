@@ -29,3 +29,20 @@
 npx tsc --noEmit
 node scripts/anatomy/test-anatomy-integration.mjs
 ```
+
+## 5. Wo Anatomy in zukünftigen Wisonaut-Videos den größten Mehrwert bringt
+
+Bei rein mechanischen Cycles-Folgen wie dem **Sicherheitsgurt-Short** bleibt die einheitliche 3D-Cycles-Bildsprache überlegen (bewusst kein Mischstil). Für folgende **zukünftige Wisonaut-Themen** bringt die Anatomy-Integration dagegen einen direkten, sichtbaren Qualitäts- und Geschwindigkeitsvorteil:
+
+1. **Komplexe Rohr-, Leitungs- & Kabelsysteme (`tube.mjs` + `audit.mjs`):**
+   - *Themen:* Wärmepumpen-Kältekreislauf, Raketentriebwerk/Treibstoffleitungen, Hydraulikbremsen, Unterseekabel-Repeater.
+   - *Vorteil:* `tubePieces` + `A.clearances` / `A.settle` garantieren mathematisch kollisionsfreie Leitungen in perfekter Tiefenreihenfolge.
+2. **Unsichtbare Physikfelder im exakten Kameraraum (`IsoWebGLLayer.tsx` + `GLSL_ISO`):**
+   - *Themen:* Induktionskochfeld (Wirbelströme/Wärme), WLAN/Funkwellen, Wärmestrahlung in der Thermoskanne, Lichtbrechung/Optik, Verbrennung & Abgasströmung.
+   - *Vorteil:* Weltkoordinaten-Shader liegen millimetergenau auf denselben isometrischen Ebenen wie die technischen Bauteile – ohne Pop-Effekte und 100 % frame-deterministisch in Remotion.
+3. **Gestaffelte Explosionsansichten & Zerlegungen (`evalStaggeredExplode` + `lathe.mjs`):**
+   - *Themen:* Kameraobjektiv, Zahlenschloss, Wasserkocher-Bimetall, Uhrwerk/Ankerhemmung.
+   - *Vorteil:* Gestaffelte, physikalisch gedämpfte Feder-Explosionen (`evalSpringAtFrame`) mit automatischer Tiefensortierung und weichem Drehteil-Shading.
+4. **Transparente Schema-Overlays über Blender-Cycles (`IsoCanvas` + `blender-lib/compose.py`):**
+   - *Themen:* Langvideos (5–7 Min.), bei denen kurzzeitig ein präziser Kräfteverlauf, Schaltplan oder Schnitt-Ausschnitt über eine echte Cycles-Szene gelegt wird – kartenlos, ohne Textwände.
+
