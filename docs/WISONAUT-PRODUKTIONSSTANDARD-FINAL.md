@@ -1,6 +1,6 @@
 # Wisonaut – Verbindlicher Produktionsstandard (Ergebnisorientiert)
 
-*Stand: 26.12.2026 – Abschluss der experimentellen Phase.*
+*Stand: 28.12.2026 – Aktualisiert mit dem verbindlichen Regie- & Editorial-Standard ([WISONAUT-REGIE-UND-EDITORIAL-STANDARD.md](WISONAUT-REGIE-UND-EDITORIAL-STANDARD.md)).*
 
 ## 1. Nachweislich stärkste Methoden (aus unseren echten Produktionen)
 
@@ -19,17 +19,17 @@ Die kritische Auswertung aller bisherigen Produktionen (Kugelschreiber, Türschl
 ## 2. Verbindlicher Produktionsablauf (ohne Systemumbau)
 
 1. **Themen-Filter:** Nur Themen mit **greifbarer, sichtbarer Mechanik / Elektromechanik / starrer Körperphysik** (Zahnkränze, Klinken, Federn, Hebel, Kontakte, Ventile, Bimetall, Gewinde) und starkem Alltags-Aha-Moment.
-2. **Konzept & Skript (max. 45–55 s für Shorts):**
-   - 5–6 klar getrennte Einstellungen (Hook im Alltag → Gehäuse-Schnitt → Prinzip-Erklärung → Makro-Aha-Moment → Payoff).
-   - Jede Einstellung zeigt eine sichtbare Ursache und Wirkung — verständlich auch ohne Texteinblendungen.
-3. **Qualitäts-Gate vor jeder Animation (zwingend):**
-   - Zuerst **exakt zwei 1080×1920 Cycles-Hero-Szenenbilder** (1× Alltags-Kontext/Cutaway, 1× Makro-Aha-Moment) rendern und visuell prüfen.
-   - Maximal **eine gezielte Korrekturrunde** an den beiden Bildern.
-   - Erst nach ausdrücklicher Freigabe werden Animation, Voiceover, Sounddesign und Finalrender produziert.
-4. **Technische Vorgaben (fix):**
-   - **100 % codebasiert** (Blender Python + `bmesh`/CAD-Geometrie, Cycles Metal GPU, `AgX - Medium High Contrast`, OpenImageDenoise, `brown_photostudio_02_1k.hdr` + gezielte Area-Lights).
+2. **Konzept & Skript (Shorts 60–90 s, Langvideos 5–10 min):**
+   - Die Geschichte bestimmt die exakte Dauer.
+   - Mindestens 3–4 visuell verschiedene Ebenen (Alltagswelt mit Handlung, technischer Schnitt, visuelle Analogie/Schema, befriedigender Payoff); kein Bauteil darf länger als 4–5 s monoton im selben Ausschnitt stehen.
+3. **Verbindliches Animatic-Gate vor jedem teuren 3D-Render:**
+   - Zuerst ein vollständiges **Animatic** mit echter Wisonaut-Stimme, provisorischen Szenen, Musik, Schnitt und Untertiteln erstellen und prüfen: *Würde ein fremder Zuschauer das Video freiwillig bis zum Ende ansehen?*
+   - Erst nach Freigabe des Animatics startet das finale 3D-Rendering.
+4. **Technische & Audio-Vorgaben (fix):**
+   - **100 % codebasiert** (gezielter Einsatz von Blender Cycles, Anatomy, Remotion und Manim – kein Werkzeugzwang).
    - **Keine KI-Bilder, keine KI-Videos, keine kostenpflichtigen Credits.**
-   - **Format:** `1080×1920`, `30 fps`, H.264 + AAC 48 kHz, Ziel-Lautheit ca. `-16` bis `-18 LUFS` (True Peak ≤ `-0.8 dBFS`).
+   - **Format:** `1080×1920` (Shorts) bzw. `1920×1080` (Langvideos), `30 fps`, H.264 + AAC 48 kHz.
+   - **Audio-Pflichtprüfung NACH AAC-Kodierung:** Integrierte Lautheit `-15` bis `-17 LUFS`, **True Peak zwingend `< -1,0 dBTP`** (`alimiter` mit `level=disabled` + erneute `ebur128=peak=true`-Messung am fertigen MP4).
 
 ---
 
