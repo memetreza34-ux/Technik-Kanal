@@ -1,6 +1,8 @@
-# Wisonaut – Verbindlicher Produktionsstandard (Ergebnisorientiert)
+# Wisonaut – Produktionsstandard (Archiv-Verweis)
 
-*Stand: 28.12.2026 – Aktualisiert mit dem verbindlichen Regie- & Editorial-Standard ([WISONAUT-REGIE-UND-EDITORIAL-STANDARD.md](WISONAUT-REGIE-UND-EDITORIAL-STANDARD.md)).*
+> **Hinweis (28.12.2026):** Die einzige verbindliche Hauptdokumentation ist jetzt **[docs/WISONAUT-MASTER-PRODUCTION.md](WISONAUT-MASTER-PRODUCTION.md)**. Die frühere Beschränkung auf rein sichtbare Mechanik und die Freigabe über nur 2 Standbilder sind aufgehoben (es gilt das verpflichtende **Animatic-Gate** und die volle Themenfreiheit).
+
+*Archivstand: 28.12.2026 – Historische Zusammenfassung erhalten.*
 
 ## 1. Nachweislich stärkste Methoden (aus unseren echten Produktionen)
 

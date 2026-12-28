@@ -13,15 +13,13 @@ Mit dem Nutzer (Arman) immer **Deutsch**, kurz und einfach. Fachlich korrekt, Qu
 
 ---
 
-## Verbindlicher Produktionsentscheid (26.12.2026)
+## Verbindlicher Produktionsentscheid (28.12.2026 – Master Production System V1)
 
-- **Eigenständiges Animationsstudio:** Verbindliche Methode in [docs/WISONAUT-STUDIO-METHODE.md](docs/WISONAUT-STUDIO-METHODE.md). Keine endlosen Einzel-Experimente mehr — jede neue Folge folgt dem 5-Stufen-Ablauf (**Recherche & Regie → Stimme → vollständiger bewegter Animatic zur Freigabe → getrennte visuelle Ausarbeitung mit unabhängiger Kritik → Final-Export**).
-- **Bewährte Werkzeuge bleiben erhalten:** Zustandsbehafteter Blender-MCP-Workflow (`blender_studio_render`), Blender Python / Build123d / Geometry Nodes, Three.js & GLSL, Remotion, Manim, prozedurales Sounddesign (`sound_library.py`) und Geometrie-QA (`geometry_qa.py`). Keine unnötigen Systemumstellungen oder Paket-Installationen.
-- **Unverhandelbare Grundsätze:**
-  - Jede Folge erhält eine individuell gestaltete Bildwelt; jede Einstellung hat einen konkreten erzählerischen oder erklärenden Zweck.
-  - Wir kombinieren 3D, Makro, Schnittmodelle, 2D/2.5D, Simulationen und Maßstabssprünge je nach Thema — verständlich auch ohne unnötige Texteinblendungen.
-  - **Ausschließlich 100 % codebasierte visuelle Produktion** — **keine KI-generierten Bilder oder Videos**, **keine kostenpflichtigen Generierungsdienste**.
-  - Fachliche Korrektheit, Unterhaltung und sichtbare Ursache-Wirkung haben Vorrang.
+> **Einzige verbindliche Hauptdokumentation:** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md). Bei Widersprüchen in älteren Dokumenten gilt immer `docs/WISONAUT-MASTER-PRODUCTION.md`.
+
+- **Hybrides, codegesteuertes Animationsstudio (0 Credits):** Blender 5.2, Anatomy (`src/lib/anatomy/`, MIT), Three.js/GLSL, Manim, Remotion (zentrale Schnitt-, Timing- & Compositing-Ebene), lokale Qwen3-TTS-Kanalstimme + Whisper-Zeitmarken und FFmpeg. Kein Werkzeugzwang, **keine KI-generierten Bilder oder Videos**, keine kostenpflichtigen Dienste.
+- **Verbindlicher 5-Stufen-Ablauf mit Animatic-Gate:** Story & Regie → Stimme & Musik → **vollständiges bewegtes Animatic zur Freigabe** (kein Vollrender mehr nur aufgrund einzelner Standbilder!) → finale Szenenproduktion (inkl. CC0-Assets von Poly Haven) → Export & Endabnahme inkl. **Post-AAC-True-Peak `< -1,0 dBTP`**.
+- **Keine künstliche Themenbeschränkung:** Wisonaut erklärt alle spannenden technischen und physikalischen Zusammenhänge (Shorts **60–90 s**, Langvideos **5–10 Min.**). Keine unfertigen grauen CAD-Welten; Maßstab ist die Zuschauerbindung fremder Zuschauer.
 
 ---
 

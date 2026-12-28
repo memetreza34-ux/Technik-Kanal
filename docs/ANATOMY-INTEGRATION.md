@@ -1,5 +1,7 @@
 # Anatomy-Integration für Wisonaut (MIT-lizenziert)
 
+> **Einbindung in den Gesamtstandard:** [docs/WISONAUT-MASTER-PRODUCTION.md](WISONAUT-MASTER-PRODUCTION.md) (Abschnitt 2 & 4).
+
 *Stand: 26.12.2026 – Quelle: `github.com/wheresryan22/anatomy` (MIT License, Copyright (c) 2026 Ryan; vollständiger Lizenztext in [ANATOMY-MIT.txt](file:///Volumes/Mac-Projekte/Home/Technik/THIRD_PARTY_LICENSES/ANATOMY-MIT.txt)).*
 
 ## 1. Übernommene Komponenten & Nutzen für Wisonaut

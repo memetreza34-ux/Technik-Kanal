@@ -1,6 +1,8 @@
-# Wisonaut – Regie-, Storytelling- & Editorial-Standard (Vollständige Videos)
+# Wisonaut – Regie-, Storytelling- & Editorial-Standard (Ergänzung zu Master Production V1)
 
-*Stand: 28.12.2026 – Verbindlicher Standard für Storytelling, Regie, Schnitt, Audio und Kanalidentität.*
+> **Hauptdokument:** [docs/WISONAUT-MASTER-PRODUCTION.md](WISONAUT-MASTER-PRODUCTION.md). Dieses Dokument enthält die detaillierte 28-Frame-Fehleranalyse des Sicherheitsgurt-MP4 sowie die verifizierte Analyse der 5 realen Vorbild-Shorts mit Links und Zeitmarken.
+
+*Stand: 28.12.2026*
 
 ---
 

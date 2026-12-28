@@ -1,4 +1,15 @@
-# Wisonaut – Übergabe zum LS-Schalter
+# Wisonaut – Projektstand & Übergabe
+
+> **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
+
+## Aktueller Stand · 28.12.2026
+
+- **Systemkonsolidierung abgeschlossen:** Alle widersprüchlichen Einzelstandards wurden in [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) zusammengeführt; `AGENTS.md` und alle Docs verweisen verbindlich darauf.
+- **Anatomy (MIT) integriert:** `src/lib/anatomy/` + `scripts/anatomy/test-anatomy-integration.mjs` (geprüft, deterministisch framebasiert für Remotion, kartenlos).
+- **Sicherheitsgurt-V2-Auswertung & 3 Erzählkonzepte:** Das erste 56-s-Sicherheitsgurt-MP4 wurde redaktionell abgelehnt (zu demo-artig, 45 s graue Metallplatte, fehlende Musik, `+0,2 dBTP` True Peak). In [produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md](produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md) liegen drei vollständige Erzählkonzepte (A, B, C) vor; alle bisherigen Produktionen bleiben geschützt erhalten.
+- **Nächster Schritt:** Themen-/Konzeptfreigabe abwarten → dann zuerst **vollständiges Animatic** (Stimme + Musik + provisorische Szenen + Schnitt) vor jedem teuren 3D-Render.
+
+---
 
 ## Kanalziel laut Arman · 22.12.2026
 

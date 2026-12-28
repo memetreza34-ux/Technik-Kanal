@@ -1,6 +1,8 @@
-# Wisonaut – Eigenständiges Animationsstudio (Produktionsmethode)
+# Wisonaut – Eigenständiges Animationsstudio (Archiv-Verweis)
 
-> **Verbindlich ab 26.12.2026** · Gilt für **Shorts (9:16, 45–90 s)** und **Langvideos (16:9, 5–10 Min.)**.
+> **Hinweis (28.12.2026):** Die einzige verbindliche Hauptdokumentation ist jetzt **[docs/WISONAUT-MASTER-PRODUCTION.md](WISONAUT-MASTER-PRODUCTION.md)** (Master Production System V1). Dieses Dokument bleibt als historischer Methodenstand vom 26.12.2026 erhalten.
+
+> **Stand 26.12.2026** · Gilt für **Shorts (9:16, 60–90 s)** und **Langvideos (16:9, 5–10 Min.)**.
 > **Grundsatz:** Keine Nachahmung einzelner TikTok-Creator, keine endlosen Stil-Experimente mehr — Wisonaut entwickelt eine eigenständige, hochwertige, **100 % codebasierte** Erklär-Bildsprache.
 
 ---
