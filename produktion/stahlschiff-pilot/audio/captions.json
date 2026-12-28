@@ -1,0 +1,1521 @@
+[
+ {
+  "text": "Ein",
+  "startMs": 140,
+  "endMs": 150,
+  "timestampMs": 145,
+  "confidence": 1
+ },
+ {
+  "text": " kleiner",
+  "startMs": 150,
+  "endMs": 510,
+  "timestampMs": 330,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlwürfel",
+  "startMs": 510,
+  "endMs": 1110,
+  "timestampMs": 810,
+  "confidence": 1
+ },
+ {
+  "text": " geht",
+  "startMs": 1110,
+  "endMs": 1310,
+  "timestampMs": 1210,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 1310,
+  "endMs": 1400,
+  "timestampMs": 1355,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 1410,
+  "endMs": 1700,
+  "timestampMs": 1555,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 1720,
+  "endMs": 2030,
+  "timestampMs": 1875,
+  "confidence": 1
+ },
+ {
+  "text": " unter",
+  "startMs": 2030,
+  "endMs": 2410,
+  "timestampMs": 2220,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 2410,
+  "endMs": 2540,
+  "timestampMs": 2475,
+  "confidence": 0
+ },
+ {
+  "text": " wie",
+  "startMs": 2540,
+  "endMs": 2640,
+  "timestampMs": 2590,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 2640,
+  "endMs": 2840,
+  "timestampMs": 2740,
+  "confidence": 1
+ },
+ {
+  "text": " Stein.",
+  "startMs": 2840,
+  "endMs": 3240,
+  "timestampMs": 3040,
+  "confidence": 1
+ },
+ {
+  "text": " Aber",
+  "startMs": 3360,
+  "endMs": 3400,
+  "timestampMs": 3380,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 3400,
+  "endMs": 3520,
+  "timestampMs": 3460,
+  "confidence": 1
+ },
+ {
+  "text": " zweihunderttausend",
+  "startMs": 3520,
+  "endMs": 4360,
+  "timestampMs": 3940,
+  "confidence": 0
+ },
+ {
+  "text": " Tonnen",
+  "startMs": 4360,
+  "endMs": 4600,
+  "timestampMs": 4480,
+  "confidence": 1
+ },
+ {
+  "text": " schweres",
+  "startMs": 4600,
+  "endMs": 4900,
+  "timestampMs": 4750,
+  "confidence": 1
+ },
+ {
+  "text": " Containerschiff",
+  "startMs": 5030,
+  "endMs": 5540,
+  "timestampMs": 5285,
+  "confidence": 1
+ },
+ {
+  "text": " aus",
+  "startMs": 5590,
+  "endMs": 5720,
+  "timestampMs": 5655,
+  "confidence": 1
+ },
+ {
+  "text": " exakt",
+  "startMs": 5720,
+  "endMs": 6010,
+  "timestampMs": 5865,
+  "confidence": 1
+ },
+ {
+  "text": " demselben",
+  "startMs": 6010,
+  "endMs": 6560,
+  "timestampMs": 6285,
+  "confidence": 1
+ },
+ {
+  "text": " Stahl",
+  "startMs": 6560,
+  "endMs": 6800,
+  "timestampMs": 6680,
+  "confidence": 1
+ },
+ {
+  "text": " schwimmt",
+  "startMs": 6800,
+  "endMs": 7130,
+  "timestampMs": 6965,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 7140,
+  "endMs": 7420,
+  "timestampMs": 7280,
+  "confidence": 1
+ },
+ {
+  "text": " obenauf.",
+  "startMs": 7420,
+  "endMs": 8110,
+  "timestampMs": 7765,
+  "confidence": 0
+ },
+ {
+  "text": " Wie",
+  "startMs": 8110,
+  "endMs": 8120,
+  "timestampMs": 8115,
+  "confidence": 1
+ },
+ {
+  "text": " kann",
+  "startMs": 8120,
+  "endMs": 8330,
+  "timestampMs": 8225,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 8330,
+  "endMs": 8430,
+  "timestampMs": 8380,
+  "confidence": 1
+ },
+ {
+  "text": " sein?",
+  "startMs": 8480,
+  "endMs": 8700,
+  "timestampMs": 8590,
+  "confidence": 1
+ },
+ {
+  "text": " Eigentlich",
+  "startMs": 9000,
+  "endMs": 9350,
+  "timestampMs": 9175,
+  "confidence": 1
+ },
+ {
+  "text": " ergibt",
+  "startMs": 9350,
+  "endMs": 9600,
+  "timestampMs": 9475,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 9670,
+  "endMs": 9770,
+  "timestampMs": 9720,
+  "confidence": 1
+ },
+ {
+  "text": " keinen",
+  "startMs": 9770,
+  "endMs": 10050,
+  "timestampMs": 9910,
+  "confidence": 1
+ },
+ {
+  "text": " Sinn:",
+  "startMs": 10050,
+  "endMs": 10260,
+  "timestampMs": 10155,
+  "confidence": 1
+ },
+ {
+  "text": " Stahl",
+  "startMs": 10520,
+  "endMs": 10730,
+  "timestampMs": 10625,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 10730,
+  "endMs": 10910,
+  "timestampMs": 10820,
+  "confidence": 1
+ },
+ {
+  "text": " fast",
+  "startMs": 10920,
+  "endMs": 11200,
+  "timestampMs": 11060,
+  "confidence": 1
+ },
+ {
+  "text": " achtmal",
+  "startMs": 11200,
+  "endMs": 11640,
+  "timestampMs": 11420,
+  "confidence": 1
+ },
+ {
+  "text": " schwerer",
+  "startMs": 11730,
+  "endMs": 12210,
+  "timestampMs": 11970,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 12210,
+  "endMs": 12390,
+  "timestampMs": 12300,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser.",
+  "startMs": 12410,
+  "endMs": 12930,
+  "timestampMs": 12670,
+  "confidence": 1
+ },
+ {
+  "text": " Würde",
+  "startMs": 13220,
+  "endMs": 13420,
+  "timestampMs": 13320,
+  "confidence": 1
+ },
+ {
+  "text": " man",
+  "startMs": 13420,
+  "endMs": 13590,
+  "timestampMs": 13505,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 13590,
+  "endMs": 13730,
+  "timestampMs": 13660,
+  "confidence": 1
+ },
+ {
+  "text": " ganze",
+  "startMs": 13810,
+  "endMs": 14010,
+  "timestampMs": 13910,
+  "confidence": 1
+ },
+ {
+  "text": " Schiff",
+  "startMs": 14100,
+  "endMs": 14330,
+  "timestampMs": 14215,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 14460,
+  "endMs": 14490,
+  "timestampMs": 14475,
+  "confidence": 1
+ },
+ {
+  "text": " einem",
+  "startMs": 14500,
+  "endMs": 14790,
+  "timestampMs": 14645,
+  "confidence": 1
+ },
+ {
+  "text": " massiven",
+  "startMs": 14790,
+  "endMs": 15230,
+  "timestampMs": 15010,
+  "confidence": 1
+ },
+ {
+  "text": " Klotz",
+  "startMs": 15270,
+  "endMs": 15520,
+  "timestampMs": 15395,
+  "confidence": 1
+ },
+ {
+  "text": " einschmelzen,",
+  "startMs": 15530,
+  "endMs": 16360,
+  "timestampMs": 15945,
+  "confidence": 1
+ },
+ {
+  "text": " würde",
+  "startMs": 16490,
+  "endMs": 16700,
+  "timestampMs": 16595,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 16700,
+  "endMs": 16740,
+  "timestampMs": 16720,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 16820,
+  "endMs": 16920,
+  "timestampMs": 16870,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunden",
+  "startMs": 16920,
+  "endMs": 17350,
+  "timestampMs": 17135,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 17400,
+  "endMs": 17540,
+  "timestampMs": 17470,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 17540,
+  "endMs": 17710,
+  "timestampMs": 17625,
+  "confidence": 1
+ },
+ {
+  "text": " Meeresgrund",
+  "startMs": 17710,
+  "endMs": 18310,
+  "timestampMs": 18010,
+  "confidence": 1
+ },
+ {
+  "text": " rauschen.",
+  "startMs": 18310,
+  "endMs": 19000,
+  "timestampMs": 18655,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 19160,
+  "endMs": 19161,
+  "timestampMs": 19160,
+  "confidence": 1
+ },
+ {
+  "text": " entscheidende",
+  "startMs": 19160,
+  "endMs": 19840,
+  "timestampMs": 19500,
+  "confidence": 1
+ },
+ {
+  "text": " Trick",
+  "startMs": 19840,
+  "endMs": 20030,
+  "timestampMs": 19935,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 20140,
+  "endMs": 20230,
+  "timestampMs": 20185,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 20330,
+  "endMs": 20520,
+  "timestampMs": 20425,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 20520,
+  "endMs": 20670,
+  "timestampMs": 20595,
+  "confidence": 1
+ },
+ {
+  "text": " Material",
+  "startMs": 20680,
+  "endMs": 21240,
+  "timestampMs": 20960,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 21240,
+  "endMs": 21370,
+  "timestampMs": 21305,
+  "confidence": 0
+ },
+ {
+  "text": " sondern",
+  "startMs": 21370,
+  "endMs": 21730,
+  "timestampMs": 21550,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 21730,
+  "endMs": 21820,
+  "timestampMs": 21775,
+  "confidence": 1
+ },
+ {
+  "text": " Form.",
+  "startMs": 21990,
+  "endMs": 22270,
+  "timestampMs": 22130,
+  "confidence": 1
+ },
+ {
+  "text": " Presst",
+  "startMs": 22550,
+  "endMs": 22720,
+  "timestampMs": 22635,
+  "confidence": 1
+ },
+ {
+  "text": " man",
+  "startMs": 22830,
+  "endMs": 22950,
+  "timestampMs": 22890,
+  "confidence": 1
+ },
+ {
+  "text": " denselben",
+  "startMs": 22950,
+  "endMs": 23450,
+  "timestampMs": 23200,
+  "confidence": 1
+ },
+ {
+  "text": " Stahl",
+  "startMs": 23460,
+  "endMs": 23740,
+  "timestampMs": 23600,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 23740,
+  "endMs": 23800,
+  "timestampMs": 23770,
+  "confidence": 1
+ },
+ {
+  "text": " einer",
+  "startMs": 23880,
+  "endMs": 24140,
+  "timestampMs": 24010,
+  "confidence": 1
+ },
+ {
+  "text": " riesigen,",
+  "startMs": 24140,
+  "endMs": 24710,
+  "timestampMs": 24425,
+  "confidence": 1
+ },
+ {
+  "text": " hohlen",
+  "startMs": 24710,
+  "endMs": 25040,
+  "timestampMs": 24875,
+  "confidence": 1
+ },
+ {
+  "text": " Schale,",
+  "startMs": 25040,
+  "endMs": 25490,
+  "timestampMs": 25265,
+  "confidence": 1
+ },
+ {
+  "text": " schließt",
+  "startMs": 25730,
+  "endMs": 26060,
+  "timestampMs": 25895,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 26080,
+  "endMs": 26150,
+  "timestampMs": 26115,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 26160,
+  "endMs": 26340,
+  "timestampMs": 26250,
+  "confidence": 1
+ },
+ {
+  "text": " gigantische",
+  "startMs": 26380,
+  "endMs": 26930,
+  "timestampMs": 26655,
+  "confidence": 1
+ },
+ {
+  "text": " Menge",
+  "startMs": 26930,
+  "endMs": 27190,
+  "timestampMs": 27060,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 27190,
+  "endMs": 27350,
+  "timestampMs": 27270,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 27490,
+  "endMs": 27550,
+  "timestampMs": 27520,
+  "confidence": 1
+ },
+ {
+  "text": " ein.",
+  "startMs": 27550,
+  "endMs": 27920,
+  "timestampMs": 27735,
+  "confidence": 1
+ },
+ {
+  "text": " Und",
+  "startMs": 28070,
+  "endMs": 28120,
+  "timestampMs": 28095,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 28120,
+  "endMs": 28250,
+  "timestampMs": 28185,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 28250,
+  "endMs": 28560,
+  "timestampMs": 28405,
+  "confidence": 1
+ },
+ {
+  "text": " zählt",
+  "startMs": 28700,
+  "endMs": 29030,
+  "timestampMs": 28865,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 29140,
+  "endMs": 29240,
+  "timestampMs": 29190,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 29240,
+  "endMs": 29510,
+  "timestampMs": 29375,
+  "confidence": 1
+ },
+ {
+  "text": " Regel:",
+  "startMs": 29510,
+  "endMs": 29880,
+  "timestampMs": 29695,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 29990,
+  "endMs": 30090,
+  "timestampMs": 30040,
+  "confidence": 1
+ },
+ {
+  "text": " Archimedische",
+  "startMs": 30090,
+  "endMs": 31060,
+  "timestampMs": 30575,
+  "confidence": 0
+ },
+ {
+  "text": " Prinzip.",
+  "startMs": 31060,
+  "endMs": 31600,
+  "timestampMs": 31330,
+  "confidence": 1
+ },
+ {
+  "text": " Drückt",
+  "startMs": 31680,
+  "endMs": 31990,
+  "timestampMs": 31835,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 31990,
+  "endMs": 32160,
+  "timestampMs": 32075,
+  "confidence": 1
+ },
+ {
+  "text": " Körper",
+  "startMs": 32160,
+  "endMs": 32530,
+  "timestampMs": 32345,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 32570,
+  "endMs": 32900,
+  "timestampMs": 32735,
+  "confidence": 1
+ },
+ {
+  "text": " beiseite,",
+  "startMs": 32900,
+  "endMs": 33400,
+  "timestampMs": 33150,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 33450,
+  "endMs": 33730,
+  "timestampMs": 33590,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 33730,
+  "endMs": 33870,
+  "timestampMs": 33800,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 33870,
+  "endMs": 34160,
+  "timestampMs": 34015,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 34160,
+  "endMs": 34300,
+  "timestampMs": 34230,
+  "confidence": 1
+ },
+ {
+  "text": " exakt",
+  "startMs": 34300,
+  "endMs": 34490,
+  "timestampMs": 34395,
+  "confidence": 0
+ },
+ {
+  "text": " dem",
+  "startMs": 34490,
+  "endMs": 34680,
+  "timestampMs": 34585,
+  "confidence": 0
+ },
+ {
+  "text": " Gewicht",
+  "startMs": 34680,
+  "endMs": 34940,
+  "timestampMs": 34810,
+  "confidence": 1
+ },
+ {
+  "text": " des",
+  "startMs": 34950,
+  "endMs": 35020,
+  "timestampMs": 34985,
+  "confidence": 1
+ },
+ {
+  "text": " verdrängten",
+  "startMs": 35150,
+  "endMs": 35590,
+  "timestampMs": 35370,
+  "confidence": 1
+ },
+ {
+  "text": " Wassers",
+  "startMs": 35650,
+  "endMs": 35980,
+  "timestampMs": 35815,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 35980,
+  "endMs": 36130,
+  "timestampMs": 36055,
+  "confidence": 1
+ },
+ {
+  "text": " oben",
+  "startMs": 36190,
+  "endMs": 36360,
+  "timestampMs": 36275,
+  "confidence": 1
+ },
+ {
+  "text": " zurück.",
+  "startMs": 36360,
+  "endMs": 36840,
+  "timestampMs": 36600,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 36930,
+  "endMs": 37030,
+  "timestampMs": 36980,
+  "confidence": 1
+ },
+ {
+  "text": " massive",
+  "startMs": 37030,
+  "endMs": 37470,
+  "timestampMs": 37250,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlwürfel",
+  "startMs": 37470,
+  "endMs": 38140,
+  "timestampMs": 37805,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 38220,
+  "endMs": 38410,
+  "timestampMs": 38315,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 38410,
+  "endMs": 38530,
+  "timestampMs": 38470,
+  "confidence": 1
+ },
+ {
+  "text": " klein",
+  "startMs": 38530,
+  "endMs": 38920,
+  "timestampMs": 38725,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 38920,
+  "endMs": 39140,
+  "timestampMs": 39030,
+  "confidence": 0
+ },
+ {
+  "text": " er",
+  "startMs": 39140,
+  "endMs": 39180,
+  "timestampMs": 39160,
+  "confidence": 1
+ },
+ {
+  "text": " verdrängt",
+  "startMs": 39180,
+  "endMs": 39670,
+  "timestampMs": 39425,
+  "confidence": 1
+ },
+ {
+  "text": " viel",
+  "startMs": 39810,
+  "endMs": 39920,
+  "timestampMs": 39865,
+  "confidence": 1
+ },
+ {
+  "text": " weniger",
+  "startMs": 39920,
+  "endMs": 40290,
+  "timestampMs": 40105,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser,",
+  "startMs": 40290,
+  "endMs": 40720,
+  "timestampMs": 40505,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 40740,
+  "endMs": 40840,
+  "timestampMs": 40790,
+  "confidence": 1
+ },
+ {
+  "text": " er",
+  "startMs": 40910,
+  "endMs": 40980,
+  "timestampMs": 40945,
+  "confidence": 1
+ },
+ {
+  "text": " selbst",
+  "startMs": 40980,
+  "endMs": 41250,
+  "timestampMs": 41115,
+  "confidence": 1
+ },
+ {
+  "text": " wiegt,",
+  "startMs": 41300,
+  "endMs": 41640,
+  "timestampMs": 41470,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 41730,
+  "endMs": 41860,
+  "timestampMs": 41795,
+  "confidence": 1
+ },
+ {
+  "text": " sinkt.",
+  "startMs": 41860,
+  "endMs": 42450,
+  "timestampMs": 42155,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 42550,
+  "endMs": 42640,
+  "timestampMs": 42595,
+  "confidence": 1
+ },
+ {
+  "text": " hohle",
+  "startMs": 42750,
+  "endMs": 42910,
+  "timestampMs": 42830,
+  "confidence": 1
+ },
+ {
+  "text": " Schiff",
+  "startMs": 42910,
+  "endMs": 43130,
+  "timestampMs": 43020,
+  "confidence": 1
+ },
+ {
+  "text": " dagegen",
+  "startMs": 43230,
+  "endMs": 43570,
+  "timestampMs": 43400,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 43610,
+  "endMs": 43990,
+  "timestampMs": 43800,
+  "confidence": 1
+ },
+ {
+  "text": " hunderte",
+  "startMs": 43990,
+  "endMs": 44420,
+  "timestampMs": 44205,
+  "confidence": 1
+ },
+ {
+  "text": " Millionen",
+  "startMs": 44420,
+  "endMs": 44890,
+  "timestampMs": 44655,
+  "confidence": 1
+ },
+ {
+  "text": " Liter",
+  "startMs": 44970,
+  "endMs": 45180,
+  "timestampMs": 45075,
+  "confidence": 1
+ },
+ {
+  "text": " Meerwasser",
+  "startMs": 45180,
+  "endMs": 45710,
+  "timestampMs": 45445,
+  "confidence": 1
+ },
+ {
+  "text": " beiseite,",
+  "startMs": 45730,
+  "endMs": 46240,
+  "timestampMs": 45985,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 46330,
+  "endMs": 46400,
+  "timestampMs": 46365,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 46400,
+  "endMs": 46550,
+  "timestampMs": 46475,
+  "confidence": 1
+ },
+ {
+  "text": " Auftrieb",
+  "startMs": 46560,
+  "endMs": 47000,
+  "timestampMs": 46780,
+  "confidence": 1
+ },
+ {
+  "text": " genauso",
+  "startMs": 47000,
+  "endMs": 47380,
+  "timestampMs": 47190,
+  "confidence": 1
+ },
+ {
+  "text": " stark",
+  "startMs": 47380,
+  "endMs": 47650,
+  "timestampMs": 47515,
+  "confidence": 1
+ },
+ {
+  "text": " ist",
+  "startMs": 47650,
+  "endMs": 47930,
+  "timestampMs": 47790,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 48030,
+  "endMs": 48130,
+  "timestampMs": 48080,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 48130,
+  "endMs": 48300,
+  "timestampMs": 48215,
+  "confidence": 1
+ },
+ {
+  "text": " gesamte",
+  "startMs": 48300,
+  "endMs": 48700,
+  "timestampMs": 48500,
+  "confidence": 1
+ },
+ {
+  "text": " Gewicht.",
+  "startMs": 48700,
+  "endMs": 49310,
+  "timestampMs": 49005,
+  "confidence": 1
+ },
+ {
+  "text": " Lädt",
+  "startMs": 49310,
+  "endMs": 49530,
+  "timestampMs": 49420,
+  "confidence": 0
+ },
+ {
+  "text": " ein",
+  "startMs": 49530,
+  "endMs": 49690,
+  "timestampMs": 49610,
+  "confidence": 1
+ },
+ {
+  "text": " Kran",
+  "startMs": 49690,
+  "endMs": 50015,
+  "timestampMs": 49853,
+  "confidence": 0
+ },
+ {
+  "text": " schwere",
+  "startMs": 50015,
+  "endMs": 50340,
+  "timestampMs": 50178,
+  "confidence": 0
+ },
+ {
+  "text": " Container",
+  "startMs": 50340,
+  "endMs": 50840,
+  "timestampMs": 50590,
+  "confidence": 1
+ },
+ {
+  "text": " auf,",
+  "startMs": 50840,
+  "endMs": 51090,
+  "timestampMs": 50965,
+  "confidence": 1
+ },
+ {
+  "text": " sinkt",
+  "startMs": 51290,
+  "endMs": 51510,
+  "timestampMs": 51400,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 51510,
+  "endMs": 51670,
+  "timestampMs": 51590,
+  "confidence": 1
+ },
+ {
+  "text": " Rumpf",
+  "startMs": 51680,
+  "endMs": 51920,
+  "timestampMs": 51800,
+  "confidence": 1
+ },
+ {
+  "text": " einfach",
+  "startMs": 52010,
+  "endMs": 52300,
+  "timestampMs": 52155,
+  "confidence": 1
+ },
+ {
+  "text": " tiefer",
+  "startMs": 52400,
+  "endMs": 52690,
+  "timestampMs": 52545,
+  "confidence": 1
+ },
+ {
+  "text": " ein,",
+  "startMs": 52700,
+  "endMs": 53080,
+  "timestampMs": 52890,
+  "confidence": 1
+ },
+ {
+  "text": " verdrängt",
+  "startMs": 53190,
+  "endMs": 53650,
+  "timestampMs": 53420,
+  "confidence": 1
+ },
+ {
+  "text": " noch",
+  "startMs": 53650,
+  "endMs": 53880,
+  "timestampMs": 53765,
+  "confidence": 1
+ },
+ {
+  "text": " mehr",
+  "startMs": 53880,
+  "endMs": 54060,
+  "timestampMs": 53970,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 54060,
+  "endMs": 54270,
+  "timestampMs": 54165,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 54270,
+  "endMs": 54560,
+  "timestampMs": 54415,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 54560,
+  "endMs": 54620,
+  "timestampMs": 54590,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 54620,
+  "endMs": 54740,
+  "timestampMs": 54680,
+  "confidence": 1
+ },
+ {
+  "text": " Gleichgewicht",
+  "startMs": 54770,
+  "endMs": 55330,
+  "timestampMs": 55050,
+  "confidence": 1
+ },
+ {
+  "text": " hält",
+  "startMs": 55410,
+  "endMs": 55570,
+  "timestampMs": 55490,
+  "confidence": 1
+ },
+ {
+  "text": " wieder.",
+  "startMs": 55650,
+  "endMs": 56080,
+  "timestampMs": 55865,
+  "confidence": 1
+ },
+ {
+  "text": " Nur",
+  "startMs": 56150,
+  "endMs": 56260,
+  "timestampMs": 56205,
+  "confidence": 1
+ },
+ {
+  "text": " wenn",
+  "startMs": 56260,
+  "endMs": 56500,
+  "timestampMs": 56380,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 56500,
+  "endMs": 56670,
+  "timestampMs": 56585,
+  "confidence": 1
+ },
+ {
+  "text": " Leck",
+  "startMs": 56680,
+  "endMs": 56910,
+  "timestampMs": 56795,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 56910,
+  "endMs": 56950,
+  "timestampMs": 56930,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 57120,
+  "endMs": 57330,
+  "timestampMs": 57225,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 57330,
+  "endMs": 57350,
+  "timestampMs": 57340,
+  "confidence": 1
+ },
+ {
+  "text": " Inneren",
+  "startMs": 57470,
+  "endMs": 57830,
+  "timestampMs": 57650,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 57870,
+  "endMs": 58100,
+  "timestampMs": 57985,
+  "confidence": 1
+ },
+ {
+  "text": " Wasser",
+  "startMs": 58180,
+  "endMs": 58490,
+  "timestampMs": 58335,
+  "confidence": 1
+ },
+ {
+  "text": " ersetzt,",
+  "startMs": 58490,
+  "endMs": 59070,
+  "timestampMs": 58780,
+  "confidence": 1
+ },
+ {
+  "text": " steigt",
+  "startMs": 59170,
+  "endMs": 59480,
+  "timestampMs": 59325,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 59480,
+  "endMs": 59680,
+  "timestampMs": 59580,
+  "confidence": 1
+ },
+ {
+  "text": " mittlere",
+  "startMs": 59680,
+  "endMs": 60220,
+  "timestampMs": 59950,
+  "confidence": 1
+ },
+ {
+  "text": " Dichte",
+  "startMs": 60220,
+  "endMs": 60550,
+  "timestampMs": 60385,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 60550,
+  "endMs": 60860,
+  "timestampMs": 60705,
+  "confidence": 0
+ },
+ {
+  "text": " und",
+  "startMs": 60860,
+  "endMs": 60861,
+  "timestampMs": 60860,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 60860,
+  "endMs": 61040,
+  "timestampMs": 60950,
+  "confidence": 1
+ },
+ {
+  "text": " Riese",
+  "startMs": 61040,
+  "endMs": 61330,
+  "timestampMs": 61185,
+  "confidence": 1
+ },
+ {
+  "text": " geht",
+  "startMs": 61330,
+  "endMs": 61580,
+  "timestampMs": 61455,
+  "confidence": 1
+ },
+ {
+  "text": " unter.",
+  "startMs": 61580,
+  "endMs": 61960,
+  "timestampMs": 61770,
+  "confidence": 1
+ },
+ {
+  "text": " Ein",
+  "startMs": 62230,
+  "endMs": 62231,
+  "timestampMs": 62230,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlschiff",
+  "startMs": 62240,
+  "endMs": 62780,
+  "timestampMs": 62510,
+  "confidence": 1
+ },
+ {
+  "text": " schwimmt",
+  "startMs": 62780,
+  "endMs": 63150,
+  "timestampMs": 62965,
+  "confidence": 1
+ },
+ {
+  "text": " also",
+  "startMs": 63190,
+  "endMs": 63380,
+  "timestampMs": 63285,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 63380,
+  "endMs": 63590,
+  "timestampMs": 63485,
+  "confidence": 1
+ },
+ {
+  "text": " trotz",
+  "startMs": 63660,
+  "endMs": 63820,
+  "timestampMs": 63740,
+  "confidence": 1
+ },
+ {
+  "text": " seines",
+  "startMs": 63930,
+  "endMs": 64130,
+  "timestampMs": 64030,
+  "confidence": 1
+ },
+ {
+  "text": " Gewichts",
+  "startMs": 64210,
+  "endMs": 64680,
+  "timestampMs": 64445,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 64680,
+  "endMs": 64880,
+  "timestampMs": 64780,
+  "confidence": 0
+ },
+ {
+  "text": " sondern",
+  "startMs": 64880,
+  "endMs": 65040,
+  "timestampMs": 64960,
+  "confidence": 1
+ },
+ {
+  "text": " weil",
+  "startMs": 65040,
+  "endMs": 65240,
+  "timestampMs": 65140,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 65240,
+  "endMs": 65340,
+  "timestampMs": 65290,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 65340,
+  "endMs": 65380,
+  "timestampMs": 65360,
+  "confidence": 1
+ },
+ {
+  "text": " Inneren",
+  "startMs": 65460,
+  "endMs": 65790,
+  "timestampMs": 65625,
+  "confidence": 1
+ },
+ {
+  "text": " vor",
+  "startMs": 65790,
+  "endMs": 65880,
+  "timestampMs": 65835,
+  "confidence": 1
+ },
+ {
+  "text": " allem",
+  "startMs": 65970,
+  "endMs": 66190,
+  "timestampMs": 66080,
+  "confidence": 1
+ },
+ {
+  "text": " eines",
+  "startMs": 66190,
+  "endMs": 66440,
+  "timestampMs": 66315,
+  "confidence": 1
+ },
+ {
+  "text": " transportiert:",
+  "startMs": 66440,
+  "endMs": 67200,
+  "timestampMs": 66820,
+  "confidence": 1
+ },
+ {
+  "text": " riesige",
+  "startMs": 67380,
+  "endMs": 67720,
+  "timestampMs": 67550,
+  "confidence": 1
+ },
+ {
+  "text": " Mengen",
+  "startMs": 67720,
+  "endMs": 68070,
+  "timestampMs": 67895,
+  "confidence": 1
+ },
+ {
+  "text": " Luft.",
+  "startMs": 68070,
+  "endMs": 68460,
+  "timestampMs": 68265,
+  "confidence": 1
+ }
+]

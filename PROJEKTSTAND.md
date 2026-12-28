@@ -4,10 +4,12 @@
 
 ## Aktueller Stand · 28.12.2026
 
-- **Systemkonsolidierung abgeschlossen:** Alle widersprüchlichen Einzelstandards wurden in [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) zusammengeführt; `AGENTS.md` und alle Docs verweisen verbindlich darauf.
+- **Erste Folge nach Master Production System V1 – „Warum schwimmt ein riesiges Stahlschiff?“ (`produktion/stahlschiff-pilot/`):**
+  - Vollständiges, bewegtes **69,5-s-Animatic (`1080×1920`, `30 fps`, 8 Shots / 5 visuelle Welten)** mit echter Wisonaut-Stimme (`68,66 s`), dynamischem Musikbett (inkl. kurzem Stopp beim Leck-Moment), Wasser-/Hafen-/Kran-SFX, Fokus-Untertiteln und bestandenem **Post-AAC-True-Peak-Check (`< -1,0 dBTP`)** liegt auf `/Volumes/T7/Technik-Ausgaben/stahlschiff-pilot/Wisonaut_Stahlschiff_Animatic_1080x1920.mp4`.
+  - **Nächster Schritt:** Animatic-Freigabe von Arman abwarten → danach gezielte visuelle Ausarbeitung der 3D-Szenen (Blender + Poly-Haven-CC0 + Anatomy/Manim) und Full-HD-Export.
+- **Systemkonsolidierung abgeschlossen:** Alle widersprüchlichen Einzelstandards sind in [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) zusammengeführt (`4a4cfab`).
 - **Anatomy (MIT) integriert:** `src/lib/anatomy/` + `scripts/anatomy/test-anatomy-integration.mjs` (geprüft, deterministisch framebasiert für Remotion, kartenlos).
-- **Sicherheitsgurt-V2-Auswertung & 3 Erzählkonzepte:** Das erste 56-s-Sicherheitsgurt-MP4 wurde redaktionell abgelehnt (zu demo-artig, 45 s graue Metallplatte, fehlende Musik, `+0,2 dBTP` True Peak). In [produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md](produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md) liegen drei vollständige Erzählkonzepte (A, B, C) vor; alle bisherigen Produktionen bleiben geschützt erhalten.
-- **Nächster Schritt:** Themen-/Konzeptfreigabe abwarten → dann zuerst **vollständiges Animatic** (Stimme + Musik + provisorische Szenen + Schnitt) vor jedem teuren 3D-Render.
+- **Sicherheitsgurt-V2-Auswertung & 3 Erzählkonzepte:** In [produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md](produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md) gesichert; alle bisherigen Produktionen bleiben geschützt erhalten.
 
 ---
 
