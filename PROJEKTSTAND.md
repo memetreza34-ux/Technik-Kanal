@@ -4,9 +4,11 @@
 
 ## Aktueller Stand · 28.12.2026
 
-- **Erste Folge nach Master Production System V1 – „Warum schwimmt ein riesiges Stahlschiff?“ (`produktion/stahlschiff-pilot/`):**
-  - Vollständiges, bewegtes **69,5-s-Animatic (`1080×1920`, `30 fps`, 8 Shots / 5 visuelle Welten)** mit echter Wisonaut-Stimme (`68,66 s`), dynamischem Musikbett (inkl. kurzem Stopp beim Leck-Moment), Wasser-/Hafen-/Kran-SFX, Fokus-Untertiteln und bestandenem **Post-AAC-True-Peak-Check (`< -1,0 dBTP`)** liegt auf `/Volumes/T7/Technik-Ausgaben/stahlschiff-pilot/Wisonaut_Stahlschiff_Animatic_1080x1920.mp4`.
-  - **Nächster Schritt:** Animatic-Freigabe von Arman abwarten → danach gezielte visuelle Ausarbeitung der 3D-Szenen (Blender + Poly-Haven-CC0 + Anatomy/Manim) und Full-HD-Export.
+- **Erste vollständige Folge nach Master Production System V1 – „Warum schwimmt ein riesiges Stahlschiff?“ (`produktion/stahlschiff-pilot/`) – FINAL VISUAL PRODUCTION ABGESCHLOSSEN:**
+  - **Finales MP4 (`1080×1920`, `30 fps`, `69,50 s`, `121 MB`, H.264 + AAC 48 kHz):** `/Volumes/T7/Technik-Ausgaben/stahlschiff-pilot/Wisonaut_Stahlschiff_FINAL_1080x1920.mp4`.
+  - **5 individuell gestaltete 3D-Welten** (Unterwasserwelt, Golden-Hour-Hafenwelt, Eichenholz-Laborwerkbank mit Messingwaage & Glas-Aquarien, offener 3D-Schiffsquerschnitt mit Spanten & Kran-Beladung, dramatisches Leck) in Blender 5.2 EEVEE Metal GPU (`2085 Frames`), kombiniert mit transparentem Remotion-Overlay (Wisonaut-Typografie, Kraftpfeile $F_G$/$F_A$, Fokus-Untertitel), Wisonaut-Stimme (`68,66 s`), dynamischer Musik & kausalen SFX.
+  - **Verifizierte Post-AAC-Audio-Vermessung:** Integriert `-17,0 LUFS`, LRA `2,2 LU`, **True Peak `-1,8 dBTP`** (streng `< -1,0 dBTP`).
+  - **Nächster Schritt:** Abnahme von Arman abwarten (kein Merge in `main`, keine automatische Veröffentlichung).
 - **Systemkonsolidierung abgeschlossen:** Alle widersprüchlichen Einzelstandards sind in [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) zusammengeführt (`4a4cfab`).
 - **Anatomy (MIT) integriert:** `src/lib/anatomy/` + `scripts/anatomy/test-anatomy-integration.mjs` (geprüft, deterministisch framebasiert für Remotion, kartenlos).
 - **Sicherheitsgurt-V2-Auswertung & 3 Erzählkonzepte:** In [produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md](produktion/sicherheitsgurt-v2/ERZAEHLKONZEPTE-ABC.md) gesichert; alle bisherigen Produktionen bleiben geschützt erhalten.

@@ -16,6 +16,7 @@ import {Doppler3D} from './demos/Doppler3D';
 import {SiphonVarB25D} from './demos/SiphonVarB25D';
 import {ThermosPilotAnimatic, THERMOS_DEFAULT_PROPS, type ThermosAnimaticProps} from './demos/ThermosPilotAnimatic';
 import {StahlschiffAnimatic, STAHLSCHIFF_FPS, STAHLSCHIFF_TOTAL_FRAMES} from './demos/StahlschiffAnimatic';
+import {StahlschiffFinalOverlay} from './demos/StahlschiffFinalOverlay';
 import {TechnikWeltDemo, TECHNIK_WELT_FRAMES} from './demos/TechnikWeltDemo';
 import {ZoneGuide} from './frame/Frame';
 import {Illustration, type IllustrationProps} from './illustration/Illustration';
@@ -49,6 +50,7 @@ export const Root:React.FC=()=>(<>
     defaultProps={THERMOS_DEFAULT_PROPS}
     calculateMetadata={({props})=>({durationInFrames:Math.max(30, Math.round((props as ThermosAnimaticProps).totalDurationS * 30))})}/>
   <Composition id="StahlschiffAnimatic" component={StahlschiffAnimatic} durationInFrames={STAHLSCHIFF_TOTAL_FRAMES} fps={STAHLSCHIFF_FPS} width={1080} height={1920}/>
+  <Composition id="StahlschiffFinalOverlay" component={StahlschiffFinalOverlay} durationInFrames={STAHLSCHIFF_TOTAL_FRAMES} fps={STAHLSCHIFF_FPS} width={1080} height={1920}/>
   <Composition id="TechnikWeltDemo" component={TechnikWeltDemo} durationInFrames={TECHNIK_WELT_FRAMES} fps={SHORT_FPS} width={SHORT_WIDTH} height={SHORT_HEIGHT}/>
   {/* Langvideo: KI-Bild + eigene Beschriftung (Standbild) */}
   <Composition id="Illustration" component={Illustration} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={illuDefaults} />
