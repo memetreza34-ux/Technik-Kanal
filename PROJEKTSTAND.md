@@ -2,7 +2,17 @@
 
 > **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
 
-## Aktueller Stand · 28.12.2026
+## Aktueller Stand · 29.12.2026
+
+- **Professional Blender Artist Workflow – Sichtbarer Qualitäts-Durchbruch an 1 voll ausgearbeiteter Hafen-Einstellung (`produktion/stahlschiff-pilot/build_hafen_pro_scene.py`):**
+  - **Bearbeitbare persistente `.blend`-Datei:** `/Volumes/T7/Technik-Ausgaben/stahlschiff-hafen-pro/stahlschiff_hafen_pro.blend`
+  - **Bewegtes 6,0-s-Cycles-MP4 (`1080×1920`, `30 fps`, `180 Frames`, `8,6 MB`, H.264 High + AAC 48 kHz, Post-AAC True Peak `-14,7 dBFS`):** `/Volumes/T7/Technik-Ausgaben/stahlschiff-hafen-pro/Wisonaut_Hafen_Pro_6s_1080x1920.mp4`
+  - **Direkter Vorher-vs.-Nachher-Vergleich (`2160×1280`):** `/Volumes/T7/Technik-Ausgaben/stahlschiff-hafen-pro/Vorher_vs_Nachher_Hafen.jpg` (altes EEVEE-Hafenbild vs. neues Cycles-Pro-Rendering F001 & F180)
+  - **Eingesetzte CC0-Assets (Poly Haven, mit Lizenz-Manifest `ASSETS_LICENSES.json` auf T7):** `alkantstrand_sunset_2k.hdr` (HDRI), `corrugated_iron` (2K PBR), `metal_plate` (2K PBR), `brushed_concrete_03` (2K PBR), `barrel_03` (2K GLTF 3D-Prop).
+  - **Artist-Workflow:** 2 iterative Lookdev-Runden (`F001`/`F090`/`F180` visuell geprüft), echter Blender-`OCEAN`-Modifier, Cycles Metal GPU (`AgX - Medium High Contrast`, GPU-OIDN, Compositor `FOG_GLOW`), 3 Fachwerk-Containerbrücken, Vordergrund-Kaimauer mit Poller/Hanftau/CC0-Fässern für Tiefenstaffelung & Parallax, `TRACK_TO`-Kamera mit Bezier-F-Curves & Tiefenschärfe (`f/4.5`).
+  - **Nächster Schritt:** Visuelle Rückmeldung von Arman abwarten (kein Merge in `main`, keine weiteren Vollvideos ohne Freigabe).
+
+### Vorheriger Stand · 28.12.2026
 
 - **Erste vollständige Folge nach Master Production System V1 – „Warum schwimmt ein riesiges Stahlschiff?“ (`produktion/stahlschiff-pilot/`) – FINAL VISUAL PRODUCTION ABGESCHLOSSEN:**
   - **Finales MP4 (`1080×1920`, `30 fps`, `69,50 s`, `121 MB`, H.264 + AAC 48 kHz):** `/Volumes/T7/Technik-Ausgaben/stahlschiff-pilot/Wisonaut_Stahlschiff_FINAL_1080x1920.mp4`.
