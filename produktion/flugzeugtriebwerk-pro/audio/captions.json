@@ -1,0 +1,1787 @@
+[
+ {
+  "text": "Ein",
+  "startMs": 150,
+  "endMs": 190,
+  "timestampMs": 170,
+  "confidence": 1
+ },
+ {
+  "text": " einziges",
+  "startMs": 280,
+  "endMs": 740,
+  "timestampMs": 510,
+  "confidence": 1
+ },
+ {
+  "text": " Flugzeugtriebwerk",
+  "startMs": 740,
+  "endMs": 1780,
+  "timestampMs": 1260,
+  "confidence": 1
+ },
+ {
+  "text": " erzeugt",
+  "startMs": 1880,
+  "endMs": 2340,
+  "timestampMs": 2110,
+  "confidence": 1
+ },
+ {
+  "text": " mehr",
+  "startMs": 2340,
+  "endMs": 2610,
+  "timestampMs": 2475,
+  "confidence": 1
+ },
+ {
+  "text": " Kraft",
+  "startMs": 2610,
+  "endMs": 3040,
+  "timestampMs": 2825,
+  "confidence": 1
+ },
+ {
+  "text": " als",
+  "startMs": 3040,
+  "endMs": 3120,
+  "timestampMs": 3080,
+  "confidence": 1
+ },
+ {
+  "text": " hundert",
+  "startMs": 3120,
+  "endMs": 3780,
+  "timestampMs": 3450,
+  "confidence": 0
+ },
+ {
+  "text": " Sportwagen",
+  "startMs": 3780,
+  "endMs": 4310,
+  "timestampMs": 4045,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen.",
+  "startMs": 4340,
+  "endMs": 4840,
+  "timestampMs": 4590,
+  "confidence": 1
+ },
+ {
+  "text": " Doch",
+  "startMs": 4890,
+  "endMs": 5020,
+  "timestampMs": 4955,
+  "confidence": 1
+ },
+ {
+  "text": " fast",
+  "startMs": 5090,
+  "endMs": 5230,
+  "timestampMs": 5160,
+  "confidence": 1
+ },
+ {
+  "text": " niemand",
+  "startMs": 5300,
+  "endMs": 5660,
+  "timestampMs": 5480,
+  "confidence": 1
+ },
+ {
+  "text": " weiß:",
+  "startMs": 5660,
+  "endMs": 6120,
+  "timestampMs": 5890,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 6200,
+  "endMs": 6290,
+  "timestampMs": 6245,
+  "confidence": 1
+ },
+ {
+  "text": " heiße",
+  "startMs": 6290,
+  "endMs": 6620,
+  "timestampMs": 6455,
+  "confidence": 1
+ },
+ {
+  "text": " Feuerstrahl",
+  "startMs": 6730,
+  "endMs": 7240,
+  "timestampMs": 6985,
+  "confidence": 1
+ },
+ {
+  "text": " hinten",
+  "startMs": 7250,
+  "endMs": 7600,
+  "timestampMs": 7425,
+  "confidence": 1
+ },
+ {
+  "text": " liefert",
+  "startMs": 7600,
+  "endMs": 8000,
+  "timestampMs": 7800,
+  "confidence": 1
+ },
+ {
+  "text": " nur",
+  "startMs": 8000,
+  "endMs": 8150,
+  "timestampMs": 8075,
+  "confidence": 1
+ },
+ {
+  "text": " einen",
+  "startMs": 8210,
+  "endMs": 8460,
+  "timestampMs": 8335,
+  "confidence": 1
+ },
+ {
+  "text": " winzigen",
+  "startMs": 8460,
+  "endMs": 8870,
+  "timestampMs": 8665,
+  "confidence": 1
+ },
+ {
+  "text": " Teil",
+  "startMs": 8910,
+  "endMs": 9140,
+  "timestampMs": 9025,
+  "confidence": 1
+ },
+ {
+  "text": " davon.",
+  "startMs": 9140,
+  "endMs": 9520,
+  "timestampMs": 9330,
+  "confidence": 1
+ },
+ {
+  "text": " Wie",
+  "startMs": 9810,
+  "endMs": 9920,
+  "timestampMs": 9865,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 9920,
+  "endMs": 10190,
+  "timestampMs": 10055,
+  "confidence": 1
+ },
+ {
+  "text": " bewegt",
+  "startMs": 10190,
+  "endMs": 10480,
+  "timestampMs": 10335,
+  "confidence": 1
+ },
+ {
+  "text": " so",
+  "startMs": 10610,
+  "endMs": 10630,
+  "timestampMs": 10620,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 10630,
+  "endMs": 10850,
+  "timestampMs": 10740,
+  "confidence": 1
+ },
+ {
+  "text": " Metallröhre",
+  "startMs": 10850,
+  "endMs": 11500,
+  "timestampMs": 11175,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 11500,
+  "endMs": 11650,
+  "timestampMs": 11575,
+  "confidence": 1
+ },
+ {
+  "text": " dreihundert",
+  "startMs": 11650,
+  "endMs": 12150,
+  "timestampMs": 11900,
+  "confidence": 0
+ },
+ {
+  "text": " Tonnen",
+  "startMs": 12150,
+  "endMs": 12470,
+  "timestampMs": 12310,
+  "confidence": 1
+ },
+ {
+  "text": " schweres",
+  "startMs": 12470,
+  "endMs": 12910,
+  "timestampMs": 12690,
+  "confidence": 1
+ },
+ {
+  "text": " Flugzeug",
+  "startMs": 12910,
+  "endMs": 13300,
+  "timestampMs": 13105,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 13370,
+  "endMs": 13540,
+  "timestampMs": 13455,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 13620,
+  "endMs": 13730,
+  "timestampMs": 13675,
+  "confidence": 1
+ },
+ {
+  "text": " Luft?",
+  "startMs": 13790,
+  "endMs": 14240,
+  "timestampMs": 14015,
+  "confidence": 1
+ },
+ {
+  "text": " Alles",
+  "startMs": 14290,
+  "endMs": 14480,
+  "timestampMs": 14385,
+  "confidence": 1
+ },
+ {
+  "text": " beginnt",
+  "startMs": 14580,
+  "endMs": 14830,
+  "timestampMs": 14705,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 14990,
+  "endMs": 15160,
+  "timestampMs": 15075,
+  "confidence": 1
+ },
+ {
+  "text": " vorne",
+  "startMs": 15160,
+  "endMs": 15450,
+  "timestampMs": 15305,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 15450,
+  "endMs": 15560,
+  "timestampMs": 15505,
+  "confidence": 1
+ },
+ {
+  "text": " gigantischen",
+  "startMs": 15560,
+  "endMs": 16250,
+  "timestampMs": 15905,
+  "confidence": 1
+ },
+ {
+  "text": " Fan.",
+  "startMs": 16250,
+  "endMs": 16680,
+  "timestampMs": 16465,
+  "confidence": 1
+ },
+ {
+  "text": " Seine",
+  "startMs": 16770,
+  "endMs": 16950,
+  "timestampMs": 16860,
+  "confidence": 1
+ },
+ {
+  "text": " geschwungenen",
+  "startMs": 16950,
+  "endMs": 17670,
+  "timestampMs": 17310,
+  "confidence": 1
+ },
+ {
+  "text": " Schaufeln",
+  "startMs": 17670,
+  "endMs": 18150,
+  "timestampMs": 17910,
+  "confidence": 1
+ },
+ {
+  "text": " saugen",
+  "startMs": 18150,
+  "endMs": 18480,
+  "timestampMs": 18315,
+  "confidence": 1
+ },
+ {
+  "text": " jede",
+  "startMs": 18480,
+  "endMs": 18700,
+  "timestampMs": 18590,
+  "confidence": 1
+ },
+ {
+  "text": " Sekunde",
+  "startMs": 18700,
+  "endMs": 19080,
+  "timestampMs": 18890,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 19080,
+  "endMs": 19360,
+  "timestampMs": 19220,
+  "confidence": 1
+ },
+ {
+  "text": " eine",
+  "startMs": 19360,
+  "endMs": 19580,
+  "timestampMs": 19470,
+  "confidence": 1
+ },
+ {
+  "text": " Tonne",
+  "startMs": 19580,
+  "endMs": 19790,
+  "timestampMs": 19685,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 19900,
+  "endMs": 20070,
+  "timestampMs": 19985,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 20070,
+  "endMs": 20120,
+  "timestampMs": 20095,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 20370,
+  "endMs": 20520,
+  "timestampMs": 20445,
+  "confidence": 1
+ },
+ {
+  "text": " teilen",
+  "startMs": 20520,
+  "endMs": 20800,
+  "timestampMs": 20660,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 20800,
+  "endMs": 20920,
+  "timestampMs": 20860,
+  "confidence": 1
+ },
+ {
+  "text": " sofort",
+  "startMs": 20920,
+  "endMs": 21270,
+  "timestampMs": 21095,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 21270,
+  "endMs": 21390,
+  "timestampMs": 21330,
+  "confidence": 1
+ },
+ {
+  "text": " zwei",
+  "startMs": 21390,
+  "endMs": 21630,
+  "timestampMs": 21510,
+  "confidence": 1
+ },
+ {
+  "text": " Ströme.",
+  "startMs": 21630,
+  "endMs": 22050,
+  "timestampMs": 21840,
+  "confidence": 1
+ },
+ {
+  "text": " Der",
+  "startMs": 22330,
+  "endMs": 22390,
+  "timestampMs": 22360,
+  "confidence": 1
+ },
+ {
+  "text": " überraschende",
+  "startMs": 22400,
+  "endMs": 23170,
+  "timestampMs": 22785,
+  "confidence": 1
+ },
+ {
+  "text": " Trick",
+  "startMs": 23170,
+  "endMs": 23450,
+  "timestampMs": 23310,
+  "confidence": 1
+ },
+ {
+  "text": " moderner",
+  "startMs": 23450,
+  "endMs": 23880,
+  "timestampMs": 23665,
+  "confidence": 1
+ },
+ {
+  "text": " Turbofan-Triebwerke:",
+  "startMs": 23890,
+  "endMs": 25040,
+  "timestampMs": 24465,
+  "confidence": 1
+ },
+ {
+  "text": " Bis",
+  "startMs": 25100,
+  "endMs": 25200,
+  "timestampMs": 25150,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 25330,
+  "endMs": 25340,
+  "timestampMs": 25335,
+  "confidence": 1
+ },
+ {
+  "text": " neunzig",
+  "startMs": 25340,
+  "endMs": 25800,
+  "timestampMs": 25570,
+  "confidence": 0
+ },
+ {
+  "text": " Prozent",
+  "startMs": 25800,
+  "endMs": 26070,
+  "timestampMs": 25935,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 26210,
+  "endMs": 26320,
+  "timestampMs": 26265,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 26320,
+  "endMs": 26570,
+  "timestampMs": 26445,
+  "confidence": 1
+ },
+ {
+  "text": " fliegen",
+  "startMs": 26570,
+  "endMs": 27000,
+  "timestampMs": 26785,
+  "confidence": 1
+ },
+ {
+  "text": " gar",
+  "startMs": 27000,
+  "endMs": 27140,
+  "timestampMs": 27070,
+  "confidence": 1
+ },
+ {
+  "text": " nicht",
+  "startMs": 27190,
+  "endMs": 27430,
+  "timestampMs": 27310,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 27510,
+  "endMs": 27790,
+  "timestampMs": 27650,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 27900,
+  "endMs": 27980,
+  "timestampMs": 27940,
+  "confidence": 1
+ },
+ {
+  "text": " Feuer,",
+  "startMs": 27980,
+  "endMs": 28410,
+  "timestampMs": 28195,
+  "confidence": 1
+ },
+ {
+  "text": " sondern",
+  "startMs": 28470,
+  "endMs": 28840,
+  "timestampMs": 28655,
+  "confidence": 1
+ },
+ {
+  "text": " kalt",
+  "startMs": 28840,
+  "endMs": 29080,
+  "timestampMs": 28960,
+  "confidence": 1
+ },
+ {
+  "text": " außen",
+  "startMs": 29130,
+  "endMs": 29420,
+  "timestampMs": 29275,
+  "confidence": 1
+ },
+ {
+  "text": " am",
+  "startMs": 29440,
+  "endMs": 29560,
+  "timestampMs": 29500,
+  "confidence": 1
+ },
+ {
+  "text": " Kern",
+  "startMs": 29560,
+  "endMs": 29790,
+  "timestampMs": 29675,
+  "confidence": 1
+ },
+ {
+  "text": " vorbei.",
+  "startMs": 29820,
+  "endMs": 30330,
+  "timestampMs": 30075,
+  "confidence": 1
+ },
+ {
+  "text": " Genau",
+  "startMs": 30640,
+  "endMs": 30770,
+  "timestampMs": 30705,
+  "confidence": 1
+ },
+ {
+  "text": " dieser",
+  "startMs": 30770,
+  "endMs": 31120,
+  "timestampMs": 30945,
+  "confidence": 1
+ },
+ {
+  "text": " riesige",
+  "startMs": 31120,
+  "endMs": 31510,
+  "timestampMs": 31315,
+  "confidence": 1
+ },
+ {
+  "text": " kalte",
+  "startMs": 31510,
+  "endMs": 31800,
+  "timestampMs": 31655,
+  "confidence": 1
+ },
+ {
+  "text": " Luftstrom",
+  "startMs": 31800,
+  "endMs": 32320,
+  "timestampMs": 32060,
+  "confidence": 1
+ },
+ {
+  "text": " liefert",
+  "startMs": 32320,
+  "endMs": 32720,
+  "timestampMs": 32520,
+  "confidence": 1
+ },
+ {
+  "text": " rund",
+  "startMs": 32720,
+  "endMs": 32950,
+  "timestampMs": 32835,
+  "confidence": 1
+ },
+ {
+  "text": " achtzig",
+  "startMs": 32950,
+  "endMs": 33350,
+  "timestampMs": 33150,
+  "confidence": 0
+ },
+ {
+  "text": " Prozent",
+  "startMs": 33350,
+  "endMs": 33660,
+  "timestampMs": 33505,
+  "confidence": 1
+ },
+ {
+  "text": " des",
+  "startMs": 33740,
+  "endMs": 33880,
+  "timestampMs": 33810,
+  "confidence": 1
+ },
+ {
+  "text": " gesamten",
+  "startMs": 33880,
+  "endMs": 34330,
+  "timestampMs": 34105,
+  "confidence": 1
+ },
+ {
+  "text": " Schubs.",
+  "startMs": 34340,
+  "endMs": 34790,
+  "timestampMs": 34565,
+  "confidence": 1
+ },
+ {
+  "text": " Die",
+  "startMs": 35030,
+  "endMs": 35140,
+  "timestampMs": 35085,
+  "confidence": 1
+ },
+ {
+  "text": " restlichen",
+  "startMs": 35140,
+  "endMs": 35660,
+  "timestampMs": 35400,
+  "confidence": 1
+ },
+ {
+  "text": " zehn",
+  "startMs": 35660,
+  "endMs": 36100,
+  "timestampMs": 35880,
+  "confidence": 0
+ },
+ {
+  "text": " Prozent",
+  "startMs": 36100,
+  "endMs": 36520,
+  "timestampMs": 36310,
+  "confidence": 1
+ },
+ {
+  "text": " gelangen",
+  "startMs": 36520,
+  "endMs": 37000,
+  "timestampMs": 36760,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 37000,
+  "endMs": 37120,
+  "timestampMs": 37060,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 37120,
+  "endMs": 37300,
+  "timestampMs": 37210,
+  "confidence": 1
+ },
+ {
+  "text": " schmalen",
+  "startMs": 37300,
+  "endMs": 37780,
+  "timestampMs": 37540,
+  "confidence": 1
+ },
+ {
+  "text": " Kern,",
+  "startMs": 37780,
+  "endMs": 38140,
+  "timestampMs": 37960,
+  "confidence": 1
+ },
+ {
+  "text": " direkt",
+  "startMs": 38180,
+  "endMs": 38480,
+  "timestampMs": 38330,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 38620,
+  "endMs": 38621,
+  "timestampMs": 38620,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 38630,
+  "endMs": 38800,
+  "timestampMs": 38715,
+  "confidence": 1
+ },
+ {
+  "text": " Verdichter.",
+  "startMs": 38800,
+  "endMs": 39600,
+  "timestampMs": 39200,
+  "confidence": 1
+ },
+ {
+  "text": " Dutzende",
+  "startMs": 39650,
+  "endMs": 40040,
+  "timestampMs": 39845,
+  "confidence": 1
+ },
+ {
+  "text": " Reihen",
+  "startMs": 40050,
+  "endMs": 40390,
+  "timestampMs": 40220,
+  "confidence": 1
+ },
+ {
+  "text": " winziger",
+  "startMs": 40390,
+  "endMs": 40840,
+  "timestampMs": 40615,
+  "confidence": 1
+ },
+ {
+  "text": " Schaufeln",
+  "startMs": 40840,
+  "endMs": 41350,
+  "timestampMs": 41095,
+  "confidence": 1
+ },
+ {
+  "text": " pressen",
+  "startMs": 41350,
+  "endMs": 41740,
+  "timestampMs": 41545,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 41740,
+  "endMs": 41780,
+  "timestampMs": 41760,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 42070,
+  "endMs": 42140,
+  "timestampMs": 42105,
+  "confidence": 1
+ },
+ {
+  "text": " immer",
+  "startMs": 42140,
+  "endMs": 42420,
+  "timestampMs": 42280,
+  "confidence": 1
+ },
+ {
+  "text": " enger",
+  "startMs": 42420,
+  "endMs": 42670,
+  "timestampMs": 42545,
+  "confidence": 1
+ },
+ {
+  "text": " zusammen,",
+  "startMs": 42690,
+  "endMs": 43240,
+  "timestampMs": 42965,
+  "confidence": 1
+ },
+ {
+  "text": " bis",
+  "startMs": 43330,
+  "endMs": 43400,
+  "timestampMs": 43365,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 43480,
+  "endMs": 43560,
+  "timestampMs": 43520,
+  "confidence": 1
+ },
+ {
+  "text": " Druck",
+  "startMs": 43630,
+  "endMs": 43860,
+  "timestampMs": 43745,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 43860,
+  "endMs": 44030,
+  "timestampMs": 43945,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 44030,
+  "endMs": 44100,
+  "timestampMs": 44065,
+  "confidence": 1
+ },
+ {
+  "text": " Vierzigfache",
+  "startMs": 44100,
+  "endMs": 44860,
+  "timestampMs": 44480,
+  "confidence": 0
+ },
+ {
+  "text": " steigt",
+  "startMs": 44860,
+  "endMs": 45100,
+  "timestampMs": 44980,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 45310,
+  "endMs": 45410,
+  "timestampMs": 45360,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 45410,
+  "endMs": 45640,
+  "timestampMs": 45525,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 45640,
+  "endMs": 45790,
+  "timestampMs": 45715,
+  "confidence": 1
+ },
+ {
+  "text": " Luft",
+  "startMs": 46010,
+  "endMs": 46040,
+  "timestampMs": 46025,
+  "confidence": 1
+ },
+ {
+  "text": " allein",
+  "startMs": 46040,
+  "endMs": 46390,
+  "timestampMs": 46215,
+  "confidence": 1
+ },
+ {
+  "text": " durch",
+  "startMs": 46390,
+  "endMs": 46670,
+  "timestampMs": 46530,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 46720,
+  "endMs": 46850,
+  "timestampMs": 46785,
+  "confidence": 1
+ },
+ {
+  "text": " Kompression",
+  "startMs": 46850,
+  "endMs": 47410,
+  "timestampMs": 47130,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 47650,
+  "endMs": 47740,
+  "timestampMs": 47695,
+  "confidence": 1
+ },
+ {
+  "text": " über",
+  "startMs": 47740,
+  "endMs": 48000,
+  "timestampMs": 47870,
+  "confidence": 1
+ },
+ {
+  "text": " fünfhundert",
+  "startMs": 48000,
+  "endMs": 48650,
+  "timestampMs": 48325,
+  "confidence": 0
+ },
+ {
+  "text": " Grad",
+  "startMs": 48650,
+  "endMs": 48820,
+  "timestampMs": 48735,
+  "confidence": 1
+ },
+ {
+  "text": " erhitzt.",
+  "startMs": 48820,
+  "endMs": 49400,
+  "timestampMs": 49110,
+  "confidence": 1
+ },
+ {
+  "text": " Jetzt",
+  "startMs": 49510,
+  "endMs": 49670,
+  "timestampMs": 49590,
+  "confidence": 1
+ },
+ {
+  "text": " spritzen",
+  "startMs": 49770,
+  "endMs": 50180,
+  "timestampMs": 49975,
+  "confidence": 1
+ },
+ {
+  "text": " Düsen",
+  "startMs": 50180,
+  "endMs": 50520,
+  "timestampMs": 50350,
+  "confidence": 1
+ },
+ {
+  "text": " fein",
+  "startMs": 50520,
+  "endMs": 50740,
+  "timestampMs": 50630,
+  "confidence": 1
+ },
+ {
+  "text": " zerstäubtes",
+  "startMs": 50740,
+  "endMs": 51410,
+  "timestampMs": 51075,
+  "confidence": 1
+ },
+ {
+  "text": " Kerosin",
+  "startMs": 51410,
+  "endMs": 51800,
+  "timestampMs": 51605,
+  "confidence": 1
+ },
+ {
+  "text": " hinein.",
+  "startMs": 51800,
+  "endMs": 52200,
+  "timestampMs": 52000,
+  "confidence": 1
+ },
+ {
+  "text": " In",
+  "startMs": 52460,
+  "endMs": 52510,
+  "timestampMs": 52485,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 52510,
+  "endMs": 52670,
+  "timestampMs": 52590,
+  "confidence": 1
+ },
+ {
+  "text": " Brennkammer",
+  "startMs": 52740,
+  "endMs": 53280,
+  "timestampMs": 53010,
+  "confidence": 1
+ },
+ {
+  "text": " entzündet",
+  "startMs": 53330,
+  "endMs": 53860,
+  "timestampMs": 53595,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 53860,
+  "endMs": 54090,
+  "timestampMs": 53975,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 54160,
+  "endMs": 54250,
+  "timestampMs": 54205,
+  "confidence": 1
+ },
+ {
+  "text": " Gemisch",
+  "startMs": 54260,
+  "endMs": 54660,
+  "timestampMs": 54460,
+  "confidence": 1
+ },
+ {
+  "text": " dauerhaft.",
+  "startMs": 54660,
+  "endMs": 55400,
+  "timestampMs": 55030,
+  "confidence": 1
+ },
+ {
+  "text": " Bei",
+  "startMs": 55500,
+  "endMs": 55600,
+  "timestampMs": 55550,
+  "confidence": 1
+ },
+ {
+  "text": " fast",
+  "startMs": 55660,
+  "endMs": 55760,
+  "timestampMs": 55710,
+  "confidence": 1
+ },
+ {
+  "text": " zweitausend",
+  "startMs": 55760,
+  "endMs": 56670,
+  "timestampMs": 56215,
+  "confidence": 0
+ },
+ {
+  "text": " Grad",
+  "startMs": 56670,
+  "endMs": 56810,
+  "timestampMs": 56740,
+  "confidence": 1
+ },
+ {
+  "text": " Celsius",
+  "startMs": 56810,
+  "endMs": 57030,
+  "timestampMs": 56920,
+  "confidence": 1
+ },
+ {
+  "text": " dehnt",
+  "startMs": 57370,
+  "endMs": 57510,
+  "timestampMs": 57440,
+  "confidence": 1
+ },
+ {
+  "text": " sich",
+  "startMs": 57510,
+  "endMs": 57750,
+  "timestampMs": 57630,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 57750,
+  "endMs": 57930,
+  "timestampMs": 57840,
+  "confidence": 1
+ },
+ {
+  "text": " Gas",
+  "startMs": 57930,
+  "endMs": 58100,
+  "timestampMs": 58015,
+  "confidence": 1
+ },
+ {
+  "text": " explosionsartig",
+  "startMs": 58110,
+  "endMs": 58980,
+  "timestampMs": 58545,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 58980,
+  "endMs": 59180,
+  "timestampMs": 59080,
+  "confidence": 1
+ },
+ {
+  "text": " hinten",
+  "startMs": 59250,
+  "endMs": 59560,
+  "timestampMs": 59405,
+  "confidence": 1
+ },
+ {
+  "text": " aus.",
+  "startMs": 59560,
+  "endMs": 59760,
+  "timestampMs": 59660,
+  "confidence": 1
+ },
+ {
+  "text": " Doch",
+  "startMs": 60060,
+  "endMs": 60220,
+  "timestampMs": 60140,
+  "confidence": 1
+ },
+ {
+  "text": " bevor",
+  "startMs": 60220,
+  "endMs": 60490,
+  "timestampMs": 60355,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 60490,
+  "endMs": 60590,
+  "timestampMs": 60540,
+  "confidence": 1
+ },
+ {
+  "text": " heiße",
+  "startMs": 60660,
+  "endMs": 60950,
+  "timestampMs": 60805,
+  "confidence": 1
+ },
+ {
+  "text": " Gas",
+  "startMs": 60980,
+  "endMs": 61130,
+  "timestampMs": 61055,
+  "confidence": 1
+ },
+ {
+  "text": " entweicht,",
+  "startMs": 61130,
+  "endMs": 61660,
+  "timestampMs": 61395,
+  "confidence": 1
+ },
+ {
+  "text": " trifft",
+  "startMs": 61890,
+  "endMs": 62040,
+  "timestampMs": 61965,
+  "confidence": 1
+ },
+ {
+  "text": " es",
+  "startMs": 62140,
+  "endMs": 62170,
+  "timestampMs": 62155,
+  "confidence": 1
+ },
+ {
+  "text": " auf",
+  "startMs": 62170,
+  "endMs": 62330,
+  "timestampMs": 62250,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 62330,
+  "endMs": 62490,
+  "timestampMs": 62410,
+  "confidence": 1
+ },
+ {
+  "text": " Turbine.",
+  "startMs": 62490,
+  "endMs": 62890,
+  "timestampMs": 62690,
+  "confidence": 1
+ },
+ {
+  "text": " Sie",
+  "startMs": 63220,
+  "endMs": 63290,
+  "timestampMs": 63255,
+  "confidence": 1
+ },
+ {
+  "text": " funktioniert",
+  "startMs": 63290,
+  "endMs": 63970,
+  "timestampMs": 63630,
+  "confidence": 1
+ },
+ {
+  "text": " wie",
+  "startMs": 63970,
+  "endMs": 64140,
+  "timestampMs": 64055,
+  "confidence": 1
+ },
+ {
+  "text": " ein",
+  "startMs": 64140,
+  "endMs": 64310,
+  "timestampMs": 64225,
+  "confidence": 1
+ },
+ {
+  "text": " umgekehrtes",
+  "startMs": 64310,
+  "endMs": 64860,
+  "timestampMs": 64585,
+  "confidence": 1
+ },
+ {
+  "text": " Windrad:",
+  "startMs": 64920,
+  "endMs": 65510,
+  "timestampMs": 65215,
+  "confidence": 1
+ },
+ {
+  "text": " Das",
+  "startMs": 65570,
+  "endMs": 65690,
+  "timestampMs": 65630,
+  "confidence": 1
+ },
+ {
+  "text": " vorbeirasende",
+  "startMs": 65690,
+  "endMs": 66430,
+  "timestampMs": 66060,
+  "confidence": 1
+ },
+ {
+  "text": " Gas",
+  "startMs": 66430,
+  "endMs": 66600,
+  "timestampMs": 66515,
+  "confidence": 1
+ },
+ {
+  "text": " versetzt",
+  "startMs": 66600,
+  "endMs": 67020,
+  "timestampMs": 66810,
+  "confidence": 1
+ },
+ {
+  "text": " die",
+  "startMs": 67090,
+  "endMs": 67230,
+  "timestampMs": 67160,
+  "confidence": 1
+ },
+ {
+  "text": " Turbinenschaufeln",
+  "startMs": 67230,
+  "endMs": 68190,
+  "timestampMs": 67710,
+  "confidence": 1
+ },
+ {
+  "text": " in",
+  "startMs": 68200,
+  "endMs": 68310,
+  "timestampMs": 68255,
+  "confidence": 1
+ },
+ {
+  "text": " rasende",
+  "startMs": 68310,
+  "endMs": 68710,
+  "timestampMs": 68510,
+  "confidence": 1
+ },
+ {
+  "text": " Drehung.",
+  "startMs": 68710,
+  "endMs": 69190,
+  "timestampMs": 68950,
+  "confidence": 1
+ },
+ {
+  "text": " Über",
+  "startMs": 69480,
+  "endMs": 69740,
+  "timestampMs": 69610,
+  "confidence": 1
+ },
+ {
+  "text": " lange",
+  "startMs": 69740,
+  "endMs": 70010,
+  "timestampMs": 69875,
+  "confidence": 1
+ },
+ {
+  "text": " Stahlwellen",
+  "startMs": 70040,
+  "endMs": 70700,
+  "timestampMs": 70370,
+  "confidence": 1
+ },
+ {
+  "text": " im",
+  "startMs": 70700,
+  "endMs": 70820,
+  "timestampMs": 70760,
+  "confidence": 1
+ },
+ {
+  "text": " Inneren",
+  "startMs": 70820,
+  "endMs": 71240,
+  "timestampMs": 71030,
+  "confidence": 1
+ },
+ {
+  "text": " treiben",
+  "startMs": 71240,
+  "endMs": 71610,
+  "timestampMs": 71425,
+  "confidence": 1
+ },
+ {
+  "text": " sie",
+  "startMs": 71660,
+  "endMs": 71840,
+  "timestampMs": 71750,
+  "confidence": 1
+ },
+ {
+  "text": " genau",
+  "startMs": 71840,
+  "endMs": 72070,
+  "timestampMs": 71955,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 72160,
+  "endMs": 72320,
+  "timestampMs": 72240,
+  "confidence": 1
+ },
+ {
+  "text": " Verdichter",
+  "startMs": 72320,
+  "endMs": 72920,
+  "timestampMs": 72620,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 72920,
+  "endMs": 73100,
+  "timestampMs": 73010,
+  "confidence": 1
+ },
+ {
+  "text": " den",
+  "startMs": 73100,
+  "endMs": 73280,
+  "timestampMs": 73190,
+  "confidence": 1
+ },
+ {
+  "text": " riesigen",
+  "startMs": 73280,
+  "endMs": 73760,
+  "timestampMs": 73520,
+  "confidence": 1
+ },
+ {
+  "text": " Fan",
+  "startMs": 73760,
+  "endMs": 73910,
+  "timestampMs": 73835,
+  "confidence": 1
+ },
+ {
+  "text": " ganz",
+  "startMs": 73930,
+  "endMs": 74150,
+  "timestampMs": 74040,
+  "confidence": 1
+ },
+ {
+  "text": " vorne",
+  "startMs": 74240,
+  "endMs": 74470,
+  "timestampMs": 74355,
+  "confidence": 1
+ },
+ {
+  "text": " an",
+  "startMs": 74470,
+  "endMs": 74650,
+  "timestampMs": 74560,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 74650,
+  "endMs": 74910,
+  "timestampMs": 74780,
+  "confidence": 0
+ },
+ {
+  "text": " ein",
+  "startMs": 74910,
+  "endMs": 75010,
+  "timestampMs": 74960,
+  "confidence": 1
+ },
+ {
+  "text": " perfekter",
+  "startMs": 75010,
+  "endMs": 75400,
+  "timestampMs": 75205,
+  "confidence": 1
+ },
+ {
+  "text": " Kreislauf.",
+  "startMs": 75540,
+  "endMs": 76020,
+  "timestampMs": 75780,
+  "confidence": 1
+ },
+ {
+  "text": " Hinten",
+  "startMs": 76250,
+  "endMs": 76530,
+  "timestampMs": 76390,
+  "confidence": 1
+ },
+ {
+  "text": " schießen",
+  "startMs": 76530,
+  "endMs": 77040,
+  "timestampMs": 76785,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 77040,
+  "endMs": 77210,
+  "timestampMs": 77125,
+  "confidence": 1
+ },
+ {
+  "text": " heiße",
+  "startMs": 77210,
+  "endMs": 77540,
+  "timestampMs": 77375,
+  "confidence": 1
+ },
+ {
+  "text": " Kernstrahl",
+  "startMs": 77540,
+  "endMs": 78160,
+  "timestampMs": 77850,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 78250,
+  "endMs": 78350,
+  "timestampMs": 78300,
+  "confidence": 1
+ },
+ {
+  "text": " vor",
+  "startMs": 78440,
+  "endMs": 78540,
+  "timestampMs": 78490,
+  "confidence": 1
+ },
+ {
+  "text": " allem",
+  "startMs": 78540,
+  "endMs": 78850,
+  "timestampMs": 78695,
+  "confidence": 1
+ },
+ {
+  "text": " der",
+  "startMs": 78860,
+  "endMs": 79000,
+  "timestampMs": 78930,
+  "confidence": 1
+ },
+ {
+  "text": " gewaltige",
+  "startMs": 79050,
+  "endMs": 79620,
+  "timestampMs": 79335,
+  "confidence": 1
+ },
+ {
+  "text": " kalte",
+  "startMs": 79620,
+  "endMs": 79940,
+  "timestampMs": 79780,
+  "confidence": 1
+ },
+ {
+  "text": " Nebenstrom",
+  "startMs": 79940,
+  "endMs": 80440,
+  "timestampMs": 80190,
+  "confidence": 1
+ },
+ {
+  "text": " mit",
+  "startMs": 80690,
+  "endMs": 80780,
+  "timestampMs": 80735,
+  "confidence": 1
+ },
+ {
+  "text": " hoher",
+  "startMs": 80900,
+  "endMs": 81060,
+  "timestampMs": 80980,
+  "confidence": 1
+ },
+ {
+  "text": " Geschwindigkeit",
+  "startMs": 81060,
+  "endMs": 81850,
+  "timestampMs": 81455,
+  "confidence": 1
+ },
+ {
+  "text": " hinaus.",
+  "startMs": 81850,
+  "endMs": 82360,
+  "timestampMs": 82105,
+  "confidence": 1
+ },
+ {
+  "text": " Nach",
+  "startMs": 82420,
+  "endMs": 82570,
+  "timestampMs": 82495,
+  "confidence": 1
+ },
+ {
+  "text": " dem",
+  "startMs": 82570,
+  "endMs": 82730,
+  "timestampMs": 82650,
+  "confidence": 1
+ },
+ {
+  "text": " Rückstoßprinzip",
+  "startMs": 82730,
+  "endMs": 83620,
+  "timestampMs": 83175,
+  "confidence": 1
+ },
+ {
+  "text": " drückt",
+  "startMs": 83620,
+  "endMs": 83920,
+  "timestampMs": 83770,
+  "confidence": 1
+ },
+ {
+  "text": " diese",
+  "startMs": 84040,
+  "endMs": 84250,
+  "timestampMs": 84145,
+  "confidence": 1
+ },
+ {
+  "text": " beschleunigte",
+  "startMs": 84300,
+  "endMs": 84930,
+  "timestampMs": 84615,
+  "confidence": 1
+ },
+ {
+  "text": " Luftmasse",
+  "startMs": 84930,
+  "endMs": 85400,
+  "timestampMs": 85165,
+  "confidence": 1
+ },
+ {
+  "text": " das",
+  "startMs": 85400,
+  "endMs": 85530,
+  "timestampMs": 85465,
+  "confidence": 1
+ },
+ {
+  "text": " Flugzeug",
+  "startMs": 85640,
+  "endMs": 85970,
+  "timestampMs": 85805,
+  "confidence": 1
+ },
+ {
+  "text": " kraftvoll",
+  "startMs": 86030,
+  "endMs": 86450,
+  "timestampMs": 86240,
+  "confidence": 1
+ },
+ {
+  "text": " nach",
+  "startMs": 86450,
+  "endMs": 86650,
+  "timestampMs": 86550,
+  "confidence": 1
+ },
+ {
+  "text": " vorn",
+  "startMs": 86660,
+  "endMs": 87010,
+  "timestampMs": 86835,
+  "confidence": 1
+ },
+ {
+  "text": " –",
+  "startMs": 87010,
+  "endMs": 87260,
+  "timestampMs": 87135,
+  "confidence": 0
+ },
+ {
+  "text": " leise,",
+  "startMs": 87260,
+  "endMs": 87660,
+  "timestampMs": 87460,
+  "confidence": 1
+ },
+ {
+  "text": " sparsam",
+  "startMs": 87660,
+  "endMs": 88100,
+  "timestampMs": 87880,
+  "confidence": 1
+ },
+ {
+  "text": " und",
+  "startMs": 88190,
+  "endMs": 88320,
+  "timestampMs": 88255,
+  "confidence": 1
+ },
+ {
+  "text": " stark",
+  "startMs": 88320,
+  "endMs": 88630,
+  "timestampMs": 88475,
+  "confidence": 1
+ },
+ {
+  "text": " genug,",
+  "startMs": 88680,
+  "endMs": 89050,
+  "timestampMs": 88865,
+  "confidence": 1
+ },
+ {
+  "text": " um",
+  "startMs": 89140,
+  "endMs": 89260,
+  "timestampMs": 89200,
+  "confidence": 1
+ },
+ {
+  "text": " ganze",
+  "startMs": 89260,
+  "endMs": 89600,
+  "timestampMs": 89430,
+  "confidence": 1
+ },
+ {
+  "text": " Kontinente",
+  "startMs": 89600,
+  "endMs": 90270,
+  "timestampMs": 89935,
+  "confidence": 1
+ },
+ {
+  "text": " zu",
+  "startMs": 90270,
+  "endMs": 90400,
+  "timestampMs": 90335,
+  "confidence": 1
+ },
+ {
+  "text": " verbinden.",
+  "startMs": 90400,
+  "endMs": 91270,
+  "timestampMs": 90835,
+  "confidence": 1
+ }
+]

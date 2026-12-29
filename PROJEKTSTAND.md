@@ -2,7 +2,19 @@
 
 > **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
 
-## Aktueller Stand · 29.12.2026
+## Aktueller Stand · 29.12.2026 (Episode 1: „Wie funktioniert ein Flugzeugtriebwerk?“)
+
+- **Erste vollständige reguläre Premium-Folge nach dem neuen Blender-Artist-Mindeststandard – FERTIGGESTELLT (`produktion/flugzeugtriebwerk-pro/`):**
+  - **Finales MP4 (`1080×1920`, `30 fps`, `2760 Frames`, `92,00 s`, `103,6 MB`, H.264 High + AAC 48 kHz 192 kbps):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/Wisonaut_Flugzeugtriebwerk_FINAL_1080x1920.mp4`
+  - **Animatic (Timing-Kontrolle vor Vollrender):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/Wisonaut_Flugzeugtriebwerk_Animatic_1080x1920.mp4` (`5,4 MB`)
+  - **Cover (`1080×1920`) & 12-Frame-QA-Kontaktbogen:** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/Wisonaut_Flugzeugtriebwerk_Cover_1080x1920.jpg` · `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/Wisonaut_Flugzeugtriebwerk_12Frames_QA.jpg`
+  - **Zwei vollständig bearbeitbare, persistente `.blend`-Szenen auf T7:** `airport_runway_pro.blend` (Golden-Hour-Flughafen mit `A350_nologo.glb` CC BY 4.0, 2K-PBR-Asphalt, Poly-Haven-CC0-Flutlichtmasten, Terminal & Tower) und `turbofan_cutaway_pro.blend` (Luftfahrt-Prüfstand mit mehrstufigem 3D-Turbofan-Schnittmodell, animierter Verkleidung, 22-Blatt-Fan, 7-stufigem Verdichter, 12 Einspritzdüsen, Brennkammer-Plasma, 4-stufiger Turbine & konzentrischen Antriebswellen).
+  - **Stimme, Ton & Untertitel:** Kalibrierte Wisonaut-Stimme (`stickman-user-clone`, `91,45 s`, `255` Whisper.cpp-Wörter, `96 %` direkt erkannt), dynamisches Minimal-Tech-Musikbett, kausale Turbofan-SFX, wortgenaue Gold-Highlight-Untertitel + 4 dezente Physik-Callouts.
+  - **Verifizierte Post-AAC-Audio-Vermessung:** LRA `2,3 LU` (`-18,6` bis `-16,4 LUFS`), **True Peak `-4,6 dBFS`** (streng `< -1,0 dBTP`).
+  - **Quellen, Caption & Lizenz-Manifest:** [produktion/flugzeugtriebwerk-pro/quellen.md](produktion/flugzeugtriebwerk-pro/quellen.md) · [produktion/flugzeugtriebwerk-pro/caption.txt](produktion/flugzeugtriebwerk-pro/caption.txt) · `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/assets/ASSETS_LICENSES.json`.
+  - **Nächster Schritt:** Abnahme von Arman abwarten (kein Merge in `main`, keine automatische Veröffentlichung).
+
+### Vorheriger Stand · 29.12.2026 (Hafen-Pro-Referenz)
 
 - **Professional Blender Artist Workflow – Sichtbarer Qualitäts-Durchbruch an 1 voll ausgearbeiteter Hafen-Einstellung (`produktion/stahlschiff-pilot/build_hafen_pro_scene.py`):**
   - **Bearbeitbare persistente `.blend`-Datei:** `/Volumes/T7/Technik-Ausgaben/stahlschiff-hafen-pro/stahlschiff_hafen_pro.blend`

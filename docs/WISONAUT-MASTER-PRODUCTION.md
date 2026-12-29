@@ -1,7 +1,9 @@
-# WISONAUT – MASTER PRODUCTION SYSTEM V1
+# WISONAUT – MASTER PRODUCTION SYSTEM V1.1
 
 *Verbindliche Hauptdokumentation für das gesamte Wisonaut-Repository (`memetreza34-ux/Technik-Kanal`).*
-*Stand: 28.12.2026 – Ersetzt widersprüchliche Einzelregeln aus früheren Experimentphasen. Alle historischen Berichte bleiben als Archiv erhalten.*
+*Stand: 29.12.2026 – Erweitert um den verbindlichen **Professional Blender Artist Mindeststandard** (bewährt an Hafen-Pro & Episode 1 „Flugzeugtriebwerk“). Alle historischen Berichte bleiben als Archiv erhalten.*
+
+> **Verbindlicher visueller Mindeststandard (ab 29.12.2026):** Jede reguläre 3D-Folge nutzt **persistente, vollständig bearbeitbare `.blend`-Szenen**, geprüfte kommerziell nutzbare 3D-/PBR-/HDRI-Assets (z. B. Poly Haven CC0, `amvlab/aircraft-models` CC BY 4.0 inkl. `ASSETS_LICENSES.json`), echte Vordergrund-/Hintergrund-Tiefenstaffelung & Parallax, `Cycles Metal GPU` (`AgX - Medium High Contrast`, GPU-OIDN, Compositor `FOG_GLOW`) sowie einen **verpflichtenden iterativen Lookdev-Loop** (alle repräsentativen Shot-Stills per `read_file` prüfen & korrigieren, bevor ein Vollrender startet).
 
 ---
 

@@ -1,0 +1,12 @@
+Ein einziges Flugzeugtriebwerk erzeugt mehr Kraft als 100 Sportwagen – doch rund 80 % des Schubs kommen gar nicht aus dem heißen Feuerstrahl, sondern aus dem kalten Nebenstrom außen am Kern vorbei. ✈️🔥
+
+So arbeitet ein modernes High-Bypass-Turbofan-Triebwerk Schritt für Schritt:
+1. Fan: saugt über 1 Tonne Luft pro Sekunde an & teilt sie (bis zu 90 % kalt außen vorbei!)
+2. Verdichter: presst die Kernluft auf das 40-Fache zusammen (>500 °C)
+3. Brennkammer: Kerosin zündet bei fast 2.000 °C
+4. Turbine & Wellen: treiben Verdichter und Fan im geschlossenen Kreislauf an
+
+Quellen: NASA Glenn Research Center (Turbofan Engine), MTU Aero Engines / AEROREPORT.
+3D-Flugzeugmodell: A350 (amvlab, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/) | HDRIs & PBR-Materialien: Poly Haven (CC0).
+
+#technik #flugzeug #triebwerk #ingenieurwesen #physik #luftfahrt #wieessfunktioniert #wisonaut
