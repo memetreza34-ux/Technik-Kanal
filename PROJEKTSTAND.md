@@ -2,7 +2,17 @@
 
 > **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
 
-## Aktueller Stand · 29.12.2026 (Episode 1: „Wie funktioniert ein Flugzeugtriebwerk?“)
+## Aktueller Stand · 29.12.2026 (Episode 1 V2 – Visual Storytelling & Script-Sync Vorschau)
+
+- **Vollständig überarbeitete, sprachsynchrone V2-Bewegungsvorschau (stilisierte 3D-Erklärwelt, 14 Beats) – BEREIT ZUR FREIGABE (`produktion/flugzeugtriebwerk-v2/`):**
+  - **Bewegte HD-Vorschau (`720×1280`, `30 fps`, `2.805 Frames`, `93,50 s`, `54,8 MB`, H.264 High + AAC 48 kHz 192 kbps, Post-AAC True Peak `-4,7 dBFS`):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v2/Wisonaut_Flugzeugtriebwerk_V2_Vorschau_720x1280.mp4`
+  - **12-Frame-QA-Kontaktbogen (aus fertiger Vorschau):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v2/Wisonaut_Flugzeugtriebwerk_V2_12Frames_QA.jpg`
+  - **Persistente bearbeitbare `.blend`-Szene:** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v2/turbofan_explainer_v2.blend` (EEVEE Next Metal GPU + Raytracing + AgX + Compositor `FOG_GLOW`)
+  - **Neue verbindliche Regeln im Master-Standard ([docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) V1.2):** *Sprechertext bestimmt die Animation* (verbindliche Script-to-Animation-Tabelle vor jedem 3D-Build), *Erklärqualität vor Fotorealismus*, *Bewegungslogik*.
+  - **Fachkorrektur & Doku:** [produktion/flugzeugtriebwerk-v2/ANALYSE-V1-UND-FAKTENCHECK.md](produktion/flugzeugtriebwerk-v2/ANALYSE-V1-UND-FAKTENCHECK.md) (kontinuierliche Verbrennung statt „explosionsartig“, neue V2-Stimme `92,95 s`, `259` Whisper-Wörter, `95 %` direkt erkannt) · [produktion/flugzeugtriebwerk-v2/SCRIPT-ANIMATION-MAP.md](produktion/flugzeugtriebwerk-v2/SCRIPT-ANIMATION-MAP.md).
+  - **Nächster Schritt:** Visuelle & inhaltliche Freigabe von Arman abwarten — **erst danach** erfolgt der finale 1080×1920-Render (kein Merge in `main`, alle V1-Dateien erhalten).
+
+### Archiv · 29.12.2026 (Episode 1 V1 – Abgelehnt, erhalten)
 
 - **Erste vollständige reguläre Premium-Folge nach dem neuen Blender-Artist-Mindeststandard – FERTIGGESTELLT (`produktion/flugzeugtriebwerk-pro/`):**
   - **Finales MP4 (`1080×1920`, `30 fps`, `2760 Frames`, `92,00 s`, `103,6 MB`, H.264 High + AAC 48 kHz 192 kbps):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-pro/Wisonaut_Flugzeugtriebwerk_FINAL_1080x1920.mp4`

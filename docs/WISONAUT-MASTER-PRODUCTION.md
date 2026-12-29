@@ -1,9 +1,13 @@
-# WISONAUT – MASTER PRODUCTION SYSTEM V1.1
+# WISONAUT – MASTER PRODUCTION SYSTEM V1.2
 
 *Verbindliche Hauptdokumentation für das gesamte Wisonaut-Repository (`memetreza34-ux/Technik-Kanal`).*
-*Stand: 29.12.2026 – Erweitert um den verbindlichen **Professional Blender Artist Mindeststandard** (bewährt an Hafen-Pro & Episode 1 „Flugzeugtriebwerk“). Alle historischen Berichte bleiben als Archiv erhalten.*
+*Stand: 29.12.2026 – Erweitert um die verbindlichen Regeln **„Sprechertext bestimmt die Animation“**, **„Erklärqualität vor Fotorealismus“** und **„Bewegungslogik“** (nach Analyse von Episode 1 V1). Alle historischen Berichte bleiben als Archiv erhalten.*
 
-> **Verbindlicher visueller Mindeststandard (ab 29.12.2026):** Jede reguläre 3D-Folge nutzt **persistente, vollständig bearbeitbare `.blend`-Szenen**, geprüfte kommerziell nutzbare 3D-/PBR-/HDRI-Assets (z. B. Poly Haven CC0, `amvlab/aircraft-models` CC BY 4.0 inkl. `ASSETS_LICENSES.json`), echte Vordergrund-/Hintergrund-Tiefenstaffelung & Parallax, `Cycles Metal GPU` (`AgX - Medium High Contrast`, GPU-OIDN, Compositor `FOG_GLOW`) sowie einen **verpflichtenden iterativen Lookdev-Loop** (alle repräsentativen Shot-Stills per `read_file` prüfen & korrigieren, bevor ein Vollrender startet).
+> **Verbindliche Kernregeln (ab 29.12.2026):**
+> 1. **Sprechertext bestimmt die Animation:** Jede relevante Aussage des Sprechertextes muss durch eine passende visuelle Handlung unterstützt oder erklärt werden. **Vor** jeder 3D-/Motion-Animation wird eine vollständige **Script-to-Animation-Tabelle** auf Basis der echten Whisper-Wortzeitstempel erstellt (Text · exakter Zeitbereich · inhaltliche Aussage · Hauptmotiv · erklärende Objektbewegung · Kamerabewegung · Grafikelemente · SFX · Übergang). Keine Animation darf unabhängig vom Sprechertext ablaufen.
+> 2. **Maximale Erklärqualität statt Zwang zum Fotorealismus:** Stilisierte 3D-Welten, künstlerische Bühnen, transparente Gehäuse, isolierte Bauteile, animierte Luft-/Feldpartikel, Motion Graphics, Diagramme und 2D-/3D-Kombinationen sind ausdrücklich erwünscht. Realistische Umgebungen (z. B. Flughafen, Werkhalle) nur dort einsetzen, wo sie erzählerischen Mehrwert bieten.
+> 3. **Bewegungslogik:** Eine Kamerafahrt allein ist keine technische Animation. Jede sichtbare Bewegung braucht eine physikalische oder mechanische Funktion (Kompression, Strömungsteilung, kontinuierliche Verbrennung, Kraftübertragung über Wellen, Rückstoß).
+> 4. **Persistente `.blend`-Szenen & Lookdev-Gate:** Bearbeitbare Blender-Szenen, geprüfte kommerziell nutzbare Assets (`ASSETS_LICENSES.json`), `Cycles` oder `EEVEE Next` (je nach erreichter visueller Qualität & Stil) sowie vollständige visuelle Prüfung einer bewegten, sprachsynchronen Vorschau **vor** dem teuren Finalrender.
 
 ---
 
