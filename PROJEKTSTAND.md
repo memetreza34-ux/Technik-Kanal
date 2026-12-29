@@ -2,7 +2,21 @@
 
 > **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
 
-## Aktueller Stand · 29.12.2026 (Episode 1 V2 – Visual Storytelling & Script-Sync Vorschau)
+## Aktueller Stand · 29.12.2026 (V3 – Root Cause Analysis, Skill Audit & 4 Designmethoden)
+
+- **Vollständige Ursachenanalyse (Commit `af62123`), 4-Stufen-Skill-Audit, Visuelles Storyboard V3 & 4 ausgearbeitete `1080×1920`-Designbilder – BEREIT ZUR FREIGABE (`produktion/flugzeugtriebwerk-v3/`):**
+  - **Root Cause & 4-Stufen-Skill-Audit (mit konkreten Codebelegen):** [produktion/flugzeugtriebwerk-v3/ROOT-CAUSE-UND-SKILL-AUDIT.md](produktion/flugzeugtriebwerk-v3/ROOT-CAUSE-UND-SKILL-AUDIT.md)
+  - **Visuelles Storyboard V3 (8 gestalterisch eigenständige Szenen, 9:16-optimiert):** [produktion/flugzeugtriebwerk-v3/VISUELLES-STORYBOARD-V3.md](produktion/flugzeugtriebwerk-v3/VISUELLES-STORYBOARD-V3.md)
+  - **4 ausgearbeitete `1080×1920`-Designbilder auf T7 (echtes Remotion + Blender Cycles 64 Samples + Geometry Nodes + prozeduraler Noise/Blackbody-Flammenshader + echte geschnittene HD-Hohlwelle):**
+    - 4er-Übersicht: `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v3/Wisonaut_V3_4Designmethoden_Uebersicht.jpg`
+    - Design 01 (Remotion Editorial Motion Design – Warm-Ivory 100-Sportwagen-Hook): `01_Remotion_Editorial_Hook_1080x1920.png`
+    - Design 02 (Vertikales 9:16-Schnittmodell auf hellem Alabaster + Blender Geometry Nodes Strömungskurven + Remotion 90/10-Infografik): `02_GeoNodes_Vertical_Bypass_1080x1920.png`
+    - Design 03 (Prozeduraler 3D-Noise+Blackbody-Flammenshader + echte Hohlwelle + nicht-lineare Brayton-Kurve in Remotion): `03_Procedural_Combustor_Brayton_1080x1920.png`
+    - Design 04 (2D/3D-Hybrid – isolierte echte HD-Hohlwelle + goldene ND-Innenwelle als RGBA + Remotion Vektor-Drehmomentpfeile): `04_Hybrid_2D3D_TwinSpool_Hollow_1080x1920.png`
+  - **Remotion-Komponenten & Blender-Skript:** [src/demos/TurbofanV3Designs.tsx](src/demos/TurbofanV3Designs.tsx) · [produktion/flugzeugtriebwerk-v3/build_v3_design_stills.py](produktion/flugzeugtriebwerk-v3/build_v3_design_stills.py) · `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v3/turbofan_v3_designs.blend`.
+  - **Nächster Schritt:** Visuelle Freigabe von Arman & ChatGPT abwarten — **kein weiterer Vollrender vor Freigabe**, kein Merge in `main`, Stimme & alle früheren Produktionen unverändert erhalten.
+
+### Archiv · 29.12.2026 (Episode 1 V2 – Abgelehnt, erhalten)
 
 - **Vollständig überarbeitete, sprachsynchrone V2-Bewegungsvorschau (stilisierte 3D-Erklärwelt, 14 Beats) – BEREIT ZUR FREIGABE (`produktion/flugzeugtriebwerk-v2/`):**
   - **Bewegte HD-Vorschau (`720×1280`, `30 fps`, `2.805 Frames`, `93,50 s`, `54,8 MB`, H.264 High + AAC 48 kHz 192 kbps, Post-AAC True Peak `-4,7 dBFS`):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v2/Wisonaut_Flugzeugtriebwerk_V2_Vorschau_720x1280.mp4`
