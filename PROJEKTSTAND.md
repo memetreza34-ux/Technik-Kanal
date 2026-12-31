@@ -2,7 +2,19 @@
 
 > **Verbindlicher Produktionsstandard (ab 28.12.2026):** [docs/WISONAUT-MASTER-PRODUCTION.md](docs/WISONAUT-MASTER-PRODUCTION.md) (Master Production System V1 – hybrides codegesteuertes Studio, Animatic-Gate, Shorts 60–90 s, Langvideos 5–10 Min., Post-AAC True Peak `< -1,0 dBTP`, CC0-Assets über Poly Haven).
 
-## Aktueller Stand · 29.12.2026 (V3 – Root Cause Analysis, Skill Audit & 4 Designmethoden)
+## Aktueller Stand · 31.12.2026 (V4 – Professionelle Animationsregie & 20-s-Bewegungsprobe)
+
+- **Zusammenhängende, sprachsynchrone `1080×1920`-Bewegungsprobe („Warum fliegt beim Flugzeugtriebwerk fast die gesamte Luft außen am Kern vorbei?“) – BEREIT ZUR FREIGABE (`produktion/flugzeugtriebwerk-v4-sequenz/`):**
+  - **Finales MP4 (`1080×1920`, `30 fps`, `600 Frames`, `20,00 s`, `17,2 MB`, H.264 High + AAC 48 kHz 192 kbps):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v4-sequenz/Wisonaut_Flugzeugtriebwerk_V4_Bewegungsprobe_1080x1920.mp4`
+  - **Direktvergleich V2 (alt) vs. V4 (neu):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v4-sequenz/Wisonaut_V2_vs_V4_Direktvergleich.mp4` · `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v4-sequenz/Wisonaut_V2_vs_V4_Direktvergleich.jpg`
+  - **20-Frame-1fps-QA-Kontaktbogen (aus fertigem MP4):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v4-sequenz/V4_Final_20Frames_1fps_QA.jpg`
+  - **Bearbeitbare persistente Blender-Szene (Cycles Metal GPU, AgX, GPU-OIDN):** `/Volumes/T7/Technik-Ausgaben/flugzeugtriebwerk-v4-sequenz/turbofan_bypass_v4.blend`
+  - **Reproduzierbare Skripte & Hybrid-Overlay:** [produktion/flugzeugtriebwerk-v4-sequenz/build_bypass_v4_scene.py](produktion/flugzeugtriebwerk-v4-sequenz/build_bypass_v4_scene.py) · [produktion/flugzeugtriebwerk-v4-sequenz/compose_v4_final.py](produktion/flugzeugtriebwerk-v4-sequenz/compose_v4_final.py) · [src/demos/TurbofanV4Overlay.tsx](src/demos/TurbofanV4Overlay.tsx) · [produktion/flugzeugtriebwerk-v4-sequenz/script-fliesstext.txt](produktion/flugzeugtriebwerk-v4-sequenz/script-fliesstext.txt) · [produktion/flugzeugtriebwerk-v4-sequenz/quellen.md](produktion/flugzeugtriebwerk-v4-sequenz/quellen.md)
+  - **Verifizierte Audio- & QA-Prüfung:** Wisonaut-Stimme (`19,05 s`, `58` Wörter, Whisper-Alignment `91 %` direkt), räumliches Turbofan-/Strömungs-Sounddesign + helles Musikbett, Post-AAC EBU R128 LRA `2,6 LU` (`-19,0` bis `-16,4 LUFS`), **True Peak `-4,8 dBFS`** (`< -1,0 dBTP`); 2 bewegte Blocking-Runden + unabhängiger Blind-Zuschauercheck (`short-zuschauercheck`) mit anschließender Kamera-Flügelkollisions- und Pylon-Korrektur + vollständigem Cycles-Neurender.
+  - **V3-Reproduzierbarkeits-Bug mitbehoben:** `render_plate_04_twinspool_rgba()` in [produktion/flugzeugtriebwerk-v3/build_v3_design_stills.py](produktion/flugzeugtriebwerk-v3/build_v3_design_stills.py) wiederhergestellt.
+  - **Nächster Schritt:** Visuelle Freigabe von Arman abwarten — **kein voller 90-s-Render vor Freigabe**, kein Merge in `main`.
+
+### Archiv · 29.12.2026 (V3 – Root Cause Analysis, Skill Audit & 4 Designmethoden)
 
 - **Vollständige Ursachenanalyse (Commit `af62123`), 4-Stufen-Skill-Audit, Visuelles Storyboard V3 & 4 ausgearbeitete `1080×1920`-Designbilder – BEREIT ZUR FREIGABE (`produktion/flugzeugtriebwerk-v3/`):**
   - **Root Cause & 4-Stufen-Skill-Audit (mit konkreten Codebelegen):** [produktion/flugzeugtriebwerk-v3/ROOT-CAUSE-UND-SKILL-AUDIT.md](produktion/flugzeugtriebwerk-v3/ROOT-CAUSE-UND-SKILL-AUDIT.md)

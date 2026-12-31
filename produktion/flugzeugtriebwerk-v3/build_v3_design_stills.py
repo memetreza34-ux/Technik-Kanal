@@ -636,4 +636,5 @@ def render_plate_04_twinspool_rgba():
 if __name__ == "__main__":
     render_plate_02_vertical_bypass()
     render_plate_03_procedural_combustor()
-    print("PLATES 02 & 03 RE-RENDERED!", flush=True)
+    render_plate_04_twinspool_rgba()
+    print("ALL 3 V3 CYCLES DESIGN PLATES COMPLETE!", flush=True)
